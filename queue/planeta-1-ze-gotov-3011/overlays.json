@@ -1,0 +1,30 @@
+{
+  "26": {
+    "text": {
+      "words": "СЕКРЕТНЫЙ ФРОНТ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "что скрывают от зрителей",
+      "approved": true
+    }
+  },
+  "49": {
+    "text": {
+      "words": "СМЕНА КУРСА",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "что меняется в Вашингтоне",
+      "approved": true
+    }
+  }
+}

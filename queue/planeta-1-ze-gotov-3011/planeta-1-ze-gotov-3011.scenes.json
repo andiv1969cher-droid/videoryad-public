@@ -1,0 +1,495 @@
+{
+ "channel": "ПЛАНЕТА",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 9.16,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский прекращение огня заявление 2026"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.16,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЗЕЛЕНСКИЙ",
+   "fx": "depth"
+  },
+  {
+   "id": 3,
+   "start_sec": 18.76,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "card:zastavka",
+   "source_query": "карточка «zastavka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 4,
+   "start_sec": 30.28,
+   "duration_sec": 10.24,
+   "text": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "start_sec": 40.52,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЕС-форумы-Украина",
+   "fx": "inset"
+  },
+  {
+   "id": 6,
+   "start_sec": 49.96,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 7,
+   "start_sec": 59.88,
+   "duration_sec": 10.08,
+   "text": "",
+   "source": "card:map_regions",
+   "source_query": "карточка «map_regions» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 69.96,
+   "duration_sec": 11.884,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка «doc» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 9,
+   "start_sec": 81.84,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/ОЧЕРЕДЬ-ЛЮДЕЙ-ВХОДА",
+   "fx": "mosaic"
+  },
+  {
+   "id": 10,
+   "start_sec": 91.36,
+   "duration_sec": 10.08,
+   "text": "",
+   "source": "card:zal_g48",
+   "source_query": "карточка «zal_g48» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 11,
+   "start_sec": 101.44,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "start_sec": 110.88,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский пресс-конференция заявление 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 13,
+   "start_sec": 120.4,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 14,
+   "start_sec": 131.2,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "card:zal_ekran",
+   "source_query": "карточка «zal_ekran» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 141.12,
+   "duration_sec": 10.524,
+   "text": "",
+   "source": "card:bubbles",
+   "source_query": "карточка «bubbles» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 151.65,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/РЮТТЕ",
+   "fx": "panels"
+  },
+  {
+   "id": 17,
+   "start_sec": 161.65,
+   "duration_sec": 9.12,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЕДОМСТВА/НАТО",
+   "fx": "tear"
+  },
+  {
+   "id": 18,
+   "start_sec": 170.77,
+   "duration_sec": 10.72,
+   "text": "",
+   "source": "card:globus_map",
+   "source_query": "карточка «globus_map» — кадр рисуется в облаке, фетч не нужен",
+   "card": {
+    "kind": "timeline",
+    "title": "ЧЛЕНСТВО УКРАИНЫ В НАТО: ТО ЕСТЬ, ТО НЕТ",
+    "lines": [
+     "Киев просил гарантии безопасности",
+     "Зеленский обещает армию Европе",
+     "Говорил, что согласия в НАТО нет",
+     "Вопрос снова несут переговорщикам"
+    ],
+    "watermark": "ПЛАНЕТА",
+    "anim": 10.72
+   }
+  },
+  {
+   "id": 19,
+   "start_sec": 181.49,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "card:pismo",
+   "source_query": "карточка «pismo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "start_sec": 190.93,
+   "duration_sec": 10.56,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский переговоры делегация Украина 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 21,
+   "start_sec": 201.49,
+   "duration_sec": 10.32,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский Крымский мост ракета Нептун ноябрь 2026",
+   "fx": "wipe"
+  },
+  {
+   "id": 22,
+   "start_sec": 211.81,
+   "duration_sec": 11.68,
+   "text": "",
+   "source": "card:paper_typed",
+   "source_query": "карточка «paper_typed» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 23,
+   "start_sec": 223.49,
+   "duration_sec": 10.518,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Крымский мост охрана военные 2026"
+  },
+  {
+   "id": 24,
+   "start_sec": 234.01,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 25,
+   "start_sec": 245.53,
+   "duration_sec": 11.84,
+   "text": "",
+   "source": "card:otbivka",
+   "source_query": "карточка «otbivka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 257.37,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "повреждённая ТЭЦ Киев после удара ноябрь 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 27,
+   "start_sec": 269.61,
+   "duration_sec": 10.96,
+   "text": "",
+   "source": "card:paper_hand",
+   "source_query": "карточка «paper_hand» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 280.57,
+   "duration_sec": 13.44,
+   "text": "",
+   "source": "card:waterfall",
+   "source_query": "карточка «waterfall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 294.01,
+   "duration_sec": 13.41,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 30,
+   "start_sec": 307.42,
+   "duration_sec": 12.64,
+   "text": "",
+   "source": "card:schetchik_let",
+   "source_query": "карточка «schetchik_let» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 320.06,
+   "duration_sec": 12.64,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "start_sec": 332.7,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "card:kalendar",
+   "source_query": "карточка «kalendar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 33,
+   "start_sec": 345.42,
+   "duration_sec": 12.16,
+   "text": "",
+   "source": "card:marker_serif",
+   "source_query": "карточка «marker_serif» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 34,
+   "start_sec": 357.58,
+   "duration_sec": 13.641,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/БЫТ-УКРАИНА/ДИЗЕЛЬНЫЙ-ГЕНЕРАТОР-РАБОТАЕТ",
+   "fx": "subscribe"
+  },
+  {
+   "id": 35,
+   "start_sec": 371.22,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Юрий Сиротюк пятая штурмовая бригада"
+  },
+  {
+   "id": 36,
+   "start_sec": 384.42,
+   "duration_sec": 13.28,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 37,
+   "start_sec": 397.7,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "card:zal_efir",
+   "source_query": "карточка «zal_efir» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 38,
+   "start_sec": 409.3,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "card:kartoteka",
+   "source_query": "карточка «kartoteka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 39,
+   "start_sec": 422.02,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "card:pie",
+   "source_query": "карточка «pie» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 40,
+   "start_sec": 434.02,
+   "duration_sec": 10.72,
+   "text": "",
+   "source": "card:perematka",
+   "source_query": "карточка «perematka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 444.74,
+   "duration_sec": 13.246,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 42,
+   "start_sec": 457.98,
+   "duration_sec": 11.76,
+   "text": "",
+   "source": "card:kreslo",
+   "source_query": "карточка «kreslo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 43,
+   "start_sec": 469.74,
+   "duration_sec": 12.16,
+   "text": "",
+   "source": "card:bars",
+   "source_query": "карточка «bars» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bars",
+    "код": "A4",
+    "watermark": "ПЛАНЕТА",
+    "anim": 12.16
+   }
+  },
+  {
+   "id": 44,
+   "start_sec": 481.9,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "card:zal_g01",
+   "source_query": "карточка «zal_g01» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 45,
+   "start_sec": 494.14,
+   "duration_sec": 11.84,
+   "text": "",
+   "source": "card:dof",
+   "source_query": "карточка «dof» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "dof",
+    "код": "A64",
+    "watermark": "ПЛАНЕТА",
+    "anim": 11.84
+   }
+  },
+  {
+   "id": 46,
+   "start_sec": 505.98,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 47,
+   "start_sec": 518.78,
+   "duration_sec": 11.869,
+   "text": "",
+   "source": "card:polosy",
+   "source_query": "карточка «polosy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 48,
+   "start_sec": 530.65,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "card:pechat",
+   "source_query": "карточка «pechat» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 49,
+   "start_sec": 541.85,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джаред Кушнер НАТО расширение интервью 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 50,
+   "start_sec": 553.29,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джаред Кушнер интервью 2026"
+  },
+  {
+   "id": 51,
+   "start_sec": 565.53,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский НАТО членство заявление 2026"
+  },
+  {
+   "id": 52,
+   "start_sec": 578.49,
+   "duration_sec": 10.96,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка «map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 589.45,
+   "duration_sec": 12.123,
+   "text": "",
+   "source": "card:poster",
+   "source_query": "карточка «poster» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "poster",
+    "код": "A6",
+    "title": "СТАРЫЙ СПОР НА НОВОМ СТОЛЕ",
+    "watermark": "ПЛАНЕТА",
+    "anim": 12.12
+   }
+  },
+  {
+   "id": 54,
+   "start_sec": 601.58,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "start_sec": 614.46,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "card:zal_makety",
+   "source_query": "карточка «zal_makety» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 56,
+   "start_sec": 627.34,
+   "duration_sec": 11.665,
+   "text": "",
+   "source": "card:zal",
+   "source_query": "карточка «zal» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
