@@ -1,0 +1,513 @@
+{
+ "channel": "5 МИНУТ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 12.28,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинский город ночью многоэтажки тёмные окна без света ноябрь 2026"
+  },
+  {
+   "id": 2,
+   "start_sec": 12.28,
+   "duration_sec": 9.255,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/c018034ac1.mp4?token=D8h2LIRO0f_rw_ZY01uWRqVKtiFx49CwAhfuSrIBp6iBiRp7ZDNdUv5PriAVhugZwiiOYBK9SjNt6rILiSudyMML7Y46FPrGyLR0B-DtGYjtIRKbcvHSX_x1eHuOYCe6nRsiqaVuY6l1psTdpuPdrXxHEPLuyNFFgjwMhqKjMyXAXtphG9Emy7PpaTo9tUjuy8lGGZdWdbgsltj8Xr3TCu96VIe9knkJ3za54v1U8XpME7_uxf2Esglo-a4QuAzBcIJ1qXTwxqK3MIOO230FxDT8u66W3VhFtJET0zHYFGXjDbiQscrcfvPTsRLHXzjOlvD5tQPqXRQCkjhYc1Yuc6P7WYb1uYICZeShah8ZV10kt_STNndtedT6Mxp7dZad6lfOQ1nzqA3G9AJKO-gOxw1EyNt1ZIn3nNo1aUTfqlEfSl_y0D5zqhOj-qnQKTDiZTK5KWQ6ageSSlWqLvDpjnWIWslLu1RnftHXTgSDI1WuaE3NN0ExmYdpmFCDSPaLUJAj9o7BYFLx5BQC3DYMZpqwf11WSIjYEotcjTKzKHjceE8tWE24Ehtn0LaxZZxoxN2MnEWqmYYgPMAGl3996z-EFP6rcLofEmmkeXKWJLGDx61wn8dRbVhEeLpFQmIw25gXIIdpPbg6KQr944PcXfHvcwz08aInvmoa0f9_vso"
+  },
+  {
+   "id": 3,
+   "start_sec": 21.54,
+   "duration_sec": 12.566,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский обращение Киев ноябрь 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 4,
+   "start_sec": 34.1,
+   "duration_sec": 9.699,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ПУТИН",
+   "fx": "curl"
+  },
+  {
+   "id": 5,
+   "start_sec": 43.8,
+   "duration_sec": 13.758,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ПУТИН"
+  },
+  {
+   "id": 6,
+   "start_sec": 57.56,
+   "duration_sec": 9.201,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ТРАМП",
+   "fx": "slides"
+  },
+  {
+   "id": 7,
+   "start_sec": 66.76,
+   "duration_sec": 13.11,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание Еврокомиссии Брюссель флаги Евросоюза ноябрь 2026"
+  },
+  {
+   "id": 8,
+   "start_sec": 79.87,
+   "duration_sec": 9.572,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский выступление Киев ноябрь 2026",
+   "fx": "player"
+  },
+  {
+   "id": 9,
+   "start_sec": 89.44,
+   "duration_sec": 9.84,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Краматорск городская улица здания Донецкая область 2026",
+   "fx": "filmwin"
+  },
+  {
+   "id": 10,
+   "start_sec": 99.28,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/7e2118cb47.mp4?token=B0BeuOPixiL2D9cqW3EBkpksvPdWPe8uypp3Yo1IRahTbKRHCXJ5BIS2MoewNb31PjvXHP_p49bD5-YGgO5gEuSj_FmDzddeggA4hy5smmUS4kMOhPHbcyACzLDuEO_qtPzqrKqflfy_NQeOVXyn8IswLJNS6KKxWdkVbDTvamXip-pE4y_U3biY5UfcGY7WJPmO8XgLd1Dj11WoDb4F2IgLrSgCLpij8-q3rsu1VGcadI_fJkIYuAGkWzg5TL8WH9cM87cV-V7wMyLL2cKdTxpioueAjVLbut2_um0t4uS8-wSy6ZsMvrLufg9DM8-sW8Qom3TBxwmeRNLbmz17sA"
+  },
+  {
+   "id": 11,
+   "start_sec": 109.08,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "web_search",
+   "source_query": "последствия ракетного удара Киев ноябрь 2026"
+  },
+  {
+   "id": 12,
+   "start_sec": 118.88,
+   "duration_sec": 13.5,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "котельная Киева подготовка отопительного сезона 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 13,
+   "start_sec": 132.38,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский интервью Би-би-си Киев ноябрь 2026",
+   "fx": "stamps"
+  },
+  {
+   "id": 14,
+   "start_sec": 142.18,
+   "duration_sec": 13.8,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мосты через Днепр Киев повреждения после ударов ноябрь 2026"
+  },
+  {
+   "id": 15,
+   "start_sec": 155.98,
+   "duration_sec": 9.824,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ",
+   "fx": "flash"
+  },
+  {
+   "id": 16,
+   "start_sec": 165.81,
+   "duration_sec": 9.354,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/БЫТ-УКРАИНА/АВАРИЙНАЯ-БРИГАДА-КИЕВВОДОКАНАЛА",
+   "fx": "torn"
+  },
+  {
+   "id": 17,
+   "start_sec": 175.16,
+   "duration_sec": 9.755,
+   "text": "",
+   "source": "web_search",
+   "source_query": "насосная станция Киева остановилась после отключения электричества ноябрь 2026"
+  },
+  {
+   "id": 18,
+   "start_sec": 184.91,
+   "duration_sec": 11.611,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "генераторы Киевводоканала Киев ноябрь 2026"
+  },
+  {
+   "id": 19,
+   "start_sec": 196.52,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Максим Бахматов Киев отопительный сезон 2026"
+  },
+  {
+   "id": 20,
+   "start_sec": 207.72,
+   "duration_sec": 11.719,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "трубы водоснабжения Киев ремонт ноябрь 2026"
+  },
+  {
+   "id": 21,
+   "start_sec": 219.44,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Киев Центральный вокзал Укрзализныця пассажиры ноябрь 2026"
+  },
+  {
+   "id": 22,
+   "start_sec": 228.96,
+   "duration_sec": 11.36,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "платформа вокзал Укрзализныця Киев ноябрь 2026"
+  },
+  {
+   "id": 23,
+   "start_sec": 240.32,
+   "duration_sec": 12.08,
+   "text": "",
+   "source": "web_search",
+   "source_query": "многоэтажный дом Киев без отопления ноябрь 2026"
+  },
+  {
+   "id": 24,
+   "start_sec": 252.4,
+   "duration_sec": 12.159,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "ремонт теплосети Киев аварийная бригада ноябрь 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 25,
+   "start_sec": 264.56,
+   "duration_sec": 12.401,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 276.96,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Запорожье металлургические предприятия ноябрь 2026"
+  },
+  {
+   "id": 27,
+   "start_sec": 289.44,
+   "duration_sec": 11.396,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/bAxw596N8vyxiZnzlAG-ZT6u4ckRbQ_sTSfxQu2E8oCSddgF9LYe15qVP12CeufupZH5etvj2vdG0yctW-JVsws-Xp68bgZ54NAH-6b8vsIMQsZYmZjr_SHaOA338lTj0TZ1V3-ziuIlgzXZtY6P2pS5hG65BSXhZZPZygJ1Uu0tcyecLnKdY4Jkwc1nBDpwMv4gHb7mLbLYanfZX_xYLBKkkbYVYUdnzK0KFsIU9A9cUUGO-bTXOyBAhH4ckxzhVvRup551A9LX_swLD4KIf39RFVRidNEfzt8qqZRRUHGkfvlFFqZHGo6O_l_0tu-omKaRq9J8iuAf4sDBfp3qbg.jpg"
+  },
+  {
+   "id": 28,
+   "start_sec": 300.84,
+   "duration_sec": 12.119,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Станислав Зинченко металлургические предприятия Украины 2026"
+  },
+  {
+   "id": 29,
+   "start_sec": 312.96,
+   "duration_sec": 11.402,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Запорожсталь Запорожье последствия ударов ноябрь 2026"
+  },
+  {
+   "id": 30,
+   "start_sec": 324.36,
+   "duration_sec": 11.839,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "проходная Запорожстали Запорожье ноябрь 2026"
+  },
+  {
+   "id": 31,
+   "start_sec": 336.2,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "рабочие Запорожстали ремонтируют оборудование Запорожье 2026"
+  },
+  {
+   "id": 32,
+   "start_sec": 347.72,
+   "duration_sec": 11.28,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "доменная печь Запорожстали Запорожье 2026"
+  },
+  {
+   "id": 33,
+   "start_sec": 359.0,
+   "duration_sec": 12.608,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "ворота проходная завод металлургический закрыт пусто 2026"
+  },
+  {
+   "id": 34,
+   "start_sec": 371.61,
+   "duration_sec": 11.438,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Рязанский нефтеперерабатывающий завод цистерны территория пожар дым 2026"
+  },
+  {
+   "id": 35,
+   "start_sec": 383.05,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "металлурги Кривого Рога закрытие предприятия 2026"
+  },
+  {
+   "id": 36,
+   "start_sec": 394.57,
+   "duration_sec": 12.794,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мост через Днепр Киев последствия атак ноябрь 2026"
+  },
+  {
+   "id": 37,
+   "start_sec": 407.36,
+   "duration_sec": 10.886,
+   "text": "",
+   "source": "web_search",
+   "source_query": "повреждённый мост Киев после атаки ноябрь 2026"
+  },
+  {
+   "id": 38,
+   "start_sec": 418.25,
+   "duration_sec": 11.68,
+   "text": "",
+   "source": "web_search",
+   "source_query": "дорожная развязка Киев после атак ноябрь 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 39,
+   "start_sec": 429.93,
+   "duration_sec": 12.029,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Северный мост Киев противодроновые сетки ноябрь 2026"
+  },
+  {
+   "id": 40,
+   "start_sec": 441.95,
+   "duration_sec": 13.28,
+   "text": "",
+   "source": "card:zal_schetchik",
+   "source_query": "карточка «zal_schetchik» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 455.23,
+   "duration_sec": 10.88,
+   "text": "",
+   "source": "web_search",
+   "source_query": "железнодорожный мост Донецкая область повреждён разбит 2026"
+  },
+  {
+   "id": 42,
+   "start_sec": 466.11,
+   "duration_sec": 12.08,
+   "text": "",
+   "source": "web_search",
+   "source_query": "переправа Херсон последствия удара 2026"
+  },
+  {
+   "id": 43,
+   "start_sec": 478.19,
+   "duration_sec": 12.321,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Курская область понтонная переправа повреждена удар 2026"
+  },
+  {
+   "id": 44,
+   "start_sec": 490.52,
+   "duration_sec": 12.319,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мост у нефтетерминала Санкт-Петербург удар октябрь 2026"
+  },
+  {
+   "id": 45,
+   "start_sec": 502.83,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "web_search",
+   "source_query": "беспилотник ФП-1 современный цех производство Ризе Турция 2026"
+  },
+  {
+   "id": 46,
+   "start_sec": 515.55,
+   "duration_sec": 11.151,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/AcaEtjWBzab5zykoWFpccXakneqaezGD-Yqp6bt2Rk5F5aGPTfitp2i_MHuhfygTBfeakjbbXbyp5zhs613eYSCJDkjcXet-NVb5ECnD45Rr_rFiF6O6uNzgqBSJCA04GEMGdMbe06vT4w4_M6LOVrrXuGc1d625rZHmx8cKbq-AREpzJ9YqQ1BOhyhY-N9I3BNpK55R2LW_ySFrG2xnGaoiZTqYqp_2ZGQ7h0_onZUhEKu6m9aQIm4_4VYnmjfLoQPKgktqTEmNZlUVvV44hf2hofIWXt7FVZs2fsf1GzT5f_JLyynhr6NlxZXL5vhxvfC8_c6u5cBNfeMMU47SDA.jpg"
+  },
+  {
+   "id": 47,
+   "start_sec": 526.71,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джорджа Мелони выступление Рим ноябрь 2026"
+  },
+  {
+   "id": 48,
+   "start_sec": 538.23,
+   "duration_sec": 11.36,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 49,
+   "start_sec": 549.59,
+   "duration_sec": 11.28,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "судно у порта Триполи Ливия 2026"
+  },
+  {
+   "id": 50,
+   "start_sec": 560.87,
+   "duration_sec": 13.224,
+   "text": "",
+   "source": "web_search",
+   "source_query": "повреждённое судно Триполи Ливия 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 51,
+   "start_sec": 574.09,
+   "duration_sec": 12.419,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "порт Триполи Ливия причалы 2026"
+  },
+  {
+   "id": 52,
+   "start_sec": 586.51,
+   "duration_sec": 11.276,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Палаццо Киджи Рим фасад флаг ноябрь 2026"
+  },
+  {
+   "id": 53,
+   "start_sec": 597.78,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Джорджа Мелони заявление Рим 2026"
+  },
+  {
+   "id": 54,
+   "start_sec": 609.78,
+   "duration_sec": 11.12,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джорджа Мелони дворец Киджи Рим 2026"
+  },
+  {
+   "id": 55,
+   "start_sec": 620.9,
+   "duration_sec": 11.12,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ"
+  },
+  {
+   "id": 56,
+   "start_sec": 632.02,
+   "duration_sec": 11.92,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Белый дом Вашингтон внешняя политика ноябрь 2026"
+  },
+  {
+   "id": 57,
+   "start_sec": 643.94,
+   "duration_sec": 10.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "МИД Турции Анкара заявление ноябрь 2026"
+  },
+  {
+   "id": 58,
+   "start_sec": 654.82,
+   "duration_sec": 11.329,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/ПОРТ-НОВОРОССИЙСКА-ПРИЧАЛЫ"
+  },
+  {
+   "id": 59,
+   "start_sec": 666.15,
+   "duration_sec": 11.679,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Киев коммунальные службы отключения ноябрь 2026"
+  },
+  {
+   "id": 60,
+   "start_sec": 677.83,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "отключённая теплосеть Киев ремонт ноябрь 2026"
+  },
+  {
+   "id": 61,
+   "start_sec": 690.31,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "рабочие металлургического предприятия Запорожье 2026"
+  },
+  {
+   "id": 62,
+   "start_sec": 703.03,
+   "duration_sec": 11.467,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "промышленная панорама Запорожья ноябрь 2026"
+  }
+ ]
+}
