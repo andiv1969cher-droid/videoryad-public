@@ -1,0 +1,22 @@
+[
+ {
+  "scene": 56,
+  "view": "charts.cartogram",
+  "dur": 11.92,
+  "anim": 11.92,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "США",
+    "Италия",
+    "Турция"
+   ],
+   "accent": [
+    "США"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
