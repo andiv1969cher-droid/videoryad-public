@@ -63,5 +63,21 @@
     }
    ]
   }
+ },
+ {
+  "scene": 31,
+  "view": "krupnoe_chislo",
+  "dur": 11.95,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.95,
+   "value": "81",
+   "kick": "Платежи по долгу Германии к 2030 году",
+   "watermark": "ПЛАНЕТА"
+  }
  }
 ]
