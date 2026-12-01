@@ -1,0 +1,112 @@
+{
+ "2": {
+  "text": {
+   "words": "МИД Германии",
+   "sub": "кто сверхдержава",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "14": {
+  "text": {
+   "words": "Экономика Европы",
+   "sub": "цифры вместо слов",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "24": {
+  "text": {
+   "words": "Энергия",
+   "sub": "Швеция и газ",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "35": {
+  "text": {
+   "words": "Бюджет Германии",
+   "sub": "кто платит",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "44": {
+  "text": {
+   "words": "Брюссель",
+   "sub": "спор о кредите",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "52": {
+  "text": {
+   "words": "Льготы украинцам",
+   "sub": "новые условия",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "60": {
+  "text": {
+   "words": "Туристы из России",
+   "sub": "визы и бизнес",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "68": {
+  "text": {
+   "words": "Киев",
+   "sub": "новые гарантии",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "76": {
+  "text": {
+   "words": "Итог",
+   "sub": "курс не меняется",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ },
+ "81": {
+  "text": {
+   "words": "Эскалатор",
+   "sub": "направление то же",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.4,
+   "sound": "whoosh"
+  },
+  "sound": "whoosh"
+ }
+}
