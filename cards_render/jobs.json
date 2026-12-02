@@ -1,0 +1,601 @@
+[
+ {
+  "scene": 11,
+  "view": "charts.line",
+  "dur": 10.13,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "Санкции",
+    "Военная инфраструктура",
+    "Гарантии",
+    "Политические обязательства"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "сценарий",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "charts.cartogram",
+  "dur": 11.44,
+  "anim": 11.44,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "США",
+    "Италия"
+   ],
+   "mode": "bubble",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "karta_koltso",
+  "dur": 11.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.04,
+   "lon_c": 12.57,
+   "lat_c": 41.87,
+   "span": 50.0,
+   "country": "Италия",
+   "accent": "Италия",
+   "title": "Рим за столом переговоров",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "cheklist",
+  "dur": 10.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.71,
+   "items": [
+    "?Какие условия предложит Москве",
+    "?Какие обязательства возьмёт на себя"
+   ],
+   "kick": "Италия за столом",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.86,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 11.86,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Что изменит Европа?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.86,
+    "tezisy": [
+     "Чего потребует от Киева",
+     "Что сама готова изменить",
+     "Не доставка готовых требований"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Что изменит Европа?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.86,
+   "tezisy": [
+    "Чего потребует от Киева",
+    "Что сама готова изменить",
+    "Не доставка готовых требований"
+   ]
+  }
+ },
+ {
+  "scene": 28,
+  "view": "pismo",
+  "dur": 11.16,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.16,
+   "text": "Это не переговоры. Это доставка письма лично в руки",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "quote",
+  "dur": 11.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Европа должна чем-то поступиться. Украина должна чем-то поступиться. Россия должна чем-то поступиться",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zal_slova",
+  "dur": 11.38,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.38,
+   "sheets": [],
+   "text": "Участие — не только право возразить",
+   "na_polu": "ЕЩЁ И ДОЛГ ПРЕДЛОЖИТЬ СВОЁ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "pereskaz",
+  "dur": 11.81,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.81,
+   "items": [
+    "Кто должен реагировать?",
+    "В какие сроки?",
+    "Какими силами?",
+    "Что считается основанием?"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "marker_serif",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Не название. Не фотография подписания. Не торжественная папка",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "tape",
+  "dur": 11.44,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Чем жёстче гарантия для Украины, тем труднее продать её Москве",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "duel",
+  "dur": 10.96,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Москва",
+    "text": "Мягче гарантия — Москве подходит",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Киев",
+    "text": "Та же гарантия Киеву уже не подходит",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.13,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 13.13,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Гарантии должны работать не на бумаге, а в реальности",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.13,
+    "role": "Позиция Киева"
+   }
+  },
+  "kwargs": {
+   "text": "Гарантии должны работать не на бумаге, а в реальности",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.13,
+   "role": "Позиция Киева"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "sceny.pechat",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.19,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "pechat",
+   "seconds": 12.19,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Что предложить, чтобы все согласились?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.19,
+    "stamp": "утверждено"
+   }
+  },
+  "kwargs": {
+   "text": "Что предложить, чтобы все согласились?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.19,
+   "stamp": "утверждено"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "paper_typed",
+  "dur": 10.88,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Конструкция безопасности не должна превращать Украину в военную площадку против России",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "paper_hand",
+  "dur": 12.48,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Если Европа получает место за столом — пусть покажет и свою цену участия",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "charts.network",
+  "dur": 13.04,
+  "anim": 13.04,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "США",
+     "label": "США",
+     "weight": 3.0
+    },
+    {
+     "id": "Москва",
+     "label": "Москва",
+     "weight": 1.0
+    },
+    {
+     "id": "Киев",
+     "label": "Киев",
+     "weight": 1.0
+    },
+    {
+     "id": "Европа",
+     "label": "Европа",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "США",
+     "to": "Москва",
+     "weight": 1.0
+    },
+    {
+     "from": "США",
+     "to": "Киев",
+     "weight": 1.0
+    },
+    {
+     "from": "США",
+     "to": "Европа",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "doc",
+  "dur": 12.0,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Столов хватает. Самолёты летают. Телефоны работают",
+   "mark": "хватает",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "pull",
+  "dur": 12.96,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "У каждого участника своя картина того, кто сейчас сильнее",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "zal",
+  "dur": 12.86,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Сложное решение — сказать своим: вот от этого откажемся",
+   "words": [
+    "РАСЧЁТ",
+    "ЦЕНА"
+   ],
+   "sheets": [
+    "Избиратели",
+    "Союзники",
+    "Военные",
+    "Чиновники"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 12.86,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "strike",
+  "dur": 12.26,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Не найти волшебное условие, которое понравится всем",
+   "struck": "волшебное условие, которое понравится всем",
+   "fix": "Дороже цены согласия",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "charts.slope",
+  "dur": 12.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Гарантии одной стороне",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Угроза другой"
+    },
+    {
+     "label": "Цена отказа",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Цена уступки"
+    }
+   ],
+   "left_label": "Было",
+   "right_label": "Стало",
+   "source": "сценарий",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.16,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 13.16,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Смягчаешь гарантии ради Москвы",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.16,
+    "soobshcheniya": [
+     "Киев спрашивает: зачем такая бумага",
+     "Отодвигаешь Европу — вопрос о будущем"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Смягчаешь гарантии ради Москвы",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.16,
+   "soobshcheniya": [
+    "Киев спрашивает: зачем такая бумага",
+    "Отодвигаешь Европу — вопрос о будущем"
+   ]
+  }
+ },
+ {
+  "scene": 57,
+  "view": "zal_g48",
+  "dur": 13.8,
+  "anim": 13.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.8,
+   "sheets": [],
+   "text": "Слабо верится в вменяемый договор",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.39,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 9.39,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Поспорили, пожали руки и разъехались",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.39,
+    "role": "Итог без условия"
+   }
+  },
+  "kwargs": {
+   "text": "Поспорили, пожали руки и разъехались",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.39,
+   "role": "Итог без условия"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "zal_g01",
+  "dur": 13.52,
+  "anim": 13.52,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.52,
+   "sheets": [],
+   "text": "Нужен новый баланс интересов",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "kompas",
+  "dur": 13.76,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.76,
+   "value": "Цена уступки",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "zal_pol",
+  "dur": 11.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.08,
+   "sheets": [],
+   "text": "Хотели больше, а получили вот это",
+   "na_polu": "РАЗРЫВ",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
