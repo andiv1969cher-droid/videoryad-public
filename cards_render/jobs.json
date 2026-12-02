@@ -1,0 +1,52 @@
+[
+ {
+  "scene": 26,
+  "view": "dok_word",
+  "dur": 10.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Условия для Москвы",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zal_slova",
+  "dur": 11.38,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.38,
+   "sheets": [],
+   "text": "Не только право возразить",
+   "na_polu": "И ДОЛГ ТОЖЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "pereskaz",
+  "dur": 11.81,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.81,
+   "items": [
+    "Кто реагирует?",
+    "В какие сроки?",
+    "Какими силами?",
+    "Что считать основанием?"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
