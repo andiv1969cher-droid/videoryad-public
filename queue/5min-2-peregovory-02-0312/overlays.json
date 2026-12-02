@@ -1,0 +1,93 @@
+{
+  "anchor": "top",
+  "5": {
+    "text": {
+      "words": "РОЛЬ ТРАМПА",
+      "pos": "tc",
+      "at": 1.0,
+      "color": "yellow",
+      "sound": "whoosh"
+    }
+  },
+  "11": {
+    "text": {
+      "words": "САНКЦИИ",
+      "pos": "tl",
+      "at": 1.0,
+      "color": "white",
+      "sound": "ding"
+    }
+  },
+  "17": {
+    "text": {
+      "words": "РЕШЕНИЕ ПРОЩЕ",
+      "pos": "mc",
+      "at": 1.0,
+      "color": "red",
+      "sound": "pop"
+    }
+  },
+  "23": {
+    "text": {
+      "words": "ГОТОВНОСТЬ К МИРУ",
+      "pos": "tr",
+      "at": 1.0,
+      "color": "orange",
+      "sound": "pshik"
+    }
+  },
+  "29": {
+    "text": {
+      "words": "ПОСТУПИТЬСЯ",
+      "pos": "ml",
+      "at": 1.0,
+      "color": "green",
+      "sound": "zatvor"
+    }
+  },
+  "35": {
+    "text": {
+      "words": "МЕХАНИЗМ ГАРАНТИЙ",
+      "pos": "mr",
+      "at": 1.0,
+      "color": "yellow",
+      "sound": "mashinka"
+    }
+  },
+  "41": {
+    "text": {
+      "words": "ХОТЯТ ВСЕ",
+      "pos": "tc",
+      "at": 1.0,
+      "color": "white",
+      "sound": "whoosh"
+    }
+  },
+  "47": {
+    "text": {
+      "words": "ВОЕННАЯ ПЛОЩАДКА",
+      "pos": "tl",
+      "at": 1.0,
+      "color": "red",
+      "sound": "ding"
+    }
+  },
+  "53": {
+    "text": {
+      "words": "СЛОЖНОЕ РЕШЕНИЕ",
+      "pos": "mc",
+      "at": 1.0,
+      "color": "orange",
+      "sound": "pop"
+    }
+  },
+  "59": {
+    "text": {
+      "words": "НОВЫЙ БАЛАНС",
+      "pos": "tr",
+      "at": 1.0,
+      "color": "green",
+      "sound": "pshik"
+    }
+  }
+}
