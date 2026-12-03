@@ -1,0 +1,120 @@
+{
+  "3": {
+    "text": {
+      "words": "ЕВРОПА ГОТОВИТСЯ",
+      "color": "green",
+      "pos": "tc",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "слова и действия",
+      "approved": true
+    }
+  },
+  "11": {
+    "text": {
+      "words": "ЧЕТЫРЕ ГОДА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "военные планы Европы",
+      "approved": true
+    }
+  },
+  "24": {
+    "text": {
+      "words": "БУДУЩЕЕ НАТО",
+      "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "зависимость от Украины",
+      "approved": true
+    }
+  },
+  "32": {
+    "text": {
+      "words": "ЦЕНА СОЮЗНИЧЕСТВА",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "помощь может опоздать",
+      "approved": true
+    }
+  },
+  "40": {
+    "text": {
+      "words": "БАЛТИЙСКИЙ РУБЕЖ",
+      "sub": "войска и укрепления",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.5,
+      "sound": "pop"
+    }
+  },
+  "52": {
+    "text": {
+      "words": "БРИТАНСКИЙ СПОР",
+      "sub": "риск и внутренний раскол",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.5,
+      "sound": "pshik"
+    }
+  },
+  "60": {
+    "text": {
+      "words": "СТОРОНА КОНФЛИКТА",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "посредничество или участие",
+      "approved": true
+    }
+  },
+  "70": {
+    "text": {
+      "words": "РАЗНЫЕ ВЕРСИИ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "общие расходы",
+      "approved": true
+    }
+  },
+  "78": {
+    "text": {
+      "words": "ЧТО ВЫДАЁТ ОЦЕНКУ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "сроки, заказы, корабли",
+      "approved": true
+    }
+  }
+}
