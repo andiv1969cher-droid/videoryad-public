@@ -1,0 +1,632 @@
+{
+ "scenes": [
+  {
+   "id": 1,
+   "text": "",
+   "start_sec": 0.0,
+   "duration_sec": 13.4,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Михаил Драпатый главнокомандующий ВСУ декабрь 2026"
+  },
+  {
+   "id": 2,
+   "text": "",
+   "start_sec": 13.4,
+   "duration_sec": 6.06,
+   "visual_prompt": "",
+   "source": "card:tribuna",
+   "source_query": "карточка «tribuna» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 3,
+   "text": "",
+   "start_sec": 19.46,
+   "duration_sec": 12.95,
+   "visual_prompt": "Крымский мост вид сверху 2026",
+   "source": "press_photo",
+   "source_query": "Крымский мост вид сверху 2026"
+  },
+  {
+   "id": 4,
+   "text": "",
+   "start_sec": 32.41,
+   "duration_sec": 12.11,
+   "visual_prompt": "",
+   "source": "card:karta_brifing",
+   "source_query": "карточка «karta_brifing» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "text": "",
+   "start_sec": 44.52,
+   "duration_sec": 10.64,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "украинская баллистическая ракета ВСУ испытание 2026"
+  },
+  {
+   "id": 6,
+   "text": "",
+   "start_sec": 55.16,
+   "duration_sec": 9.17,
+   "visual_prompt": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 7,
+   "text": "",
+   "start_sec": 64.33,
+   "duration_sec": 14.65,
+   "visual_prompt": "",
+   "source": "card:otbivka",
+   "source_query": "карточка «otbivka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "text": "",
+   "start_sec": 78.97,
+   "duration_sec": 14.09,
+   "visual_prompt": "",
+   "source": "card:forces",
+   "source_query": "карточка «forces» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "forces",
+    "kick": "ПЛАН ДРАПАТОГО",
+    "lines": [
+     "изолировать",
+     "нарастить",
+     "не уступать"
+    ],
+    "watermark": "5 МИНУТ",
+    "anim": 14.09
+   }
+  },
+  {
+   "id": 9,
+   "text": "",
+   "start_sec": 93.06,
+   "duration_sec": 12.37,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Михаил Драпатый брифинг выступление 2026"
+  },
+  {
+   "id": 10,
+   "text": "",
+   "start_sec": 105.43,
+   "duration_sec": 14.98,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Генштаб ВСУ Украина эмблема символика 2026"
+  },
+  {
+   "id": 11,
+   "text": "",
+   "start_sec": 120.41,
+   "duration_sec": 15.63,
+   "visual_prompt": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "text": "",
+   "start_sec": 136.03,
+   "duration_sec": 8.69,
+   "visual_prompt": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 13,
+   "text": "",
+   "start_sec": 144.72,
+   "duration_sec": 12.19,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "военные НАТО учения Балтика 2026"
+  },
+  {
+   "id": 14,
+   "text": "",
+   "start_sec": 156.91,
+   "duration_sec": 13.21,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "здание разведки Великобритании Воксхолл-Кросс Лондон"
+  },
+  {
+   "id": 15,
+   "text": "",
+   "start_sec": 170.12,
+   "duration_sec": 13.84,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "дрон квадрокоптер украинский военный ангар 2026"
+  },
+  {
+   "id": 16,
+   "text": "",
+   "start_sec": 183.96,
+   "duration_sec": 6.39,
+   "visual_prompt": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка «shtamp_lestnica» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 17,
+   "text": "",
+   "start_sec": 190.35,
+   "duration_sec": 6.25,
+   "visual_prompt": "",
+   "source": "card:pustaya_shkala",
+   "source_query": "карточка «pustaya_shkala» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 18,
+   "text": "",
+   "start_sec": 196.59,
+   "duration_sec": 11.07,
+   "visual_prompt": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "text": "",
+   "start_sec": 207.66,
+   "duration_sec": 14.0,
+   "visual_prompt": "",
+   "source": "card:sortirovka",
+   "source_query": "карточка «sortirovka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "text": "",
+   "start_sec": 221.66,
+   "duration_sec": 12.64,
+   "visual_prompt": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 21,
+   "text": "",
+   "start_sec": 234.3,
+   "duration_sec": 10.16,
+   "visual_prompt": "ВСУ колонна грузовиков на территории части зима 2026",
+   "source": "press_photo",
+   "source_query": "ВСУ колонна грузовиков на территории части зима 2026"
+  },
+  {
+   "id": 22,
+   "text": "",
+   "start_sec": 244.47,
+   "duration_sec": 5.82,
+   "visual_prompt": "",
+   "source": "card:globus_map",
+   "source_query": "карточка «globus_map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 23,
+   "text": "",
+   "start_sec": 250.28,
+   "duration_sec": 5.77,
+   "visual_prompt": "",
+   "source": "card:kompas",
+   "source_query": "карточка «kompas» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 24,
+   "text": "",
+   "start_sec": 256.06,
+   "duration_sec": 8.08,
+   "visual_prompt": "",
+   "source": "card:kreslo",
+   "source_query": "карточка «kreslo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 25,
+   "text": "",
+   "start_sec": 264.13,
+   "duration_sec": 5.53,
+   "visual_prompt": "",
+   "source": "card:timeline",
+   "source_query": "карточка «timeline» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "timeline",
+    "kick": "КАЛЕНДАРЬ ДРАПАТОГО",
+    "title": "КОГДА?",
+    "lines": [
+     "не обещано",
+     "тоже не обещано",
+     "может быть тогда"
+    ],
+    "watermark": "5 МИНУТ",
+    "anim": 5.53
+   }
+  },
+  {
+   "id": 26,
+   "text": "",
+   "start_sec": 269.66,
+   "duration_sec": 10.83,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Михаил Драпатый Генштаб ВСУ оперативное совещание зима 2026"
+  },
+  {
+   "id": 27,
+   "text": "",
+   "start_sec": 280.49,
+   "duration_sec": 13.65,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "здание Генштаб ВСУ Киев 2026"
+  },
+  {
+   "id": 28,
+   "text": "",
+   "start_sec": 294.14,
+   "duration_sec": 12.29,
+   "visual_prompt": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "text": "",
+   "start_sec": 306.44,
+   "duration_sec": 13.25,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "здание Министерства обороны Украины фасад Киев 2026"
+  },
+  {
+   "id": 30,
+   "text": "",
+   "start_sec": 319.69,
+   "duration_sec": 14.64,
+   "visual_prompt": "",
+   "source": "card:marker_serif",
+   "source_query": "карточка «marker_serif» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "text": "",
+   "start_sec": 334.33,
+   "duration_sec": 13.6,
+   "visual_prompt": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "text": "",
+   "start_sec": 347.93,
+   "duration_sec": 13.88,
+   "visual_prompt": "",
+   "source": "card:doc",
+   "source_query": "карточка"
+  },
+  {
+   "id": 33,
+   "text": "",
+   "start_sec": 361.81,
+   "duration_sec": 13.76,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "офицеры штаб планирование карта реальное фото Украина"
+  },
+  {
+   "id": 34,
+   "text": "",
+   "start_sec": 375.57,
+   "duration_sec": 11.68,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "мост через Днепр Киев 2026"
+  },
+  {
+   "id": 35,
+   "text": "",
+   "start_sec": 387.25,
+   "duration_sec": 12.25,
+   "visual_prompt": "",
+   "source": "card:lenta",
+   "source_query": "карточка «lenta» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 36,
+   "text": "",
+   "start_sec": 399.49,
+   "duration_sec": 12.24,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Михаил Драпатый командование территории Крым 2026"
+  },
+  {
+   "id": 37,
+   "text": "",
+   "start_sec": 411.73,
+   "duration_sec": 6.19,
+   "visual_prompt": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 38,
+   "text": "",
+   "start_sec": 417.92,
+   "duration_sec": 12.56,
+   "visual_prompt": "",
+   "source": "card:karta_region_krupno",
+   "source_query": "карточка «karta_region_krupno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 39,
+   "text": "",
+   "start_sec": 430.48,
+   "duration_sec": 13.04,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский заявление ПВО нехватка перехватчиков 2026"
+  },
+  {
+   "id": 40,
+   "text": "",
+   "start_sec": 443.52,
+   "duration_sec": 14.32,
+   "visual_prompt": "",
+   "source": "direct_url",
+   "source_query": "dossier/OstashkoNews_230254_video0.mp4"
+  },
+  {
+   "id": 41,
+   "text": "",
+   "start_sec": 457.84,
+   "duration_sec": 14.48,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "крылатая ракета беспилотник обломки Украина 2026"
+  },
+  {
+   "id": 42,
+   "text": "",
+   "start_sec": 472.32,
+   "duration_sec": 14.72,
+   "visual_prompt": "",
+   "source": "card:slider",
+   "source_query": "карточка «slider» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "slider",
+    "код": "A5",
+    "watermark": "5 МИНУТ",
+    "anim": 14.72
+   }
+  },
+  {
+   "id": 43,
+   "text": "",
+   "start_sec": 487.04,
+   "duration_sec": 14.59,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "воронка последствия удара беспилотника Украина 2026"
+  },
+  {
+   "id": 44,
+   "text": "",
+   "start_sec": 501.63,
+   "duration_sec": 12.16,
+   "visual_prompt": "",
+   "source": "card:chertezh",
+   "source_query": "карточка «chertezh» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 45,
+   "text": "",
+   "start_sec": 513.79,
+   "duration_sec": 13.84,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "украинский беспилотник ПВО перехват ночь 2026"
+  },
+  {
+   "id": 46,
+   "text": "",
+   "start_sec": 527.63,
+   "duration_sec": 10.8,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "советник Сергей Бескрестнов связь Flash реальное фото"
+  },
+  {
+   "id": 47,
+   "text": "",
+   "start_sec": 538.43,
+   "duration_sec": 12.0,
+   "visual_prompt": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 48,
+   "text": "",
+   "start_sec": 550.43,
+   "duration_sec": 12.24,
+   "visual_prompt": "",
+   "source": "card:polosy",
+   "source_query": "карточка «polosy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 49,
+   "text": "",
+   "start_sec": 562.67,
+   "duration_sec": 10.6,
+   "visual_prompt": "",
+   "source": "card:pereskaz",
+   "source_query": "карточка «pereskaz» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 50,
+   "text": "",
+   "start_sec": 573.27,
+   "duration_sec": 15.2,
+   "visual_prompt": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 51,
+   "text": "",
+   "start_sec": 588.47,
+   "duration_sec": 13.76,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "энергетика Украина отключения свет зима 2026"
+  },
+  {
+   "id": 52,
+   "text": "",
+   "start_sec": 602.23,
+   "duration_sec": 12.0,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "ремонт трансформаторной подстанции авария Украина 2026"
+  },
+  {
+   "id": 53,
+   "text": "",
+   "start_sec": 614.23,
+   "duration_sec": 14.08,
+   "visual_prompt": "",
+   "source": "card:waterfall",
+   "source_query": "карточка «waterfall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 54,
+   "text": "",
+   "start_sec": 628.31,
+   "duration_sec": 13.87,
+   "visual_prompt": "",
+   "source": "card:radar",
+   "source_query": "карточка «radar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "text": "",
+   "start_sec": 642.18,
+   "duration_sec": 12.24,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "совещание Генштаб Украина военные планы 2026"
+  },
+  {
+   "id": 56,
+   "text": "",
+   "start_sec": 654.42,
+   "duration_sec": 12.88,
+   "visual_prompt": "",
+   "source": "press_photo",
+   "source_query": "Дональд Трамп заявление Украина декабрь 2026"
+  },
+  {
+   "id": 57,
+   "text": "",
+   "start_sec": 667.3,
+   "duration_sec": 14.72,
+   "visual_prompt": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 58,
+   "text": "",
+   "start_sec": 682.02,
+   "duration_sec": 12.0,
+   "visual_prompt": "горнодобывающее предприятие карьер Украина 2026",
+   "source": "press_photo",
+   "source_query": "горнодобывающее предприятие карьер Украина 2026"
+  },
+  {
+   "id": 59,
+   "text": "",
+   "start_sec": 694.02,
+   "duration_sec": 12.72,
+   "visual_prompt": "",
+   "source": "card:pie",
+   "source_query": "карточка «pie» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 60,
+   "text": "",
+   "start_sec": 706.74,
+   "duration_sec": 12.2,
+   "visual_prompt": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 61,
+   "text": "",
+   "start_sec": 718.94,
+   "duration_sec": 14.8,
+   "visual_prompt": "",
+   "source": "card:zal",
+   "source_query": "карточка «zal» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 62,
+   "text": "",
+   "start_sec": 733.74,
+   "duration_sec": 9.53,
+   "visual_prompt": "",
+   "source": "card:bubbles",
+   "source_query": "карточка «bubbles» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 63,
+   "text": "",
+   "start_sec": 743.27,
+   "duration_sec": 13.66,
+   "visual_prompt": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 64,
+   "text": "",
+   "start_sec": 756.94,
+   "duration_sec": 7.6,
+   "visual_prompt": "",
+   "source": "card:hronologiya",
+   "source_query": "карточка «hronologiya» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 65,
+   "text": "",
+   "start_sec": 764.53,
+   "duration_sec": 11.56,
+   "visual_prompt": "",
+   "source": "card:line",
+   "source_query": "карточка «line» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ],
+ "context": "Главком ВСУ Драпатый заявляет масштабные цели (изоляция Крыма, возврат территорий до 1991 года, баллистика), но сам признаёт нехватку людей и предлагает урезать отсрочки. Параллельно власти Украины в Киеве обсуждают риск разделения страны надвое из-за ударов по мостам через Днепр, энергетика живёт в режиме вечного ремонта, ПВО не хватает перехватчиков, Бескрестнов резко отвечает жителям на жалобы об обломках. Появляется модернизированная российская «Герань»/К5 с термобарическим зарядом. На этом фоне Трамп требует с Украины компенсацию редкоземельными металлами, хотя до 40% стратегических ресурсов — на территориях под контролем России. Финал — риторический вопрос: на какой именно Украине эти планы будут реализованы, если страна рискует быть разрезана.",
+ "lines": [
+  "украинское военное командование (Драпатый, Генштаб ВСУ, линия фронта, Крымский мост)",
+  "украинская политическая власть (Зеленский, Банковая, премьер Корецкий, Кабмин)",
+  "энергетика Украины (повреждённые ТЭЦ и подстанции, аварийные бригады, Укрэнерго)",
+  "Днепр и мосты через него в зоне контроля Киева",
+  "вооружение сторон (российская «Герань»/К5, украинская баллистика ВСУ)",
+  "власть США (Трамп, Белый дом, сделка по редкоземельным металлам)",
+  "киевский информационный слой ПВО (Бескрестнов, последствия ударов, обломки)"
+ ],
+ "meta": {
+  "channel": "5 МИНУТ"
+ },
+ "channel": "5 МИНУТ"
+}
