@@ -1,0 +1,84 @@
+{
+  "anchor": "top",
+  "9": {
+    "text": {
+      "words": "СЛАБАЯ ПОЗИЦИЯ",
+      "pos": "tr",
+      "color": "yellow",
+      "at": 0.6,
+      "sound": "ding"
+    }
+  },
+  "15": {
+    "text": {
+      "words": "ЛИНИЯ ФРОНТА",
+      "pos": "mc",
+      "color": "red",
+      "at": 0.6,
+      "sound": "whoosh"
+    }
+  },
+  "27": {
+    "text": {
+      "words": "БУДУЩИЕ ГЛАВКОМЫ",
+      "pos": "tc",
+      "color": "red",
+      "at": 0.6,
+      "sound": "whoosh"
+    }
+  },
+  "34": {
+    "text": {
+      "words": "УДАР ПО ДНЕПРУ",
+      "pos": "tc",
+      "color": "white",
+      "at": 0.6,
+      "sound": "ding"
+    }
+  },
+  "40": {
+    "text": {
+      "words": "НОВАЯ «ГЕРАНЬ»",
+      "pos": "tl",
+      "color": "yellow",
+      "at": 0.6,
+      "sound": "whoosh"
+    }
+  },
+  "46": {
+    "text": {
+      "words": "ОТВЕТ СОВЕТНИКА",
+      "pos": "tr",
+      "color": "red",
+      "at": 0.6,
+      "sound": "zatvor"
+    }
+  },
+  "52": {
+    "text": {
+      "words": "ЛАТАЮТ ДЫРЫ",
+      "pos": "mc",
+      "color": "orange",
+      "at": 0.6,
+      "sound": "pop"
+    }
+  },
+  "58": {
+    "text": {
+      "words": "ВОЗВРАТ ДЕНЕГ",
+      "pos": "ml",
+      "color": "green",
+      "at": 0.6,
+      "sound": "ding"
+    }
+  },
+  "3": {
+    "text": {
+      "words": "УДАРЫ ПО МОСТУ",
+      "pos": "tl",
+      "color": "white",
+      "at": 0.6,
+      "sound": "pop"
+    }
+  }
+}
