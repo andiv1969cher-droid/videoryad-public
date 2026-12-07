@@ -3,82 +3,109 @@
   "9": {
     "text": {
       "words": "СЛАБАЯ ПОЗИЦИЯ",
-      "pos": "tr",
       "color": "yellow",
+      "pos": "tr",
+      "font": "default",
+      "sound": "ding",
       "at": 0.6,
-      "sound": "ding"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "15": {
     "text": {
       "words": "ЛИНИЯ ФРОНТА",
-      "pos": "mc",
       "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
       "at": 0.6,
-      "sound": "whoosh"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "27": {
     "text": {
       "words": "БУДУЩИЕ ГЛАВКОМЫ",
-      "pos": "tc",
       "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
       "at": 0.6,
-      "sound": "whoosh"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "34": {
     "text": {
       "words": "УДАР ПО ДНЕПРУ",
-      "pos": "tc",
       "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
       "at": 0.6,
-      "sound": "ding"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "40": {
     "text": {
       "words": "НОВАЯ «ГЕРАНЬ»",
-      "pos": "tl",
       "color": "yellow",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
       "at": 0.6,
-      "sound": "whoosh"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "46": {
     "text": {
       "words": "ОТВЕТ СОВЕТНИКА",
-      "pos": "tr",
       "color": "red",
+      "pos": "tr",
+      "font": "default",
+      "sound": "zatvor",
       "at": 0.6,
-      "sound": "zatvor"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "52": {
     "text": {
       "words": "ЛАТАЮТ ДЫРЫ",
-      "pos": "mc",
       "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "pop",
       "at": 0.6,
-      "sound": "pop"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "58": {
     "text": {
       "words": "ВОЗВРАТ ДЕНЕГ",
-      "pos": "ml",
       "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
       "at": 0.6,
-      "sound": "ding"
+      "scale": 1.0,
+      "approved": true
     }
   },
   "3": {
     "text": {
       "words": "УДАРЫ ПО МОСТУ",
-      "pos": "tl",
       "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
       "at": 0.6,
-      "sound": "pop"
+      "scale": 1.0,
+      "approved": true
     }
   }
 }
