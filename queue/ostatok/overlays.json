@@ -1,0 +1,98 @@
+{
+ "8": {
+  "text": {
+   "words": "НАПОМИНАНИЕ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "17": {
+  "text": {
+   "words": "СЛОВО МИР",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "25": {
+  "text": {
+   "words": "ВОЕННЫЕ БЮДЖЕТЫ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "33": {
+  "text": {
+   "words": "СПОР О КАРТАХ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "42": {
+  "text": {
+   "words": "СВЯЗЬ ПОД УДАРОМ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "50": {
+  "text": {
+   "words": "ЛИТИЙ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "58": {
+  "text": {
+   "words": "ПРОМЫШЛЕННЫЙ СПАД",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "67": {
+  "text": {
+   "words": "АДГ У ВЛАСТИ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "75": {
+  "text": {
+   "words": "ВЫБОРЫ 2027",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "83": {
+  "text": {
+   "words": "ТЕНЕВОЙ ФЛОТ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "91": {
+  "text": {
+   "words": "НЕЗАВИСИМЫЕ СМИ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ },
+ "99": {
+  "text": {
+   "words": "ЦЕНА ПЕРЕГОВОРОВ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.1
+  }
+ }
+}
