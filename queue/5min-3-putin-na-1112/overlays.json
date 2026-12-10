@@ -1,0 +1,84 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "УСЛОВИЯ МОСКВЫ",
+   "pos": "tc",
+   "at": 0.6,
+   "color": "yellow",
+   "sound": "whoosh"
+  }
+ },
+ "6": {
+  "text": {
+   "words": "СВОЯ ПОБЕДА",
+   "pos": "tl",
+   "at": 0.6,
+   "color": "white",
+   "sound": "pop"
+  }
+ },
+ "13": {
+  "text": {
+   "words": "ПОДПИШЕМ",
+   "pos": "mc",
+   "at": 0.5,
+   "color": "red",
+   "sound": "ding"
+  }
+ },
+ "17": {
+  "text": {
+   "words": "КТО ВИНОВАТ",
+   "pos": "tr",
+   "at": 0.6,
+   "color": "orange",
+   "sound": "zatvor"
+  }
+ },
+ "25": {
+  "text": {
+   "words": "ТРЕЩИНА В ПЛАНЕ",
+   "pos": "ml",
+   "at": 0.6,
+   "color": "green",
+   "sound": "whoosh"
+  }
+ },
+ "32": {
+  "text": {
+   "words": "УДОБНАЯ ЛОВУШКА",
+   "pos": "mr",
+   "at": 0.5,
+   "color": "yellow",
+   "sound": "pop"
+  }
+ },
+ "41": {
+  "text": {
+   "words": "ВИНОВАТА ЕВРОПА",
+   "pos": "tc",
+   "at": 0.6,
+   "color": "white",
+   "sound": "ding"
+  }
+ },
+ "51": {
+  "text": {
+   "words": "НУЖЕН РЕЗУЛЬТАТ",
+   "pos": "tl",
+   "at": 0.5,
+   "color": "red",
+   "sound": "zatvor"
+  }
+ },
+ "60": {
+  "text": {
+   "words": "ХУДШИЙ СЦЕНАРИЙ",
+   "pos": "mc",
+   "at": 0.6,
+   "color": "orange",
+   "sound": "whoosh"
+  }
+ }
+}
