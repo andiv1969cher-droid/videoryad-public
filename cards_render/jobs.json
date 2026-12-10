@@ -1,0 +1,31 @@
+[
+ {
+  "scene": 18,
+  "view": "charts.waterfall",
+  "dur": 10.0,
+  "anim": 10.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "помощь",
+    "value": 3.0
+   },
+   "steps": [
+    {
+     "label": "просит",
+     "value": 4.0
+    },
+    {
+     "label": "объясняют",
+     "value": 2.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
