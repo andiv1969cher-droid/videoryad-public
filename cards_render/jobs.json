@@ -15,19 +15,6 @@
   }
  },
  {
-  "scene": 3,
-  "view": "tape",
-  "dur": 9.1,
-  "anim": 2.4,
-  "tail_zoom": 0.04,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "text": "Военные РФ подавляют Starlink прямо во время боёв",
-   "watermark": "5 МИНУТ"
-  }
- },
- {
   "scene": 4,
   "view": "otschet_dney",
   "dur": 13.0,
@@ -207,64 +194,6 @@
   }
  },
  {
-  "scene": 15,
-  "view": "sceny.kreslo",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 7.3,
-  "channel": "5 МИНУТ",
-  "watermark": "5 МИНУТ",
-  "cfg": {
-   "view": "kreslo",
-   "seconds": 7.3,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "Погиб подполковник Деревянко",
-    "channel": "5 МИНУТ",
-    "watermark": "5 МИНУТ",
-    "dur": 7.3,
-    "role": "командир батальона"
-   }
-  },
-  "kwargs": {
-   "text": "Погиб подполковник Деревянко",
-   "channel": "5 МИНУТ",
-   "watermark": "5 МИНУТ",
-   "dur": 7.3,
-   "role": "командир батальона"
-  }
- },
- {
-  "scene": 17,
-  "view": "sceny.tribuna",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 11.0,
-  "channel": "5 МИНУТ",
-  "watermark": "5 МИНУТ",
-  "cfg": {
-   "view": "tribuna",
-   "seconds": 11.0,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "Устойчивее система не становится",
-    "channel": "5 МИНУТ",
-    "watermark": "5 МИНУТ",
-    "dur": 11.0,
-    "role": "военный аналитик"
-   }
-  },
-  "kwargs": {
-   "text": "Устойчивее система не становится",
-   "channel": "5 МИНУТ",
-   "watermark": "5 МИНУТ",
-   "dur": 11.0,
-   "role": "военный аналитик"
-  }
- },
- {
   "scene": 18,
   "view": "stroki_faktov",
   "dur": 11.3,
@@ -283,24 +212,24 @@
   }
  },
  {
-  "scene": 21,
-  "view": "tezisy_kartinka",
-  "dur": 7.3,
-  "anim": 2.6,
+  "scene": 19,
+  "view": "video_okno.video_okno",
+  "dur": 11.4,
+  "anim": 11.4,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "items": [
-    {
-     "text": "Цели операции должны быть выполнены",
-     "photo": ""
-    },
-    {
-     "text": "Стратегическая инициатива в руках России",
-     "photo": ""
-    }
+   "photo": "cards/photo/card_019.jpg",
+   "rows": [
+    "Освобождение ДНР — главная задача",
+    "Продолжить удары по ВПК и логистике"
    ],
+   "kick": "Встреча с Герасимовым",
+   "caption": "Путин назвал полное освобождение ДНР главной задачей",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.4,
    "watermark": "5 МИНУТ"
   }
  },
@@ -496,26 +425,6 @@
   }
  },
  {
-  "scene": 44,
-  "view": "video_okno.video_okno",
-  "dur": 13.1,
-  "anim": 13.1,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "video": "cards/photo/card_044.mp4",
-   "rows": [
-    "Кушугум=контроль ВСУ"
-   ],
-   "caption": "Видео украинских военных в Кушугуме",
-   "side": "right",
-   "map_span": 14.0,
-   "dur": 13.1,
-   "watermark": "5 МИНУТ"
-  }
- },
- {
   "scene": 45,
   "view": "kartochka_naklon",
   "dur": 14.6,
@@ -575,25 +484,6 @@
    "channel": "5 МИНУТ",
    "dur": 9.0,
    "text": "Видео не заканчивает спор о контроле над городом",
-   "watermark": "5 МИНУТ"
-  }
- },
- {
-  "scene": 49,
-  "view": "video_okno.video_okno_dannye",
-  "dur": 12.5,
-  "anim": 12.5,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "video": "cards/photo/card_049.mp4",
-   "rows": [
-    "Балабино=контроль ВСУ"
-   ],
-   "caption": "Военные в кадре — чистые, выбритые",
-   "side": "right",
-   "dur": 12.5,
    "watermark": "5 МИНУТ"
   }
  },
@@ -692,24 +582,6 @@
   }
  },
  {
-  "scene": 55,
-  "view": "shtamp_lestnica",
-  "dur": 15.9,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 15.9,
-   "items": [
-    "USAID финансирует независимые СМИ",
-    "OCCRP получает поддержку для немецкого медиарынка"
-   ],
-   "watermark": "5 МИНУТ"
-  }
- },
- {
   "scene": 56,
   "view": "paper_typed",
   "dur": 11.5,
@@ -719,24 +591,6 @@
   "channel": "5 МИНУТ",
   "kwargs": {
    "text": "Кто платит зарплату, от того и зависит — вся независимость СМИ держится на этом простом правиле",
-   "watermark": "5 МИНУТ"
-  }
- },
- {
-  "scene": 57,
-  "view": "tezisy_nomer",
-  "dur": 11.8,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 11.8,
-   "items": [
-    "Независимость не выдаётся с логотипом",
-    "Платит зарплату — тот и решает"
-   ],
    "watermark": "5 МИНУТ"
   }
  },
@@ -801,24 +655,6 @@
     "Генштаб РФ=готова операция",
     "DeepState=другая дистанция"
    ]
-  }
- },
- {
-  "scene": 61,
-  "view": "cheklist",
-  "dur": 6.1,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 6.1,
-   "items": [
-    "Пожары у Запорожстали (снимки НАСА)",
-    "Запорожью присвоено звание города-героя"
-   ],
-   "watermark": "5 МИНУТ"
   }
  },
  {
