@@ -1,0 +1,111 @@
+{
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "УСЛОВИЯ МОСКВЫ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "6": {
+    "text": {
+      "words": "СВОЯ ПОБЕДА",
+      "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "13": {
+    "text": {
+      "words": "ПОДПИШЕМ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "17": {
+    "text": {
+      "words": "КТО ВИНОВАТ",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "25": {
+    "text": {
+      "words": "ТРЕЩИНА В ПЛАНЕ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "32": {
+    "text": {
+      "words": "УДОБНАЯ ЛОВУШКА",
+      "color": "yellow",
+      "pos": "mr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "41": {
+    "text": {
+      "words": "ВИНОВАТА ЕВРОПА",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "51": {
+    "text": {
+      "words": "НУЖЕН РЕЗУЛЬТАТ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "60": {
+    "text": {
+      "words": "ХУДШИЙ СЦЕНАРИЙ",
+      "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.6,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
