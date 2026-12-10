@@ -1,0 +1,599 @@
+[
+ {
+  "scene": 3,
+  "view": "kartoteka",
+  "dur": 9.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.36,
+   "accent": "ПЕСКОВ",
+   "kick": "ПЕРЕГОВОРЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "zal_slova",
+  "dur": 11.28,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.28,
+   "sheets": [],
+   "text": "У всех свои условия мира",
+   "na_polu": "МОСКВА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "poisk_naydeno",
+  "dur": 11.79,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.79,
+   "text": "условия переговоров Москва декабрь 2026",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "chertezh",
+  "dur": 9.28,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.28,
+   "accent": "ОПК РОССИИ",
+   "items": [
+    "новое вооружение",
+    "рост производства"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "doc",
+  "dur": 10.19,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "недостаточная поддержка временами минимальна",
+   "kick": "ПОЗИЦИЯ",
+   "title": "ЗАЯВЛЕНИЕ",
+   "source": "комментарий",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "nochnoy_dom",
+  "dur": 10.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.19,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 10.19,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "И тут Зеленский проходит ещё дальше",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.19,
+    "sobytiya": [
+     "приоритетов",
+     "И тут Зеленский проходит",
+     "Стив Уиткофф и Джаред"
+    ],
+    "рол_номер": 1
+   }
+  },
+  "kwargs": {
+   "text": "И тут Зеленский проходит ещё дальше",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.19,
+   "sobytiya": [
+    "приоритетов",
+    "И тут Зеленский проходит",
+    "Стив Уиткофф и Джаред"
+   ],
+   "рол_номер": 1
+  }
+ },
+ {
+  "scene": 24,
+  "view": "zal_efir",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.6,
+   "sheets": [],
+   "text": "Путин придёт, когда решит сам",
+   "say": "Посланники не убедят Москву",
+   "author": "Владимир Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "otbivka",
+  "dur": 10.92,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.92,
+   "accent": "ПЕРЕГОВОРЫ",
+   "kick": "ОЖИДАНИЯ СТОРОН",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.08,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 12.08,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Теперь новая история",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.08
+   }
+  },
+  "kwargs": {
+   "text": "Теперь новая история",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.08
+  }
+ },
+ {
+  "scene": 31,
+  "view": "tape",
+  "dur": 10.0,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский объясняет, что переговорщики неправильно понимают Путина",
+   "accent": "Путина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.36,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 13.36,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Только тут возникает один маленький вопрос",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.36,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "Только тут возникает один маленький вопрос",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.36,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "quote",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Поэтому одни говорят, что к миру не готова Россия",
+   "accent": "Россия",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "kalendar",
+  "dur": 12.35,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.35,
+   "accent": "ДЕКАБРЬ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "zona_svechenie",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Брюссель",
+   "lon_c": 4.35,
+   "lat_c": 50.85,
+   "country": "",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "paper_hand",
+  "dur": 13.68,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Вот поэтому старая мысль о том, что каждая сторона считает себя сильнее",
+   "accent": "сторона",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "marker_serif",
+  "dur": 13.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Что можно предложить всем, чтобы все согласились?",
+   "accent": "можно",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "karta_koltso",
+  "dur": 12.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.56,
+   "lon_c": 4.35,
+   "lat_c": 50.85,
+   "span": 14.0,
+   "accent": "Брюссель",
+   "kick": "МЕСТО ЕВРОПЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "pismo",
+  "dur": 10.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.96,
+   "text": "Что делать европейским правительствам, которые вложились в свою линию по Украине?",
+   "author": "БРЮССЕЛЬ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "charts.network",
+  "dur": 12.56,
+  "anim": 12.56,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "США",
+     "label": "США",
+     "weight": 3.0
+    },
+    {
+     "id": "Украина",
+     "label": "Украина",
+     "weight": 3.0
+    }
+   ],
+   "links": [
+    {
+     "from": "США",
+     "to": "Украина",
+     "weight": 3.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "pull",
+  "dur": 12.88,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Тогда звучало Москва должна говорить, дата нужна, процесс надо запускать",
+   "accent": "Москва",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "kompas",
+  "dur": 11.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.12,
+   "accent": "ЕВРОПА НЕ ГЛАВНАЯ",
+   "value": "З",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "duel",
+  "dur": 12.64,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "а миры у всех разные",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "судя по публичной позиции российского руководства",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "charts.cartogram",
+  "dur": 13.65,
+  "anim": 13.65,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Украина"
+   ],
+   "accent": [
+    "Россия"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "charts.cartogram",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Украина",
+    "США"
+   ],
+   "mode": "bubble",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "dokument_podsvetka",
+  "dur": 11.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.84,
+   "text": "И вот тут начинается самый неприятный вопрос. Обязательно ли это будет полное принятие всего пакета одной стороны? Нет. В реальной сделке отдельные пункты могут двигаться, менять форму,",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "dok_word",
+  "dur": 13.79,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "НЕ ГОТОВЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "liniya_do_daty",
+  "dur": 10.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.24,
+   "value": "2026",
+   "accent": "ПЕРЕГОВОРЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "charts.line",
+  "dur": 10.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "начало переговоров",
+    "продолжение процесса",
+    "новый раунд"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "хроника",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.15,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 11.15,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "КТО ПЕРВЫЙ ИЗМЕНИТ УСЛОВИЕ",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.15,
+    "repliki_": [
+     "ЕВРОПА|кто первым изменит условие",
+     "РОССИЯ|результат должен быть",
+     "США|сделка нужна сейчас",
+     "УКРАИНА|вопрос открыт"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "КТО ПЕРВЫЙ ИЗМЕНИТ УСЛОВИЕ",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.15,
+   "repliki_": [
+    "ЕВРОПА|кто первым изменит условие",
+    "РОССИЯ|результат должен быть",
+    "США|сделка нужна сейчас",
+    "УКРАИНА|вопрос открыт"
+   ]
+  }
+ },
+ {
+  "scene": 65,
+  "view": "zal_pol",
+  "dur": 12.41,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.41,
+   "sheets": [],
+   "text": "Все за мир, но каждый за свой",
+   "na_polu": "УСЛОВИЯ",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
