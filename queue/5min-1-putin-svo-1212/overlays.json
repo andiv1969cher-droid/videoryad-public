@@ -1,67 +1,99 @@
 {
- "anchor": "top",
- "1": {
-  "text": {
-   "words": "НЕ ОБЕЩАЛ",
-   "pos": "tc",
-   "at": 0.3,
-   "sound": "pop"
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "НЕ ОБЕЩАЛ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "9": {
+    "text": {
+      "words": "ГОТОВА ОТКАЗАТЬСЯ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "13": {
+    "text": {
+      "words": "ЛЮДИ, ДОМА, РАБОТА",
+      "color": "green",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "20": {
+    "text": {
+      "words": "РАЗВОРОТ",
+      "color": "white",
+      "pos": "mr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "27": {
+    "text": {
+      "words": "КАПИТУЛЯЦИЯ",
+      "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "39": {
+    "text": {
+      "words": "ДРОНЫ И РАКЕТЫ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "60": {
+    "text": {
+      "words": "СТАБИЛЬНОСТЬ",
+      "color": "white",
+      "pos": "mr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "69": {
+    "text": {
+      "words": "НЕ РЕШАЕТ СПОР",
+      "color": "orange",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
   }
- },
- "9": {
-  "text": {
-   "words": "ГОТОВА ОТКАЗАТЬСЯ",
-   "pos": "ml",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "13": {
-  "text": {
-   "words": "ЛЮДИ, ДОМА, РАБОТА",
-   "pos": "tc",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "20": {
-  "text": {
-   "words": "РАЗВОРОТ",
-   "pos": "mr",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "27": {
-  "text": {
-   "words": "КАПИТУЛЯЦИЯ",
-   "pos": "tc",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "39": {
-  "text": {
-   "words": "ДРОНЫ И РАКЕТЫ",
-   "pos": "ml",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "60": {
-  "text": {
-   "words": "СТАБИЛЬНОСТЬ",
-   "pos": "mr",
-   "at": 0.3,
-   "sound": "pop"
-  }
- },
- "69": {
-  "text": {
-   "words": "НЕ РЕШАЕТ СПОР",
-   "pos": "tc",
-   "at": 0.3,
-   "sound": "pop"
-  }
- }
 }
