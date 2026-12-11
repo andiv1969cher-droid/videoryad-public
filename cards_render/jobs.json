@@ -1,0 +1,90 @@
+[
+ {
+  "scene": 7,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.2,
+  "anim": 10.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "images/scene_007.jpg",
+   "rows": [
+    "Прямая линия, 2026"
+   ],
+   "kick": "ПРЯМАЯ ЛИНИЯ",
+   "caption": "Смысл заявления довольно простой",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.2,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 3.5,
+  "anim": 3.5,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_042.jpg",
+   "rows": [
+    "Прямая линия, 2026"
+   ],
+   "kick": "ПРЯМАЯ ЛИНИЯ",
+   "caption": "А теперь вспомним ещё одну деталь",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 3.5,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.8,
+  "anim": 12.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_061.jpg",
+   "rows": [
+    "Прямая линия, 2026"
+   ],
+   "kick": "ПРЯМАЯ ЛИНИЯ",
+   "caption": "Она ждёт, когда условия изменятся",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.8,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_070.jpg",
+   "rows": [
+    "Прямая линия, 2026"
+   ],
+   "kick": "ПРЯМАЯ ЛИНИЯ",
+   "caption": "Они не дают конечной точки",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 11.9,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
