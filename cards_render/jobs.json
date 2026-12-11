@@ -1,604 +1,908 @@
 [
  {
-  "scene": 4,
+  "scene": 2,
   "view": "zal_slova",
   "card_view": "zal_slova",
-  "dur": 3.5,
+  "dur": 9.8,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
    "channel": "5 МИНУТ",
-   "dur": 3.5,
-   "sheets": [],
-   "text": "ФОРМУЛИРОВКА КРАСИВАЯ",
-   "na_polu": "РЕШЕНИЕ УЖЕ ПРИНЯТО",
+   "dur": 9.8,
+   "sheets": [
+    "сколько интересного мы узнаём задним",
+    "Хотелось бы теперь узнать, о чём"
+   ],
+   "text": "А то, когда нам об этом расскажут",
+   "na_polu": "ХОТЕЛОСЬ",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 9,
-  "view": "video_okno.video_okno",
-  "card_view": "video_okno",
-  "dur": 8.2,
-  "anim": 8.2,
+  "scene": 4,
+  "view": "reshetka_schetchik",
+  "card_view": "reshetka_schetchik",
+  "dur": 11.55,
+  "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "video": "cards/photo/card_009.mp4",
-   "rows": [
-    "Иначе — рассуждения дилетантов"
-   ],
-   "caption": "Путин: сравнить ядерные потенциалы, прежде чем угрожать России",
-   "side": "left",
-   "map_span": 14.0,
-   "dur": 8.2,
+   "channel": "5 МИНУТ",
+   "dur": 11.55,
+   "value": "80 000",
+   "accent": "ЧЕЛОВЕК",
    "watermark": "5 МИНУТ"
   }
  },
  {
+  "scene": 11,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 8.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Годами нам объясняли",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.1
+   }
+  },
+  "kwargs": {
+   "text": "Годами нам объясняли",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.1
+  }
+ },
+ {
   "scene": 12,
-  "view": "pull",
-  "card_view": "pull",
-  "dur": 14.0,
-  "anim": 2.6,
-  "tail_zoom": 0.05,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 17.2,
+  "anim": 17.2,
+  "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "text": "Отношения сложные, разногласия огромные — но когда директор ФБР едет в Москву, нужны несколько дней без сюрпризов",
+   "text": "Сухопутный коридор в Крым для России имеет почти сакральное военное значение",
+   "accent": "России",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "film.film_strip",
+  "card_view": "film",
+  "dur": 10.5,
+  "anim": 10.5,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "shots": [
+    "cards/photo/card_015.jpg",
+    "cards/photo/card_015_2.jpg",
+    "cards/photo/card_015_3.jpg",
+    "cards/photo/card_015_4.jpg"
+   ],
+   "title": "ФЛОМАСТЕРОМ",
+   "captions": [
+    "Дизельный-Генерато",
+    "Дизельный-Генерато",
+    "Дизельный-Генерато",
+    "Дизельный-Генерато"
+   ],
    "watermark": "5 МИНУТ"
   }
  },
  {
   "scene": 16,
-  "view": "charts.slope",
-  "card_view": "slope",
-  "dur": 5.5,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 13.3,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "items": [
-    {
-     "label": "Решение",
-     "from": 1.0,
-     "to": 1.0,
-     "to_label": "Исполнение"
-    },
-    {
-     "label": "Слова",
-     "from": 1.0,
-     "to": 1.0,
-     "to_label": "Дела"
-    }
-   ],
-   "left_label": "ПРИНЯТЬ",
-   "right_label": "ИСПОЛНИТЬ",
-   "source": "по словам источников",
-   "sobytiya": true,
+   "text": "Значит, когда предложение существовало, широкая публика о нём толком не знала",
+   "accent": "предложение",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 20,
-  "view": "zal_makety",
-  "card_view": "zal_makety",
-  "dur": 13.4,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
+  "scene": 18,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.1,
   "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 13.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Причём дальше ситуация стала ещё",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.1,
+    "sobytiya": [
+     "домами, а иногда и жизнью",
+     "Потом проходит время",
+     "Спасибо, очень своевременно",
+     "Причём дальше ситуация"
+    ],
+    "рол_номер": 1
+   }
+  },
   "kwargs": {
+   "text": "Причём дальше ситуация стала ещё",
    "channel": "5 МИНУТ",
-   "dur": 13.4,
-   "sheets": [],
-   "text": "ГАРАНТИИ: СИЛА, НЕ ПОДПИСЬ",
-   "makety": [
-    "ракета=ОБОРОНА",
-    "банк=РЕСУРСЫ"
+   "watermark": "5 МИНУТ",
+   "dur": 13.1,
+   "sobytiya": [
+    "домами, а иногда и жизнью",
+    "Потом проходит время",
+    "Спасибо, очень своевременно",
+    "Причём дальше ситуация"
    ],
-   "watermark": "5 МИНУТ"
+   "рол_номер": 1
   }
  },
  {
   "scene": 23,
-  "view": "shtamp_lestnica",
-  "card_view": "shtamp_lestnica",
-  "dur": 10.0,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.7,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 10.0,
-   "kick": "Что НЕ нужно для ответа",
-   "items": [
-    "Секретные документы",
-    "Комиссия",
-    "Расследование на тысячу страниц"
-   ],
+   "text": "Это именно версия, но она хорошо показывает, как во время войны действия одной стороны меняют цену следующего предложения другой стороны",
+   "mark": "ПРЕДЛОЖЕНИЯ",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 24,
-  "view": "otbivka",
-  "card_view": "otbivka",
-  "dur": 15.9,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 15.9,
-   "accent": "НЕУДОБНЫЙ ВОПРОС",
-   "kick": "Если подделка — зачем возвращаться?",
-   "watermark": "5 МИНУТ"
-  }
- },
- {
-  "scene": 25,
-  "view": "charts.network",
-  "card_view": "network",
-  "dur": 6.5,
-  "anim": 6.5,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "nodes": [
-    {
-     "id": "США",
-     "label": "США",
-     "weight": 2.0
-    },
-    {
-     "id": "Россия",
-     "label": "Россия",
-     "weight": 2.0
-    },
-    {
-     "id": "Украина",
-     "label": "Украина",
-     "weight": 2.0
-    }
-   ],
-   "links": [
-    {
-     "from": "США",
-     "to": "Россия",
-     "weight": 1.0
-    },
-    {
-     "from": "США",
-     "to": "Украина",
-     "weight": 1.0
-    },
-    {
-     "from": "Россия",
-     "to": "Украина",
-     "weight": 1.0
-    }
-   ],
-   "watermark": "5 МИНУТ"
-  }
- },
- {
-  "scene": 26,
-  "view": "sceny.prolog",
+  "scene": 28,
+  "view": "sceny.tribuna",
   "mode": "cli",
   "script": "sceny_cli.py",
-  "dur": 11.0,
+  "dur": 11.7,
   "channel": "5 МИНУТ",
   "watermark": "5 МИНУТ",
   "cfg": {
-   "view": "prolog",
-   "seconds": 11.0,
+   "view": "tribuna",
+   "seconds": 11.7,
    "fps": 30,
    "t0": 0.0,
    "kwargs": {
-    "text": "ПОДПИШИСЬ СЕЙЧАС",
+    "text": "США требуют сложить оружие",
     "channel": "5 МИНУТ",
     "watermark": "5 МИНУТ",
-    "dur": 11.0
+    "dur": 11.7,
+    "role": "госсекретарь США"
    }
   },
   "kwargs": {
-   "text": "ПОДПИШИСЬ СЕЙЧАС",
+   "text": "США требуют сложить оружие",
    "channel": "5 МИНУТ",
    "watermark": "5 МИНУТ",
-   "dur": 11.0
+   "dur": 11.7,
+   "role": "госсекретарь США"
   }
  },
  {
-  "scene": 31,
+  "scene": 29,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Вот как это уже звучит в публичном разговоре о войне",
+   "words": [
+    "ИТОГ",
+    "ПРОВАЛ"
+   ],
+   "sheets": [
+    "Безоговорочная капитуляция",
+    "Рубио не сказал, что Украина обязана",
+    "Он назвал капитуляцию одним из двух",
+    "капитулировать прямо сейчас",
+    "один из двух способов",
+    "окончания войны"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Но само слово уже лежит на столе",
+   "accent": "слово",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 10.5,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Войны далеко не всегда заканчиваются красивым договором, где все довольные выходят из комнаты и жмут друг другу руки",
+   "accent": "договором",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 10.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Переговоры тоже бывают",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.5,
+    "repliki_": [
+     "РУБИО=безоговорочная капитуляция",
+     "ПУТИН=переговоры тоже бывают"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Переговоры тоже бывают",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.5,
+   "repliki_": [
+    "РУБИО=безоговорочная капитуляция",
+    "ПУТИН=переговоры тоже бывают"
+   ]
+  }
+ },
+ {
+  "scene": 34,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.6,
+   "items": [
+    "?остановка после Донецкой области",
+    "-срок окончания войны",
+    "-финальная точка переговоров"
+   ],
+   "kick": "ЧТО ОБЕЩАНО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 10.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Причём сам Путин не сказал, что после выхода на границы Донецкой области всё закончится",
+   "accent": "Путин",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.8,
+   "text": "БЕЗ СРОКА",
+   "accent": "Москва смотрит, что останется",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
   "view": "charts.cartogram",
   "card_view": "map_regions",
-  "dur": 8.3,
-  "anim": 8.3,
+  "dur": 10.9,
+  "anim": 10.9,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
    "data": [
-    "Калининградская область"
+    "Донецкая область",
+    "Запорожская область",
+    "Херсонская область"
    ],
+   "kick": "территория уже не единственный вопрос",
    "level": "region",
-   "admin": "Россия",
+   "admin": "Украина",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 34,
-  "view": "bars",
-  "dur": 11.3,
-  "anim": 11.3,
-  "tail_zoom": 0.0,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {},
-  "mode": "cli",
-  "script": "build_chart_bars.py",
-  "cfg": {
-   "title": "",
-   "caption": "",
-   "seconds": 11.3,
-   "bars": [
-    {
-     "label": "ПОЛЬСКАЯ АРМИЯ",
-     "value": 1.0,
-     "color": "EABD23"
-    },
-    {
-     "label": "ГРУППИРОВКА В КАЛИНИНГРАДЕ",
-     "value": 0.2,
-     "color": "B92526"
-    }
-   ]
-  }
- },
- {
   "scene": 40,
-  "view": "stroki_faktov",
-  "card_view": "stroki_faktov",
-  "dur": 8.8,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 10.6,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
    "channel": "5 МИНУТ",
-   "dur": 8.8,
-   "items": [
-    "Паритет=назван",
-    "Тактический перевес=назван",
-    "Вопрос=не закрыт"
-   ],
-   "kick": "ЦИФРЫ ВПЕЧАТЛЯЮТ",
+   "dur": 10.6,
+   "sheets": [],
+   "text": "СПОР ШИРЕ КАРТЫ",
+   "say": "Территория уже не единственный вопрос",
+   "author": "АНАЛИТИКА",
+   "role": "разбор переговоров",
    "watermark": "5 МИНУТ"
   }
  },
  {
   "scene": 41,
-  "view": "sceny.prohod",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 6.1,
-  "channel": "5 МИНУТ",
+  "view": "forces",
+  "dur": 9.8,
+  "anim": 9.8,
+  "tail_zoom": 0.06,
   "watermark": "5 МИНУТ",
-  "cfg": {
-   "view": "prohod",
-   "seconds": 6.1,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "ПОТЕНЦИАЛ ЕВРОПЫ",
-    "channel": "5 МИНУТ",
-    "watermark": "5 МИНУТ",
-    "dur": 6.1,
-    "tezisy": [
-     "Промышленность",
-     "Технологии",
-     "Население",
-     "Деньги"
-    ]
-   }
-  },
+  "channel": "5 МИНУТ",
   "kwargs": {
-   "text": "ПОТЕНЦИАЛ ЕВРОПЫ",
-   "channel": "5 МИНУТ",
+   "kick": "КАКИМ БУДЕТ МИР",
    "watermark": "5 МИНУТ",
-   "dur": 6.1,
-   "tezisy": [
-    "Промышленность",
-    "Технологии",
-    "Население",
-    "Деньги"
+   "rows": [
+    {
+     "who": "УКРАИНА",
+     "want": "военные возможности после войны"
+    },
+    {
+     "who": "РОССИЯ",
+     "want": "гарантии безопасности"
+    },
+    {
+     "who": "ЗАПАД",
+     "want": "отношения и контроль"
+    }
    ]
   }
  },
  {
-  "scene": 42,
-  "view": "pereskaz",
-  "card_view": "pereskaz",
-  "dur": 11.4,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 11.4,
-   "items": [
-    "Финансировать перевооружение годами",
-    "Строить заводы",
-    "Европа раздроблена"
-   ],
-   "watermark": "5 МИНУТ"
-  }
- },
- {
-  "scene": 43,
-  "view": "krupnoe_chislo",
-  "card_view": "krupnoe_chislo",
-  "dur": 13.8,
-  "anim": 2.6,
-  "tail_zoom": 0.045,
-  "watermark": "5 МИНУТ",
-  "channel": "5 МИНУТ",
-  "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 13.8,
-   "value": "100",
-   "accent": "МЛРД",
-   "kick": "На бумаге — не то же, что в строю",
-   "watermark": "5 МИНУТ"
-  }
- },
- {
   "scene": 44,
-  "view": "charts.waterfall",
-  "card_view": "waterfall",
-  "dur": 19.0,
-  "anim": 19.0,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 12.0,
+  "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "start": {
-    "label": "Не по щелчку пальцев",
-    "value": 1.0
-   },
-   "steps": [
+   "items": [
     {
-     "label": "Раздробленность Европы",
-     "value": 1.0
+     "label": "протокол",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "демонстрация позиции"
     },
     {
-     "label": "Общий раздражитель объединяет",
-     "value": 1.0
+     "label": "срочная встреча",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Москва не спешит"
     }
    ],
-   "end": {
-    "label": "ИТОГ"
-   },
+   "title": "Кто кому должен уступить площадку",
+   "source": "Москва",
    "sobytiya": true,
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 45,
-  "view": "zal_g01",
-  "card_view": "zal_g01",
+  "scene": 46,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
   "dur": 12.4,
   "anim": 12.4,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "channel": "5 МИНУТ",
+   "photo": "cards/photo/card_046.jpg",
+   "rows": [
+    "После Донбасса остановку никто не обещает"
+   ],
+   "kick": "После Донбасса",
+   "title": "ПРЯМАЯ ЛИНИЯ",
+   "side": "right",
+   "map_span": 14.0,
    "dur": 12.4,
-   "sheets": [],
-   "text": "Угроза должна пугать противника",
-   "kick": "Со временем это работает иначе",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 46,
-  "view": "polosy",
-  "card_view": "polosy",
-  "dur": 4.4,
+  "scene": 49,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 11.2,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
    "channel": "5 МИНУТ",
-   "dur": 4.4,
+   "dur": 11.2,
    "items": [
-    "Россия=650",
-    "США=800"
+    "формула применения=",
+    "красная линия=",
+    "сценарий силы="
    ],
-   "kick": "СПОР О БОЕГОЛОВКАХ",
+   "itog": "формулы нет",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 51,
-  "view": "strike",
-  "card_view": "strike",
-  "dur": 11.6,
-  "anim": 3.0,
-  "tail_zoom": 0.045,
+  "scene": 50,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 10.8,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "text": "Когда чрезвычайное предупреждение повторяют слишком часто, оно перестаёт восприниматься как чрезвычайное",
-   "struck": "чрезвычайное",
-   "fix": "ОБЫЧНОЕ",
+   "text": "Есть и другая версия отсутствие такой формулы не случайность, а элемент политической линии",
+   "accent": "политической",
    "watermark": "5 МИНУТ"
   }
  },
  {
   "scene": 52,
-  "view": "sortirovka",
-  "card_view": "sortirovka",
-  "dur": 10.5,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 12.2,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
    "channel": "5 МИНУТ",
-   "dur": 10.5,
-   "left": "ПРИВЫЧНОЕ",
-   "right": "ЧРЕЗВЫЧАЙНОЕ",
-   "items": [
-    "Риторика",
-    "Красная линия"
-   ],
+   "dur": 12.2,
+   "text": "что внутри российского общества есть запрос на более радикальные шаги, а значит нынешняя переговорная позиция не высечена в камне",
+   "accent": "запрос на более радикальные шаги",
+   "kick": "прямая линия · ядерная тема",
    "watermark": "5 МИНУТ"
   }
  },
  {
   "scene": 53,
-  "view": "sceny.kreslo",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 12.3,
-  "channel": "5 МИНУТ",
-  "watermark": "5 МИНУТ",
-  "cfg": {
-   "view": "kreslo",
-   "seconds": 12.3,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "КТО ОПРЕДЕЛЯЕТ ЭТОТ МОМЕНТ?",
-    "channel": "5 МИНУТ",
-    "watermark": "5 МИНУТ",
-    "dur": 12.3,
-    "role": "Принимающий решение"
-   }
-  },
-  "kwargs": {
-   "text": "КТО ОПРЕДЕЛЯЕТ ЭТОТ МОМЕНТ?",
-   "channel": "5 МИНУТ",
-   "watermark": "5 МИНУТ",
-   "dur": 12.3,
-   "role": "Принимающий решение"
-  }
- },
- {
-  "scene": 54,
-  "view": "sceny.mehanizm",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 14.1,
-  "channel": "5 МИНУТ",
-  "watermark": "5 МИНУТ",
-  "cfg": {
-   "view": "mehanizm",
-   "seconds": 14.1,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "ОДНА СТОРОНА СЧИТАЕТ ЧЕРТУ ПРОЙДЕННОЙ",
-    "channel": "5 МИНУТ",
-    "watermark": "5 МИНУТ",
-    "dur": 14.1,
-    "pary": [
-     "Одна сторона=думает: это слова",
-     "Другая сторона=думает: черта пройдена"
-    ]
-   }
-  },
-  "kwargs": {
-   "text": "ОДНА СТОРОНА СЧИТАЕТ ЧЕРТУ ПРОЙДЕННОЙ",
-   "channel": "5 МИНУТ",
-   "watermark": "5 МИНУТ",
-   "dur": 14.1,
-   "pary": [
-    "Одна сторона=думает: это слова",
-    "Другая сторона=думает: черта пройдена"
-   ]
-  }
- },
- {
-  "scene": 57,
-  "view": "cheklist",
-  "card_view": "cheklist",
-  "dur": 13.9,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 12.1,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 13.9,
-   "items": [
-    "+Решение принято",
-    "-Исполнение пока нет"
-   ],
-   "kick": "ЧТО ГОТОВО",
+   "accent": "Калининград",
+   "kick": "транспортная связанность с Россией",
+   "lon_c": 20.51,
+   "lat_c": 54.71,
+   "country": "",
    "watermark": "5 МИНУТ"
   }
  },
  {
-  "scene": 58,
-  "view": "tezisy_nomer",
-  "card_view": "tezisy_nomer",
-  "dur": 9.3,
+  "scene": 54,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.6,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 12.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "одну систему",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.6,
+    "tezisy": [
+     "Военные расходы",
+     "Санкции",
+     "Крым",
+     "Новые территории",
+     "Калининград"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "одну систему",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.6,
+   "tezisy": [
+    "Военные расходы",
+    "Санкции",
+    "Крым",
+    "Новые территории",
+    "Калининград"
+   ]
+  }
+ },
+ {
+  "scene": 55,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 13.7,
+  "anim": 13.7,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "case": "СТАБИЛЬНОСТЬ",
+   "rows": [
+    "Путин отвечает словом стабильность",
+    "Россия считает, что выдержит такую дистанцию",
+    "Военные расходы, санкции, Крым, новые территории",
+    "Приграничные регионы и Калининград"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_055.jpg",
+   "stamp": "ОТВЕТ МОСКВЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "split",
+  "card_view": "split",
+  "dur": 10.3,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "channel": "5 МИНУТ",
-   "dur": 9.3,
-   "items": [
-    "Война",
-    "Европейские интересы",
-    "Украинские требования",
-    "Военные расчёты",
-    "Взаимные угрозы"
+   "text": "Россия разместит такие средства поражения, которые должны отбить желание у тех, кто думает об угрозе региону",
+   "photo": "cards/photo/card_056.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Калининград",
+   "lon_c": 20.51,
+   "lat_c": 54.71,
+   "country": "",
+   "path_lon": [
+    20.51,
+    37.62
    ],
-   "kick": "ЧТО ВПЕРЕДИ",
+   "path_lat": [
+    54.71,
+    55.75
+   ],
    "watermark": "5 МИНУТ"
   }
  },
  {
   "scene": 59,
-  "view": "zal",
-  "card_view": "zal",
-  "dur": 11.61,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 12.9,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "5 МИНУТ",
   "channel": "5 МИНУТ",
   "kwargs": {
-   "text": "НАСТОЯЩАЯ ПОЛИТИКА НАЧИНАЕТСЯ ЗДЕСЬ",
-   "words": [
-    "ИТОГИ",
-    "РАСЧЁТ"
-   ],
-   "sheets": [
-    "Арифметика уже посчитана",
-    "Решение давно принято",
-    "Калининград под усиленной защитой",
-    "Паритет: 650 против 800",
-    "Экономика — тоже оружие",
-    "Красная линия размыта"
-   ],
    "channel": "5 МИНУТ",
-   "dur": 11.61,
+   "dur": 12.9,
+   "items": [
+    "Военные расходы=гиря",
+    "Санкции=гиря",
+    "Крым=гиря",
+    "Новые территории=гиря",
+    "Калининград=гиря"
+   ],
+   "kick": "гири давления",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "что через полгода или год её положение станет хуже, у неё наоборот появляется срочность",
+   "accent": "появляется срочность",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "poster.poster",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "ИТОГ ЭТАПА",
+   "title": "БОЛЬШЕ, ЧЕМ СПОР О РАЙОНАХ",
+   "hero_photo": "cards/photo/card_064.jpg",
+   "bottom": "прежние предложения показывают привычку исчезать",
+   "facts": [
+    {
+     "label": "Донецкая область",
+     "value": "8% осталось"
+    },
+    {
+     "label": "Группировка ВСУ",
+     "value": "70-80 тыс"
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 66,
+  "view": "slider",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "МЕНЬШЕ ПОЛУТОРА ЛЕТ",
+   "min": 0.0,
+   "max": 24.0,
+   "low": 0.0,
+   "high": 18.0,
+   "marker_value": 18.0,
+   "marker_display": "18 месяцев",
+   "seconds": 12.2,
+   "range_label": "ДО ГРАНИЦ ДОНБАССА",
+   "caption": "оценка, не объявленный Кремлём срок",
+   "source": ""
+  }
+ },
+ {
+  "scene": 71,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "уступок обеих сторон",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.5,
+    "pary": [
+     "Москва>уступки",
+     "Киев>уступки"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "уступок обеих сторон",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.5,
+   "pary": [
+    "Москва>уступки",
+    "Киев>уступки"
+   ]
+  }
+ },
+ {
+  "scene": 72,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 13.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.7,
+   "kick": "что уже убрали со стола",
+   "accent": "СНЯТО",
+   "items": [
+    "Минск",
+    "коридор в Крым",
+    "финал на границе Донецкой области"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 74,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "text": "Было много разговоров о том, что США приведут стороны к компромиссу",
+   "photo": "cards/photo/card_074.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 75,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 11.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_075.jpg",
+   "author": "РУБИО",
+   "role": "госсекретарь США",
+   "kick": "самое неприятное",
+   "title": "Никто не знает следующую цену",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 76,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.7,
+   "text": "Надо смотреть на простую вещь",
+   "accent": "переговорная позиция сторон",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 77,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 11.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "навсегда",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.0,
+    "soobshcheniya": [
+     "Предложение по коридору снято",
+     "Мирные предложения не хранятся вечно"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "навсегда",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.0,
+   "soobshcheniya": [
+    "Предложение по коридору снято",
+    "Мирные предложения не хранятся вечно"
+   ]
+  }
+ },
+ {
+  "scene": 78,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 13.01,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "ПУТИН",
+    "text": "предложение по коридору уже испортилось",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "РУБИО",
+    "text": "безоговорочная капитуляция",
+    "accent": null,
+    "source": ""
+   },
    "watermark": "5 МИНУТ"
   }
  }
