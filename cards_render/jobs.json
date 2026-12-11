@@ -1,0 +1,18 @@
+[
+ {
+  "scene": 48,
+  "view": "vyrezka.figura",
+  "card_view": "vyrezka_kontur",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_048.jpg",
+   "author": "ПУТИН",
+   "role": "о ядерном сдерживании",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
