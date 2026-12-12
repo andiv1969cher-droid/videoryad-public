@@ -1,0 +1,55 @@
+{
+  "anchor": "top",
+  "2": {
+    "text": {
+      "words": "ЕЩЁ ВЗЯТЬ ЛЮДЕЙ",
+      "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "9": {
+    "text": {
+      "words": "КТО СНИМЕТ БРОНЬ",
+      "color": "orange",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "pop"
+  },
+  "37": {
+    "text": {
+      "words": "ТЕПЛА НЕ БУДЕТ",
+      "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "51": {
+    "text": {
+      "words": "ЦЕНА ВОЙНЫ РАСТЁТ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "pop"
+  }
+}
