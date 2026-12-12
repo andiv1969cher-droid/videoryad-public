@@ -1,0 +1,1291 @@
+[
+ {
+  "scene": 4,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 8.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Мобилизованные просто не открывают огонь",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.5,
+    "role": "бывший комбриг, позывной Купол"
+   }
+  },
+  "kwargs": {
+   "text": "Мобилизованные просто не открывают огонь",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.5,
+   "role": "бывший комбриг, позывной Купол"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "value": "2023",
+   "accent": "отказ стрелять на позициях",
+   "kick": "проблема не нова",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 7.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 7.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "НЕ ОДИН СЛУЧАЙ — ТЕНДЕНЦИЯ",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 7.2
+   }
+  },
+  "kwargs": {
+   "text": "НЕ ОДИН СЛУЧАЙ — ТЕНДЕНЦИЯ",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 7.2
+  }
+ },
+ {
+  "scene": 7,
+  "view": "timeline",
+  "dur": 9.4,
+  "anim": 9.4,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "title": "От гражданского до фронта",
+   "events": [
+    {
+     "date": "День 1",
+     "text": "обычный гражданский на улице"
+    },
+    {
+     "date": "После призыва",
+     "text": "в бусике, без опыта с оружием"
+    },
+    {
+     "date": "Через 2 месяца",
+     "text": "уже на позиции"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "view": "otschet_dney",
+  "card_view": "otschet_dney",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.0,
+   "accent": "ДНЕЙ ДО ПОЗИЦИИ",
+   "value": "60",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 8.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Киев считает людей",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.7,
+    "soobshcheniya": [
+     "Сколько ещё мобилизовать",
+     "У кого снять бронь",
+     "Кого вернуть из Европы",
+     "Где найти резерв"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Киев считает людей",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.7,
+   "soobshcheniya": [
+    "Сколько ещё мобилизовать",
+    "У кого снять бронь",
+    "Кого вернуть из Европы",
+    "Где найти резерв"
+   ]
+  }
+ },
+ {
+  "scene": 11,
+  "view": "bullets",
+  "dur": 10.5,
+  "anim": 10.5,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "items": [
+    "МОЖНО посадить в бусик",
+    "МОЖНО отправить на подготовку",
+    "МОЖНО привезти на позицию",
+    "НЕЛЬЗЯ приказать мотивацию"
+   ]
+  }
+ },
+ {
+  "scene": 12,
+  "view": "nochnoy_dom",
+  "card_view": "nochnoy_dom",
+  "dur": 5.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Система даёт трещину",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "forces",
+  "dur": 7.9,
+  "anim": 7.9,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "title": "Где на самом деле трещина",
+   "rows": [
+    {
+     "who": "Военкомат",
+     "want": "больше фамилий в списке"
+    },
+    {
+     "who": "Фронт",
+     "want": "больше боевой силы, не просто числа"
+    },
+    {
+     "who": "Люди",
+     "want": "не превращаются в силу приказом"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 14,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 20.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_014.jpg",
+   "author": "Сергей Кривонос",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "items": [
+    "В селе=спрятаться негде",
+    "В городе=спрятаться проще",
+    "С 15 декабря=массовая отмена брони"
+   ],
+   "kick": "Неравенство мобилизации",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "split",
+  "card_view": "split",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Села мы зачистили под ноль, а города ещё жируют",
+   "photo": "cards/photo/card_016.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "vyrezka.figura",
+  "card_view": "vyrezka_kontur",
+  "dur": 9.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_017.jpg",
+   "author": "Сергей Кривонос",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "zal_makety",
+  "card_view": "zal_makety",
+  "dur": 14.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.2,
+   "sheets": [],
+   "text": "Село — тоже чьё-то хозяйство",
+   "makety": [
+    "лэп=ЭНЕРГИЯ",
+    "больница=ЗДОРОВЬЕ"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "bars",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "Неравенство мобилизации",
+   "caption": "",
+   "seconds": 13.2,
+   "bars": [
+    {
+     "label": "СЕЛО: УКРЫТЬСЯ НЕГДЕ",
+     "value": 0.85,
+     "color": "EABD23"
+    },
+    {
+     "label": "ГОРОД: УКРЫТЬСЯ ПРОЩЕ",
+     "value": 0.35,
+     "color": "B92526"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 20,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "rows": [
+    "Кравченко",
+    "должность — министр экономики Украины",
+    "тема — ужесточение критериев критичности предприятий",
+    "суть — до 70 тысяч украинцев без брони",
+    "итог — массовая отмена брони с 15 декабря"
+   ],
+   "kick": "министр экономики",
+   "title": "министр экономики",
+   "photo": "cards/photo/card_020.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "kalendar",
+  "card_view": "kalendar",
+  "dur": 5.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 5.5,
+   "accent": "ДЕКАБРЬ",
+   "value": "15",
+   "kick": "массовая отмена брони",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 17.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Критически важный работник",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Потенциальное пополнение армии"
+    },
+    {
+     "label": "Защищён бронью",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Без брони"
+    }
+   ],
+   "source": "правила меняются",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "slider",
+  "dur": 8.4,
+  "anim": 8.4,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "",
+   "min": 0.0,
+   "max": 300.0,
+   "low": 200.0,
+   "high": 300.0,
+   "marker_value": 250.0,
+   "marker_display": "250",
+   "seconds": 8.4,
+   "range_label": "ТЫС. ЧЕЛОВЕК БЕЗ БРОНИ",
+   "caption": "прогноз, не официальная оценка",
+   "source": ""
+  }
+ },
+ {
+  "scene": 24,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 14.3,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Резерв ищут там, где раньше стояла табличка не трогать",
+   "struck": "не трогать",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.7,
+   "sheets": [],
+   "text": "Формально людей стало больше",
+   "na_polu": "РЕШЕНИЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 16.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 16.8,
+   "items": [
+    "Список кандидатов=100",
+    "Боеспособность на фронте=30"
+   ],
+   "kick": "Рост одной колонки не даёт роста другой",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 3.5,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "В Евросоюзе обсуждают новые правила временной защиты для украинцев призывного возраста",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 14.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.2,
+   "text": "Подтверждение законности выезда: штамп о выезде не старше 90 дней",
+   "accent": "штамп о выезде не старше 90 дней",
+   "kick": "приложение Резерв плюс",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 8.8,
+  "anim": 8.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "УКРАИНА",
+    "ПОЛЬША"
+   ],
+   "accent": [
+    "УКРАИНА"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 15.3,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Это обсуждаемые рекомендации, а не решение",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 6.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 6.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Направление важно само по себе",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 6.1,
+    "tezisy": [
+     "Как принять украинцев",
+     "Как дать им защиту",
+     "На каких условиях защита продолжится",
+     "Что делать с теми, кто вернётся"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Направление важно само по себе",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 6.1,
+   "tezisy": [
+    "Как принять украинцев",
+    "Как дать им защиту",
+    "На каких условиях защита продолжится",
+    "Что делать с теми, кто вернётся"
+   ]
+  }
+ },
+ {
+  "scene": 32,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 15.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "План возвращения 2026-2028",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 15.8,
+    "role": "Кабинет министров Украины"
+   }
+  },
+  "kwargs": {
+   "text": "План возвращения 2026-2028",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 15.8,
+   "role": "Кабинет министров Украины"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.0,
+   "value": "44",
+   "accent": "МЕРОПРИЯТИЯ",
+   "kick": "план действий 2026-2028",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 14.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.1,
+   "items": [
+    "Переговоры с ЕС об условиях пребывания",
+    "Координация политики по украинцам за рубежом"
+   ],
+   "kick": "Первые направления плана",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 10.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.3,
+   "items": [
+    "+Индивидуальные планы возвращения",
+    "+Подготовка общин к приёму"
+   ],
+   "kick": "Направления 3-4",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 12.7,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Киев",
+    "text": "Государство возвращает украинцев из Европы",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Прокудин",
+    "text": "Местные власти советуют уезжать из Херсона",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 10.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "На работу теплоэлектроцентрали этой зимой рассчитывать уже нельзя",
+   "author": "Александр Прокудин, глава облгосадминистрации",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "План возвращения — и совет уезжать одновременно",
+   "words": [
+    "РАЗРЫВ"
+   ],
+   "sheets": [
+    "План возвращения из Европы",
+    "Совет уезжать из Херсона",
+    "Тепла этой зимой не будет",
+    "Один стол — две страны",
+    "Один период — разные советы",
+    "Энергетика не выдерживает"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 11.5,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 12.8,
+  "anim": 12.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Днепр",
+    "Николаев"
+   ],
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Железная дорога",
+     "photo": ""
+    },
+    {
+     "text": "Порты",
+     "photo": ""
+    },
+    {
+     "text": "Мосты",
+     "photo": ""
+    },
+    {
+     "text": "Склады",
+     "photo": ""
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "text": "Выбиваешь одно звено|дороже и сложнее работа остальных",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 16.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 16.0,
+   "items": [
+    "Нужна работа и дом",
+    "Нужна электроэнергия и транспорт",
+    "Нужна школа и больница",
+    "Нужна работающая экономика"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.9,
+   "sheets": [],
+   "text": "Война стоит не только километров",
+   "na_polu": "ВОССТАНОВЛЕНИЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 9.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "2026=эта зима тяжелее",
+    "2036=десятилетия на восстановление"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 15.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Последовательность решений",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 15.1,
+    "sobytiya": [
+     "Страна теряет инфраструктуру",
+     "Предприятия теряют защищённых работников",
+     "Государство расширяет мобилизацию"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Последовательность решений",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 15.1,
+   "sobytiya": [
+    "Страна теряет инфраструктуру",
+    "Предприятия теряют защищённых работников",
+    "Государство расширяет мобилизацию"
+   ]
+  }
+ },
+ {
+  "scene": 49,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.6,
+   "items": [
+    "Затем=обсуждается возвращение из Европы",
+    "Параллельно=командиры говорят, что люди не хотят стрелять"
+   ],
+   "kick": "Где здесь главное противоречие?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.2,
+   "sheets": [],
+   "text": "Главное противоречие",
+   "say": "В нехватке людей, в качестве мобилизации или в том, что государство одними и теми же людьми закрывает армию, экономику и восстановление",
+   "author": "вопрос зрителям",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 8.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.9,
+   "sheets": [],
+   "text": "Ущерб для мирных — худший за войну",
+   "value": "2022",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "zal_schetchik",
+  "card_view": "zal_schetchik",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.7,
+   "sheets": [],
+   "text": "Погибшие на территории Украины",
+   "value": "2087",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 15.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "УКРАИНА",
+   "lon_c": 31.17,
+   "lat_c": 48.38,
+   "country": "УКРАИНА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.2,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "УВКПЧ указывает на широкое толкование понятий об оправдании вторжения и ограниченную оценку воздействия конкретных высказываний. Вторая деталь касается права на отказ от военной службы по убеждениям",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 6.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 6.0,
+   "accent": "ПРАВО НА ОТКАЗ",
+   "kick": "военная служба по убеждениям",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 9.9,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Решение Верховного суда право на практике не защищает",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "charts.line",
+  "card_view": "line",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "Учебный центр",
+    "Подразделение",
+    "Позиция"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "по словам бывшего комбрига",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "По словам комбрига, может просто не открыть огонь",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "reshetka_schetchik",
+  "card_view": "reshetka_schetchik",
+  "dur": 8.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.7,
+   "value": "108",
+   "accent": "ПОГИБШИХ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 13.9,
+  "anim": 13.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "Погибшие",
+    "value": 427.0
+   },
+   "steps": [
+    {
+     "label": "Раненые",
+     "value": 2935.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "source": "данные РФ, рост в 2,5 раза к прошлому году",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "КИЕВ",
+   "lon_c": 30.52,
+   "lat_c": 50.45,
+   "country": "",
+   "path_lon": [
+    35.14,
+    35.05,
+    30.73,
+    32.0
+   ],
+   "path_lat": [
+    47.84,
+    48.46,
+    46.48,
+    46.98
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 7.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.9,
+   "accent": "Цена продолжения войны",
+   "value": "5",
+   "kick": "по обе стороны фронта",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 65,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.1,
+   "sheets": [],
+   "text": "Один человек — не десять ролей",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 16.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 16.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Система начинает воевать сама с собой",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 16.0,
+    "pary": [
+     "Государство=экономика",
+     "Мобилизация=фронт"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Система начинает воевать сама с собой",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 16.0,
+   "pary": [
+    "Государство=экономика",
+    "Мобилизация=фронт"
+   ]
+  }
+ },
+ {
+  "scene": 67,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Дороже становится каждый следующий шаг",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "zal_g18",
+  "card_view": "zal_g18",
+  "dur": 12.3,
+  "anim": 12.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.3,
+   "sheets": [],
+   "text": "Человек — просто единица",
+   "kick": "ресурса, не бойца",
+   "value": "1",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 11.3,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Вся красивая арифметика заканчивается именно там. А дальше возникает вопрос уже не о том, сколько ещё людей Киев сможет найти. Вопрос в другом",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "zal_g01",
+  "card_view": "zal_g01",
+  "dur": 11.71,
+  "anim": 11.71,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.71,
+   "sheets": [],
+   "text": "Сколько ещё выдержит система",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
