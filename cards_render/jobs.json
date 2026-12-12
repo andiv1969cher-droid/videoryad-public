@@ -1,0 +1,109 @@
+[
+ {
+  "scene": 12,
+  "view": "zal_ekran",
+  "card_view": "zal_ekran",
+  "dur": 5.9,
+  "anim": 5.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 5.9,
+   "sheets": [
+    "МОБИЛИЗАЦИЯ УКРАИНЫ",
+    "ПРЯМОЙ ЭФИР"
+   ],
+   "text": "Система даёт трещину",
+   "say": "Для россиян это хорошая новость",
+   "author": "наблюдение",
+   "role": "военный аналитик",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.8,
+   "text": "ПОД НОЛЬ",
+   "accent": "а города ещё жируют",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 9.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.8,
+   "kick": "диспропорция по Кривоносу",
+   "accent": "НЕСПРАВЕДЛИВО",
+   "items": [
+    "село — зачистили под ноль",
+    "город — ещё жируют"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 15.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Украина",
+   "lon_c": 31.17,
+   "lat_c": 48.38,
+   "country": "Украина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Украина",
+   "lon_c": 31.17,
+   "lat_c": 48.38,
+   "country": "Украина",
+   "path_lon": [
+    35.14,
+    35.05,
+    30.73,
+    32.0
+   ],
+   "path_lat": [
+    47.84,
+    48.46,
+    46.48,
+    46.98
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
