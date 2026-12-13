@@ -1,0 +1,52 @@
+{
+ "1": {
+  "text": {
+   "words": "ПЕРЕСИДЕЛ",
+   "sub": "кто кого на самом деле",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "30": {
+  "text": {
+   "words": "СВЯЗЬ",
+   "sub": "Старлинк глушат на фронте",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "44": {
+  "text": {
+   "words": "РАСКОЛ",
+   "sub": "союзники считают деньги",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "59": {
+  "text": {
+   "words": "ДЕМОКРАТИЯ",
+   "sub": "выиграл, но власть против",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "74": {
+  "text": {
+   "words": "ИТОГ",
+   "sub": "пересидеть фронт сложнее",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ }
+}
