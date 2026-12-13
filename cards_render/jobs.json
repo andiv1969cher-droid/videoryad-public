@@ -1,0 +1,1168 @@
+[
+ {
+  "scene": 2,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Только вот вокруг Киева тем временем накапливаются проблемы, которые американский президент за него точно не решит",
+   "accent": "Киева",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 10.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Вашингтон давит не туда",
+   "author": "ЗЕЛЕНСКИЙ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Так а ты способен победить Россию?",
+   "author": "ВОПРОС КИЕВУ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 7.9,
+  "anim": 7.9,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_012.mp4",
+   "rows": [
+    "вооружения",
+    "многолетняя поддержка"
+   ],
+   "kick": "ВАШИНГТОН — КИЕВ",
+   "title": "РУБИО О ПОДДЕРЖКЕ",
+   "caption": "Без помощи США Украина могла не сохраниться",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 7.9,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.3,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 13.3,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "И тут ещё один интересный вопрос",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 13.3,
+    "sobytiya": [
+     "Великолепная конструкция",
+     "Одни пытаются договориться",
+     "И тут ещё один интересный"
+    ],
+    "рол_номер": 1
+   }
+  },
+  "kwargs": {
+   "text": "И тут ещё один интересный вопрос",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 13.3,
+   "sobytiya": [
+    "Великолепная конструкция",
+    "Одни пытаются договориться",
+    "И тут ещё один интересный"
+   ],
+   "рол_номер": 1
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.0,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "globus",
+   "seconds": 8.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Да если она побеждена",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 8.0,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "Да если она побеждена",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 8.0,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_020.mp4",
+   "rows": [
+    "до городской черты — около 2 км",
+    "операция спланирована",
+    "выход в пригороды — декабрь"
+   ],
+   "kick": "ЗАПОРОЖЬЕ",
+   "title": "17 ЧАСОВ ПОСЛЕ ДОКЛАДА",
+   "caption": "Карты и видео после доклада Герасимова",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 9.7,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 12.5,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "И именно на этом фоне Зеленский присваивает Запорожью звание города-героя",
+   "accent": "Зеленский",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 3.5,
+  "anim": 3.5,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_022.jpg",
+   "rows": [
+    "доклады о продвижении",
+    "новые карты",
+    "подготовленная операция"
+   ],
+   "kick": "ЗАПОРОЖЬЕ",
+   "title": "ДОКЛАД И КАРТЫ",
+   "caption": "Обстановка после доклада Генштаба",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 3.5,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 15.8,
+  "anim": 15.8,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_023.jpg",
+   "rows": [
+    "Орехов",
+    "Блакитное",
+    "Одаровка"
+   ],
+   "kick": "ЗАПОРОЖСКОЕ НАПРАВЛЕНИЕ",
+   "title": "ЛИНИЯ КОНТРОЛЯ",
+   "caption": "Российская оценка обстановки",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 15.8,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_024.jpg",
+   "rows": [
+    "российская оценка — 2 км",
+    "украинская оценка — около 15 км"
+   ],
+   "kick": "ОДИН ГОРОД",
+   "title": "ДВЕ КАРТЫ",
+   "caption": "Расстояние до Запорожья оценивают по-разному",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.2,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 13.1,
+   "sheets": [
+    "И полное освобождение ДНР называет",
+    "Но паника на фронте начинается не"
+   ],
+   "text": "Паника начинается с потери управления",
+   "na_polu": "СВЯЗЬ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.4,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 11.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "И вот это уже совсем другая проблема",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 11.4,
+    "sobytiya": [
+     "управление беспилотниками",
+     "И вот это уже совсем другая",
+     "Пятый год войны"
+    ],
+    "рол_номер": 1
+   }
+  },
+  "kwargs": {
+   "text": "И вот это уже совсем другая проблема",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 11.4,
+   "sobytiya": [
+    "управление беспилотниками",
+    "И вот это уже совсем другая",
+    "Пятый год войны"
+   ],
+   "рол_номер": 1
+  }
+ },
+ {
+  "scene": 32,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.4,
+   "accent": "АЛЬТЕРНАТИВЫ",
+   "title": "Киеву приходится искать альтернативы",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.7,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 15.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "И вот это уже не спор о картах",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 15.7
+   }
+  },
+  "kwargs": {
+   "text": "И вот это уже не спор о картах",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 15.7
+  }
+ },
+ {
+  "scene": 35,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.5,
+  "anim": 11.5,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_035.jpg",
+   "rows": [
+    "официально — 1 к 15",
+    "оценка Бутусова — ближе к 1 к 1"
+   ],
+   "kick": "ПОТЕРИ ВСУ И РФ",
+   "title": "ЗАЯВЛЕННОЕ СООТНОШЕНИЕ",
+   "caption": "Оценка Бутусова против официальной версии",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 11.5,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.6,
+  "anim": 12.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_036.mp4",
+   "rows": [
+    "в лучшем случае — 1 к 1",
+    "численное превосходство России",
+    "инициатива и инженерное преимущество"
+   ],
+   "kick": "ОТДЕЛЬНЫЕ УЧАСТКИ",
+   "title": "РЕАЛЬНОЕ СООТНОШЕНИЕ",
+   "caption": "Видео с оценкой потерь и положения на фронте",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.6,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 7.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 7.2,
+   "accent": "ЧУДОВИЩНЫЕ ПОТЕРИ",
+   "kick": "ЛИТИЕВОЕ МЕСТОРОЖДЕНИЕ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 9.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 9.5,
+   "sheets": [],
+   "text": "Оценки площади расходятся",
+   "value": "80–800 км²",
+   "value_sub": "разброс оценок",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "coin_layer",
+  "card_view": "coin_layer",
+  "dur": 18.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 18.5,
+   "accent": "НОВОСТЬ",
+   "title": "причём часть территории относят к серой",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 10.5,
+   "items": [
+    "Предприятия",
+    "Дороги",
+    "Электричество",
+    "Оборудование",
+    "Специалисты"
+   ],
+   "kick": "ЧТО НУЖНО ДЛЯ ДОБЫЧИ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 10.5,
+   "items": [
+    "специалисты=+",
+    "инвестиции=+",
+    "безопасность=-"
+   ],
+   "kick": "ЧЕГО НЕ ХВАТАЕТ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "cinematic.evidence_wall",
+  "dur": 16.3,
+  "anim": 16.3,
+  "tail_zoom": 0.0,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "shots": [
+    [
+     "cards/photo/card_042.jpg",
+     240,
+     250,
+     -4,
+     "полезные ископаемые"
+    ],
+    [
+     "cards/photo/card_042_2.jpg",
+     800,
+     250,
+     3,
+     "воздушные тревоги"
+    ],
+    [
+     "cards/photo/card_042_3.jpg",
+     1360,
+     250,
+     -2,
+     "военные успехи"
+    ],
+    [
+     "cards/photo/card_042_4.jpg",
+     240,
+     580,
+     4,
+     "западный кошелёк"
+    ]
+   ],
+   "kick": "МЕСТОРОЖДЕНИЕ И СПОНСОР",
+   "watermark": "ПЛАНЕТА"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 43,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Спонсору тоже надо показать, за что он продолжает платить",
+   "words": [
+    "ПОБЕДА",
+    "ДЕНЬГИ",
+    "ЦЕНА"
+   ],
+   "sheets": [
+    "Победа нужна не только на земле",
+    "Нужна в заголовке",
+    "Для западного кошелька"
+   ],
+   "channel": "ПЛАНЕТА",
+   "dur": 10.5,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "film.film_strip",
+  "card_view": "film",
+  "dur": 13.3,
+  "anim": 13.3,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "shots": [
+    "cards/photo/card_047.jpg",
+    "cards/photo/card_047_2.jpg",
+    "cards/photo/card_047_3.jpg",
+    "cards/photo/card_047_4.jpg"
+   ],
+   "title": "ПРОМЫШЛЕННОМУ",
+   "captions": [
+    "Зал-Европарламента",
+    "Зал-Европарламента",
+    "Зал-Европарламента",
+    "Зал-Европарламента"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 13.1,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Параллельно появляются оценки, что без нового внешнего финансирования у Киева остаётся примерно три месяца",
+   "accent": "Киева",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 11.8,
+  "anim": 11.8,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "start": {
+    "label": "Во время войны формула",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "иначе фронт рухнет",
+     "value": 1.0
+    },
+    {
+     "label": "После войны начинается",
+     "value": 1.0
+    },
+    {
+     "label": "недовольные",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "title": "Во время войны формула простая: надо",
+   "sobytiya": true,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.2,
+   "left": "ЗА ПРОДОЛЖЕНИЕ",
+   "right": "ПРОТИВ ПОСТАВОК",
+   "items": [
+    "Одна часть коалиции",
+    "Другая часть коалиции"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "cracks_layer",
+  "card_view": "cracks_layer",
+  "dur": 15.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 15.8,
+   "text": "ЕВРОПЕЙСКОЕ ЕДИНСТВО ТРЕЩИТ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.2,
+   "text": "Деньги были общие — разговоры были красивые",
+   "rows": [
+    "Сколько?=не определены",
+    "Зачем?=не определены",
+    "До какого года?=не определены"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "accent": "ГЕРМАНИЯ",
+   "kick": "АдГ ПРИШЛА К ВЛАСТИ",
+   "title": "ВЫБОРЫ В ГЕРМАНИИ",
+   "lon_c": 10.45,
+   "lat_c": 51.17,
+   "country": "ГЕРМАНИЯ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "poster.poster",
+  "dur": 10.1,
+  "anim": 10.1,
+  "tail_zoom": 0.0,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "kick": "ИЗБРАН ГЛАВОЙ",
+   "title": "УЛЬРИХ ЗИГМУНД",
+   "hero_photo": "cards/photo/card_056.jpg",
+   "facts": [
+    {
+     "label": "36 лет",
+     "value": "возраст"
+    },
+    {
+     "label": "44 из 83",
+     "value": "голосов"
+    },
+    {
+     "label": "39 мест",
+     "value": "АдГ"
+    },
+    {
+     "label": "5 голосов",
+     "value": "прочие"
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 57,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.9,
+   "text": "СФОРМИРОВАНА",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.1,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Федеральное ведомство по охране конституции после прихода партии к власти сообщает о мерах для сохранения своей функциональной и операционной способности. Какие именно меры, публике не раскрывают",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 14.4,
+  "anim": 14.4,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 14.4,
+   "sheets": [],
+   "text": "Бюллетень есть — выбор не принимают",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "split",
+  "card_view": "split",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Провести консультации по датам выборов 2027 года",
+   "photo": "cards/photo/card_061.jpg",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.2,
+   "items": [
+    "18 апреля=первый тур",
+    "2 мая=второй тур",
+    "11 апреля=альтернатива",
+    "25 апреля=выбранный вариант"
+   ],
+   "kick": "КАЛЕНДАРЬ ВЫБОРОВ ФРАНЦИИ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "items": [
+    {
+     "label": "18 апреля",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "25 апреля"
+    },
+    {
+     "label": "Выборы",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Протесты при победе Ле Пен"
+    }
+   ],
+   "source": "французский календарь выборов",
+   "sobytiya": true,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 13.1,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Даже если избиратели выберут не того, улица уже будет готова напомнить, кто здесь главный",
+   "accent": "выберут",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 65,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.6,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 13.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Сильному государству удобно",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 13.6,
+    "pary": [
+     "Претензии — Сильному",
+     "Сильному — Большой"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Сильному государству удобно",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 13.6,
+   "pary": [
+    "Претензии — Сильному",
+    "Сильному — Большой"
+   ]
+  }
+ },
+ {
+  "scene": 67,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.0,
+   "photo": "cards/photo/card_067.jpg",
+   "text": "Почти сто проверенных судов",
+   "author": "ФРИДРИХ МЕРЦ",
+   "role": "канцлер Германии",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "zal_g01",
+  "card_view": "zal_g01",
+  "dur": 12.7,
+  "anim": 12.7,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.7,
+   "sheets": [],
+   "text": "Политический курс не исчезает",
+   "na_polu": "ВЫБОР",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 9.2,
+   "text": "Почти весь рынок СМИ",
+   "title": "90% РЫНКА СМИ",
+   "author": "ЮСАИД",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "zal_g18",
+  "card_view": "zal_g18",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 15.1,
+   "sheets": [],
+   "text": "ЮСАИД — 90% рынка СМИ",
+   "accent": "рынка СМИ",
+   "value": "90%",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.3,
+   "items": [
+    "Государственные=от государства",
+    "Частные=от бизнеса",
+    "Корпоративные=от корпораций",
+    "Партийные=от партий",
+    "Грантовые=от грантов"
+   ],
+   "kick": "НЕЗАВИСИМЫХ НЕ БЫВАЕТ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 73,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.6,
+   "accent": "ЖУРНАЛИСТИКОЙ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 75,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.6,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 11.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Место за столом",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 11.6,
+    "role": "За столом переговоров"
+   }
+  },
+  "kwargs": {
+   "text": "Место за столом",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 11.6,
+   "role": "За столом переговоров"
+  }
+ },
+ {
+  "scene": 77,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.0,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "globus",
+   "seconds": 13.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "только каждая на своих условиях",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 13.0,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "только каждая на своих условиях",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 13.0,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 78,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 10.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 10.6,
+   "sheets": [],
+   "text": "примут условия одной стороны",
+   "na_polu": "РЕШЕНИЕ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 79,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 11.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.1,
+   "items": [
+    "Карта",
+    "Фронт",
+    "Связь",
+    "Деньги союзников",
+    "Промышленность"
+   ],
+   "itog": "и так далее",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 80,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 10.5,
+   "accent": "ТРАМП",
+   "kick": "УЖЕ ПЕРЕСИЖЕН?",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 81,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.43,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "ПЕРЕСИДЕТЬ РЕАЛЬНОСТЬ СЛОЖНЕЕ",
+   "accent": "РЕАЛЬНОСТЬ",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
