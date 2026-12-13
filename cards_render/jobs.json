@@ -1,0 +1,26 @@
+[
+ {
+  "scene": 19,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.27,
+  "anim": 13.27,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_019.jpg",
+   "rows": [
+    "продвижение в Запорожской области",
+    "операция по городу подготовлена"
+   ],
+   "kick": "ЗАПОРОЖЬЕ",
+   "title": "ОПЕРАЦИЯ ПОДГОТОВЛЕНА",
+   "caption": "Выход в пригороды намечен на декабрь",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.27,
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
