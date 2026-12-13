@@ -1,0 +1,87 @@
+[
+ {
+  "scene": 33,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 8.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 8.5,
+   "title": "ЗАГАДОЧНЫЙ ЧЕЛОВЕК",
+   "rows": [
+    "Имя=?",
+    "Роль=?"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.7,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 12.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Защиту приходится искать у тех структур",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 12.7,
+    "role": "ОБЫЧНЫЙ ЧЕЛОВЕК"
+   }
+  },
+  "kwargs": {
+   "text": "Защиту приходится искать у тех структур",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 12.7,
+   "role": "ОБЫЧНЫЙ ЧЕЛОВЕК"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.0,
+   "photo": "cards/photo/card_067.jpg",
+   "text": "Проверено почти сто судов",
+   "author": "ФРИДРИХ МЕРЦ",
+   "role": "КАНЦЛЕР ГЕРМАНИИ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 72,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.7,
+   "text": "Это как старый анекдот про независимую Монголию",
+   "author": "НЕЗАВИСИМЫЕ СМИ",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
