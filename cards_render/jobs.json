@@ -1,0 +1,58 @@
+[
+ {
+  "scene": 5,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 9.2,
+  "anim": 9.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "Владимир Зеленский",
+    "Президент Украины",
+    "Благодарность — не каждую секунду",
+    "Считает себя в своём праве"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_005.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "poster.poster",
+  "dur": 10.29,
+  "anim": 10.29,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "СРАВНЕНИЕ ЗЕЛЕНСКОГО",
+   "title": "ВОЙНА — НЕ УЖИН",
+   "subtitle": "многомиллиардные поставки — не стакан масла",
+   "hero_photo": "cards/photo/card_012.jpg",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 44,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 13.47,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.47,
+   "photo": "cards/photo/card_044.jpg",
+   "text": "Украина согласилась на прекращение огня как партнёр США, но справедливым такой вариант в Киеве не считают",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
