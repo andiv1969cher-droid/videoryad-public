@@ -1,0 +1,119 @@
+{
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "РУБИО И ЗЕЛЕНСКИЙ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "конфликт госсекретаря и президента",
+      "approved": true
+    }
+  },
+  "4": {
+    "text": {
+      "words": "РУБИО ПРЯМО",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "6": {
+    "text": {
+      "words": "ОТВЕТ ЗЕЛЕНСКОГО",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "16": {
+    "text": {
+      "words": "ЦЕНА ВОПРОСА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "18": {
+    "text": {
+      "words": "КТО ТАКОЙ РУБИО",
+      "color": "green",
+      "pos": "mr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "госсекретарь США",
+      "approved": true
+    }
+  },
+  "28": {
+    "text": {
+      "words": "ЗВОНОК ТРАМПА",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "31": {
+    "text": {
+      "words": "ПУТЬ В МОСКВУ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "предложение Трампа Зеленскому",
+      "approved": true
+    }
+  },
+  "39": {
+    "text": {
+      "words": "УСЛОВИЕ ТРАМПА",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "48": {
+    "text": {
+      "words": "РЫНОК ОРУЖИЯ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "США продают, Европа платит",
+      "approved": true
+    }
+  }
+}
