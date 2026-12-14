@@ -1,0 +1,22 @@
+[
+ {
+  "scene": 32,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 13.65,
+  "anim": 13.65,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Германия"
+   ],
+   "kick": "Военное производство на территории",
+   "accent": [
+    "Германия"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
