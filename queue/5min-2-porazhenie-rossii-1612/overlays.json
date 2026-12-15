@@ -1,0 +1,55 @@
+{
+  "anchor": "top",
+  "4": {
+    "text": {
+      "words": "МЫ ЗА МИР",
+      "pos": "tl",
+      "color": "white",
+      "at": 0.5,
+      "scale": 1.0,
+      "sound": "pop"
+    }
+  },
+  "12": {
+    "text": {
+      "words": "ПОМОЩЬ УКРАИНЕ",
+      "pos": "tr",
+      "color": "yellow",
+      "at": 0.5,
+      "scale": 1.0,
+      "sound": "whoosh"
+    }
+  },
+  "14": {
+    "text": {
+      "words": "ОЧЕРЕДЬ ЗА ПУТИНЫМ",
+      "pos": "tc",
+      "color": "white",
+      "at": 0.4,
+      "scale": 1.0,
+      "sound": "pop"
+    }
+  },
+  "16": {
+    "text": {
+      "words": "БЕЗ ЭСКАЛАЦИИ",
+      "pos": "tl",
+      "color": "orange",
+      "at": 0.5,
+      "scale": 1.0,
+      "sound": "ding"
+    }
+  },
+  "17": {
+    "text": {
+      "words": "ПОРАЖЕНИЕ РОССИИ",
+      "color": "yellow",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
