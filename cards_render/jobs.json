@@ -1,0 +1,963 @@
+[
+ {
+  "scene": 32,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 10.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.6,
+   "items": [
+    "Оценка отказа=КАТАСТРОФИЧЕСКИЙ",
+    "Чего требует=ЧЛЕНСТВО УКРАИНЫ В НАТО",
+    "От чего отказ=ОТ ДАВНЕЙ ПОЗИЦИИ ЛОНДОНА"
+   ],
+   "kick": "ТРЕБОВАНИЕ ДЖОНСОНА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "дорогие русские, вам ничего не послышалось, стратегическое поражение как было целью, так и осталось",
+   "accent": "стратегическое",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 14.1,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "ПРЕМЬЕР: СМЕНЫ КУРСА НЕТ",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "ДЖОНСОН: КАТАСТРОФИЧЕСКИЙ ОТКАЗ ОТ ДАВНЕЙ ПОЗИЦИИ",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 11.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Риторика жёсткая",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Риторика мягкая"
+    },
+    {
+     "label": "Цель поражения есть",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Цель поражения осталась"
+    }
+   ],
+   "source": "британская линия",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 9.9,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "чтобы не перескочить порог прямой эскалации, а войну на истощение России продолжать в нынешнем формате",
+   "mark": "РОССИИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 11.7,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "неправ, Великобритания как раз должна добиваться стратегического поражения России, русский империализм должен быть остановлен, никаких договорённостей, никакого поощрения, никаких",
+   "accent": "Великобритания",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.4,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 9.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Спор идёт прямо внутри британской элиты",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.4,
+    "repliki_": [
+     "АЛИША КЕРНС=Британия должна добиваться стратегического поражения России",
+     "ЧИТАТЕЛИ=У Англии нет ни единого шанса победить Россию",
+     "ПРЕМЬЕР=Мы вообще за мир",
+     "ДЖОНСОН=Поражение как было целью, так и осталось"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Спор идёт прямо внутри британской элиты",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.4,
+   "repliki_": [
+    "АЛИША КЕРНС=Британия должна добиваться стратегического поражения России",
+    "ЧИТАТЕЛИ=У Англии нет ни единого шанса победить Россию",
+    "ПРЕМЬЕР=Мы вообще за мир",
+    "ДЖОНСОН=Поражение как было целью, так и осталось"
+   ]
+  }
+ },
+ {
+  "scene": 40,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 13.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.5,
+   "left": "МЫ ЗА МИР",
+   "right": "МЫ ВАС ПОБЕДИТЬ ХОТИМ",
+   "items": [
+    "Премьер",
+    "Представитель премьера",
+    "Борис Джонсон",
+    "Алиша Кернс"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 11.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "не верьте ему, мы вас победить хотим",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.8,
+    "region": "Британия"
+   }
+  },
+  "kwargs": {
+   "text": "не верьте ему, мы вас победить хотим",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.8,
+   "region": "Британия"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.1,
+  "anim": 11.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_042.jpg",
+   "rows": [
+    "Британия сильнейшая сила НАТО в Европе",
+    "Доклад: к войне не готовы и через тысячу дней"
+   ],
+   "kick": "ЗВУЧИТ МОЩНО",
+   "caption": "Это говорит маршал авиации сэр Ричард Найтон",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.1,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.3,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 9.3,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вот вам и сильнейшая сила Европы",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.3
+   }
+  },
+  "kwargs": {
+   "text": "Вот вам и сильнейшая сила Европы",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.3
+  }
+ },
+ {
+  "scene": 46,
+  "view": "oskolki.oskolki",
+  "card_view": "oskolki",
+  "dur": 11.3,
+  "anim": 11.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kadry": [
+    "cards/photo/card_046.jpg",
+    "cards/photo/card_046_2.jpg"
+   ],
+   "flagi": [
+    "GB",
+    "US"
+   ],
+   "karta": "none",
+   "text": "глобальную державу с ограниченным оборонным бюджетом и по критическим направлениям всё ещё зависит от Соединённых Штатов. Да никто и никогда к войне готов не был. Но есть небольшая разница между",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 9.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "не готов полностью и половина истребителей вообще не готова лететь воевать",
+   "accent": "истребителей",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 9.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.7,
+   "items": [
+    "Ждать большой войны не обязательно",
+    "JEF: десять государств под британским руководством",
+    "Операция начинается до пятой статьи НАТО"
+   ],
+   "kick": "СХЕМА ГЕНЕРАЛА БРАУНА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.6,
+   "accent": "JEF",
+   "kick": "ОБЪЕДИНЁННЫЕ ЭКСПЕДИЦИОННЫЕ СИЛЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Северной Европы и Нидерланды, и начать операцию они способны ещё до пятой статьи НАТО",
+   "accent": "Европы",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 9.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Эстония",
+   "lon_c": 25.01,
+   "lat_c": 58.6,
+   "country": "Эстония",
+   "path_lon": [
+    24.6,
+    23.88,
+    8.47
+   ],
+   "path_lat": [
+    56.88,
+    55.17,
+    60.47
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 10.8,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "районы рядом с Калининградом, Балтийским флотом, Петербургом и морскими маршрутами России",
+   "accent": "Калининградом",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.2,
+   "sheets": [],
+   "text": "БРИТАНЦЫ В НОРВЕГИИ",
+   "value": "2 000 ВОЕННЫХ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "chain_cards",
+  "card_view": "chain_cards",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "kadry": [
+    "cards/photo/card_055.jpg=хватает согласия одного союзника",
+    "cards/photo/card_055_2.jpg=управление передают альянсу"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "title": "ПРОГНОЗ КАГАНА",
+   "kadry": [
+    "СЕЙЧАС=удар по стране НАТО возможен",
+    "НЕДЕЛИ=а может и не быть"
+   ],
+   "value": "0.25",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Москва давит на тех, кто снабжает Киев",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.7,
+    "pary": [
+     "Москва>страны-поставщики",
+     "страны-поставщики>Украина"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Москва давит на тех, кто снабжает Киев",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.7,
+   "pary": [
+    "Москва>страны-поставщики",
+    "страны-поставщики>Украина"
+   ]
+  }
+ },
+ {
+  "scene": 62,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.0,
+   "text": "Прекратить удары по российским городам и нефтеперерабатывающим заводам|Ограничить использование Starshield|Европейцам сократить расходы на помощь Украине",
+   "accent": "сократить расходы на помощь Украине",
+   "kick": "Атлантик, Роберт Каган",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.4,
+   "accent": "МОСКВЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 65,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.6,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Россия не собирается нападать на Европу",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.6,
+    "role": "президент России"
+   }
+  },
+  "kwargs": {
+   "text": "Россия не собирается нападать на Европу",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.6,
+   "role": "президент России"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "charts.line",
+  "card_view": "line",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "Сроки российского удара",
+    "Механизм ответа до пятой статьи",
+    "Требование стратегического поражения"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "европейская военная дискуссия",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.6,
+   "lon_c": -3.44,
+   "lat_c": 55.38,
+   "span": 50.0,
+   "country": "Великобритания",
+   "accent": "Великобритания",
+   "kick": "учения отменены",
+   "title": "НЕХВАТКА БОЕПРИПАСОВ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "bars",
+  "dur": 12.6,
+  "anim": 12.6,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "",
+   "caption": "",
+   "seconds": 12.6,
+   "bars": [
+    {
+     "label": "418 МЛРД ЕВРО",
+     "value": 0.82,
+     "color": "EABD23"
+    },
+    {
+     "label": "454 МЛРД ЕВРО",
+     "value": 1.0,
+     "color": "B92526"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 72,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.0,
+   "value": "2,8",
+   "accent": "МАГНИТУДА",
+   "kick": "ТОЛЧОК ОТ ВЗРЫВА ЗАФИКСИРОВАЛИ СЕЙСМОЛОГИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 73,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 12.4,
+  "anim": 12.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "а после аварии дефицит",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "То есть примерно треть",
+     "value": 1.0
+    },
+    {
+     "label": "польская",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "title": "а после аварии дефицит способен",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 75,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 13.0,
+  "anim": 13.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Сербия",
+     "label": "Сербия",
+     "weight": 3.0
+    },
+    {
+     "id": "третьи страны",
+     "label": "третьи страны",
+     "weight": 1.0
+    },
+    {
+     "id": "Украина",
+     "label": "Украина",
+     "weight": 1.0
+    },
+    {
+     "id": "цепочка поставок",
+     "label": "цепочка поставок",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Сербия",
+     "to": "третьи страны",
+     "weight": 1.0
+    },
+    {
+     "from": "Сербия",
+     "to": "Украина",
+     "weight": 1.0
+    },
+    {
+     "from": "Сербия",
+     "to": "цепочка поставок",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 76,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.3,
+  "anim": 13.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_076.jpg",
+   "rows": [
+    "Хотела русифицировать Украину",
+    "Получила ещё более европейскую Украину"
+   ],
+   "kick": "СТРАТЕГИЧЕСКИЙ ПРОВАЛ",
+   "caption": "Александр Стубб снова заводит любимую пластинку",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.3,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 77,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.5,
+   "text": "Плюс европейские военнослужащие на украинской",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 80,
+  "view": "schetchik_let",
+  "card_view": "schetchik_let",
+  "dur": 13.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.3,
+   "value": "4",
+   "accent": "ПУНКТА",
+   "kick": "ЧТО ТРЕБУЮТ ГОДАМИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 82,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_082.jpg",
+   "rows": [
+    "Мерц: солдат живёт меньше получаса",
+    "Медведев: 392 тысячи контрактов за год"
+   ],
+   "kick": "АРИФМЕТИКА МЕРЦА",
+   "caption": "Это форум Большой двадцатки",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.6,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 85,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.5,
+   "sheets": [],
+   "text": "Мерц обещает Киеву отпор",
+   "say": "Россия за год не захватила ни одного квадратного метра",
+   "author": "Фридрих Мерц",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 86,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 11.5,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Фраза особенно звонкая на фоне семейной биографии",
+   "accent": "биографии",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 87,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.9,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 10.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Прошлое канцлера стоит прямо за спиной",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.9,
+    "soobshcheniya": [
+     "Отец Иоахим Мерц воевал за Третий рейх",
+     "Попал в лагерь для военнопленных",
+     "Дед сохранил пост мэра при нацистах",
+     "Состоял в резерве СА и в НСДАП"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Прошлое канцлера стоит прямо за спиной",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.9,
+   "soobshcheniya": [
+    "Отец Иоахим Мерц воевал за Третий рейх",
+    "Попал в лагерь для военнопленных",
+    "Дед сохранил пост мэра при нацистах",
+    "Состоял в резерве СА и в НСДАП"
+   ]
+  }
+ },
+ {
+  "scene": 88,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.3,
+   "items": [
+    "Отец=Иоахим Мерц воевал за Третий рейх",
+    "Плен=попал в лагерь для военнопленных",
+    "Дед=сохранил пост мэра при нацистах",
+    "Партия=резерв СА и НСДАП"
+   ],
+   "kick": "СЕМЕЙНАЯ БИОГРАФИЯ КАНЦЛЕРА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 91,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 10.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.9,
+   "sheets": [
+    "ускоренное втягивание Армении,",
+    "Российская разведка описывает конечную"
+   ],
+   "text": "Армения, Азербайджан, Грузия",
+   "na_polu": "ВТЯГИВАНИЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 93,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Самое забавное, что войну на словах можно назначить хоть на следующую неделю",
+   "accent": "следующую",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 94,
+  "view": "coin_layer",
+  "card_view": "coin_layer",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.1,
+   "accent": "РОССИИ",
+   "title": "армией, можно потребовать капитуляции",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
