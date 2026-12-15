@@ -142,20 +142,17 @@ def _collect_overlays(images_dir, proj):
             # текстовых разом. Живой случай: отправлено 26 записей (9 фото +
             # 17 текстовых), get.sh вернул 9. Для «5 МИНУТ», где текстовые
             # всплывашки обязательны, это означало ролик вообще без текста.
-            # СТРОКА ВМЕСТО СЛОВАРЯ НЕ ВАЛИТ СКЛЕЙКУ (15.12, вкладка
-            # `usuario-8a`, труба andiv-pub). Каноничная запись текстовой
-            # всплывашки — `"text": {"words": "..."}`, но вкладка может
-            # написать короткую форму `"text": "СЛОВО"`. Прежняя строка
-            # звала `.get` прямо на ней и роняла ВЕСЬ `assemble`
-            # `AttributeError: 'str' object has no attribute 'get'` — после
-            # того, как все шарды уже посчитаны. Живой случай:
-            # pervaya-minuta-1612, прогон 49542538429. Короткую форму
-            # понимаем как `words`, чтобы запись не улетела ещё и в
-            # «сироты» (файла у текстовой всплывашки нет и не должно быть).
-            _t = e.get("text")
-            if isinstance(_t, str):
-                _t = {"words": _t}
-            if (_t if isinstance(_t, dict) else {}).get("words"):
+            # КОРОТКАЯ ФОРМА "text": "СЛОВО" (15.12, находка usuario-8a на
+            # pervaya-minuta-1612) — раньше `(e.get("text") or {}).get("words")`
+            # звал `.get` прямо на строке и ронял AttributeError всю склейку
+            # уже после всех шардов. Короткая форма — тоже валидная запись,
+            # просто её слова и есть сама строка.
+            _etext = e.get("text")
+            if isinstance(_etext, str):
+                _etext = {"words": _etext}
+            elif not isinstance(_etext, dict):
+                _etext = {}
+            if _etext.get("words"):
                 kept_text += 1
                 continue
             if not glob.glob(os.path.join(dst, f"scene_{int(k):03d}.*")):
