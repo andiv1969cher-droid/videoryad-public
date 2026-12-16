@@ -1,0 +1,225 @@
+[
+ {
+  "scene": 2,
+  "view": "zastavka",
+  "card_view": "zastavka",
+  "dur": 13.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.68,
+   "accent": "РАЗОЧАРОВАНИЕ МЕРЦА",
+   "kick": "Саммит G20",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "otschet_dney",
+  "card_view": "otschet_dney",
+  "dur": 9.26,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.26,
+   "accent": "мест для Зеленского",
+   "value": "0",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 12.86,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.86,
+   "items": [
+    "Повод отказа",
+    "Экономический форум",
+    "Украина — не тема G20"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 9.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.44,
+   "items": [
+    "ГЛАВНЫЙ ЭКРАН: СРОК:",
+    "ЛИЧНЫЙ ВЕЧЕР: СРОК:"
+   ],
+   "itog": "в мечтах",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.97,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.97,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Путин должен ждать, пока канцлер зачитает список",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.97,
+    "role": "Германия"
+   }
+  },
+  "kwargs": {
+   "text": "Путин должен ждать, пока канцлер зачитает список",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.97,
+   "role": "Германия"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 12.96,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ОСУЖДЕНИЕ РОССИЙСКОЙ ВОЕННОЙ ОПЕРАЦИИ НА УКРАИНЕ",
+   "struck": "ВОЕННОЙ ОПЕРАЦИИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "stol_predmeta",
+  "card_view": "stol_predmeta",
+  "dur": 11.23,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.23,
+   "sobytiya": [
+    "КОНФЛИКТ",
+    "РИСК КРИЗИСА"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 9.62,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.62,
+   "accent": "ВАШИНГТОН",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 10.62,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.62,
+   "title": "СИГНАЛ МОСКВЕ",
+   "rows": [
+    "Реакция Киева=",
+    "Позиция Вашингтона="
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 13.65,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.65,
+   "items": [
+    "Поездка по европейским столицам",
+    "Вернуть тему Украины в повестку",
+    "Заставить союзников снова говорить о Киеве"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 13.26,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ЗЕЛЕНСКИЙ ДОГОНЯЕТ ПОВЕСТКУ С ЧЕМОДАНОМ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "chertezh",
+  "card_view": "chertezh",
+  "dur": 10.89,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.89,
+   "accent": "ПЕРЕГОВОРЫ БЕЗ ПУТИНА",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
