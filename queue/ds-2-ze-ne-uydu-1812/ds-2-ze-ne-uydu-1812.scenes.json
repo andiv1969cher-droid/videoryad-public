@@ -1,0 +1,462 @@
+{
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 11.4,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/ZeRada1_33408_photo0.jpg"
+  },
+  {
+   "id": 2,
+   "start_sec": 11.4,
+   "duration_sec": 10.56,
+   "text": "",
+   "source": "card:zal_slova",
+   "source_query": "карточка",
+   "card_args": {
+    "text": "Уходить уже нельзя",
+    "na_polu": "РАЗВОРОТ"
+   }
+  },
+  {
+   "id": 3,
+   "start_sec": 21.96,
+   "duration_sec": 9.36,
+   "text": "",
+   "source": "card:tv_v_komnate",
+   "source_query": "карточка",
+   "card_args": {
+    "video": "dossier/kozakrichala_57390_video0.mp4",
+    "title": "Трамп и Зеленский, G20",
+    "kick": "О перемирии"
+   }
+  },
+  {
+   "id": 4,
+   "start_sec": 31.32,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Владимир Зеленский фото",
+   "fx": "subscribe"
+  },
+  {
+   "id": 5,
+   "start_sec": 44.28,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "card:vyrezka",
+   "source_query": "карточка",
+   "card_args": {
+    "photo": "dossier/ZeRada1_33408_photo1.jpg",
+    "author": "Владимир Зеленский"
+   }
+  },
+  {
+   "id": 6,
+   "start_sec": 53.8,
+   "duration_sec": 9.459,
+   "text": "",
+   "source": "card:film_frame",
+   "source_query": "карточка",
+   "card_args": {
+    "photo": "dossier/kozakrichala_57390_photo0.jpg",
+    "title": "Переговоры в верхах"
+   }
+  },
+  {
+   "id": 7,
+   "start_sec": 63.259,
+   "duration_sec": 12.822,
+   "text": "",
+   "source": "card:dossier",
+   "source_query": "карточка"
+  },
+  {
+   "id": 8,
+   "start_sec": 76.081,
+   "duration_sec": 9.68,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский противоречивые заявления об отставке декабрь 2026"
+  },
+  {
+   "id": 9,
+   "start_sec": 85.761,
+   "duration_sec": 9.84,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Елена и Владимир Зеленские совместное фото",
+   "fx": "wipe"
+  },
+  {
+   "id": 10,
+   "start_sec": 95.601,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Вчерашние слова",
+    "accent": "ПРОТИВОРЕЧИЕ"
+   }
+  },
+  {
+   "id": 11,
+   "start_sec": 105.041,
+   "duration_sec": 9.359,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ФАСАД-ЗДАНИЯ-ВЕРХОВНОЙ",
+   "fx": "subscribe"
+  },
+  {
+   "id": 12,
+   "start_sec": 114.4,
+   "duration_sec": 9.281,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ТЕМЫ/ПЕРЕЖИВЁТ-УКРАИНА-МИР"
+  },
+  {
+   "id": 13,
+   "start_sec": 123.681,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "left": "Готов уйти",
+    "right": "Не может уйти",
+    "item": [
+     "Ради мира",
+     "Семья не пускает"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "start_sec": 133.201,
+   "duration_sec": 10.754,
+   "text": "",
+   "source": "card:device",
+   "source_query": "карточка «device» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 143.955,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Трамп заявление о Зеленском и Путине декабрь 2026",
+   "fx": "player"
+  },
+  {
+   "id": 16,
+   "start_sec": 153.875,
+   "duration_sec": 11.04,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 17,
+   "start_sec": 164.915,
+   "duration_sec": 10.4,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка"
+  },
+  {
+   "id": 18,
+   "start_sec": 175.315,
+   "duration_sec": 11.92,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "start_sec": 187.235,
+   "duration_sec": 11.69,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/kozakrichala_57411_photo0.jpg"
+  },
+  {
+   "id": 20,
+   "start_sec": 198.925,
+   "duration_sec": 13.153,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Трамп сомневается в желании Зеленского закончить войну декабрь 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 21,
+   "start_sec": 212.078,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка"
+  },
+  {
+   "id": 22,
+   "start_sec": 224.078,
+   "duration_sec": 12.138,
+   "text": "",
+   "source": "card:kreslo",
+   "source_query": "карточка"
+  },
+  {
+   "id": 23,
+   "start_sec": 236.216,
+   "duration_sec": 12.582,
+   "text": "",
+   "source": "card:pereskaz",
+   "source_query": "карточка"
+  },
+  {
+   "id": 24,
+   "start_sec": 248.798,
+   "duration_sec": 10.88,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский Вашингтон европейские союзники заявление декабрь 2026"
+  },
+  {
+   "id": 25,
+   "start_sec": 259.678,
+   "duration_sec": 11.352,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Конгресс США демократы контроль палаты декабрь 2026",
+   "fx": "tear"
+  },
+  {
+   "id": 26,
+   "start_sec": 271.03,
+   "duration_sec": 11.966,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 27,
+   "start_sec": 282.996,
+   "duration_sec": 10.724,
+   "text": "",
+   "source": "card:stena_ulik",
+   "source_query": "карточка «stena_ulik» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 293.72,
+   "duration_sec": 11.28,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка"
+  },
+  {
+   "id": 29,
+   "start_sec": 305.0,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 30,
+   "start_sec": 316.6,
+   "duration_sec": 11.523,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский Трамп переговоры фото"
+  },
+  {
+   "id": 31,
+   "start_sec": 328.123,
+   "duration_sec": 11.997,
+   "text": "",
+   "source": "card:liniya_do_daty",
+   "source_query": "карточка"
+  },
+  {
+   "id": 32,
+   "start_sec": 340.12,
+   "duration_sec": 12.56,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский пресс-конференция реальное фото заявление",
+   "fx": "subscribe"
+  },
+  {
+   "id": 33,
+   "start_sec": 352.68,
+   "duration_sec": 11.167,
+   "text": "",
+   "source": "card:qa_scene",
+   "source_query": "карточка"
+  },
+  {
+   "id": 34,
+   "start_sec": 363.847,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Московский Кремль"
+  },
+  {
+   "id": 35,
+   "start_sec": 376.167,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка"
+  },
+  {
+   "id": 36,
+   "start_sec": 388.407,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "card:nine_cells",
+   "source_query": "карточка"
+  },
+  {
+   "id": 37,
+   "start_sec": 401.607,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "card:globus_map",
+   "source_query": "карточка"
+  },
+  {
+   "id": 38,
+   "start_sec": 414.087,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "card:slope",
+   "source_query": "карточка"
+  },
+  {
+   "id": 39,
+   "start_sec": 426.407,
+   "duration_sec": 12.026,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 40,
+   "start_sec": 438.433,
+   "duration_sec": 11.772,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/OstashkoNews_231271_video0.mp4",
+   "fx": "subscribe"
+  },
+  {
+   "id": 41,
+   "start_sec": 450.205,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка"
+  },
+  {
+   "id": 42,
+   "start_sec": 462.525,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "card:shkala_vremeni",
+   "source_query": "карточка"
+  },
+  {
+   "id": 43,
+   "start_sec": 475.005,
+   "duration_sec": 11.277,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка"
+  },
+  {
+   "id": 44,
+   "start_sec": 486.282,
+   "duration_sec": 13.556,
+   "text": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка"
+  },
+  {
+   "id": 45,
+   "start_sec": 499.838,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "web_search",
+   "source_query": "многонациональные силы Европа Украина гарантии декабрь 2026"
+  },
+  {
+   "id": 46,
+   "start_sec": 512.318,
+   "duration_sec": 13.12,
+   "text": "",
+   "source": "card:poster",
+   "source_query": "карточка"
+  },
+  {
+   "id": 47,
+   "start_sec": 525.438,
+   "duration_sec": 11.774,
+   "text": "",
+   "source": "card:karta_brifing",
+   "source_query": "карточка"
+  },
+  {
+   "id": 48,
+   "start_sec": 537.212,
+   "duration_sec": 12.306,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Россия переговоры гарантии безопасности подписи декабрь 2026"
+  },
+  {
+   "id": 49,
+   "start_sec": 549.518,
+   "duration_sec": 11.78,
+   "text": "",
+   "source": "card:dokument_podsvetka",
+   "source_query": "карточка"
+  },
+  {
+   "id": 50,
+   "start_sec": 561.298,
+   "duration_sec": 13.287,
+   "text": "",
+   "source": "card:tezisy_nomer",
+   "source_query": "карточка"
+  },
+  {
+   "id": 51,
+   "start_sec": 574.585,
+   "duration_sec": 13.44,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Владимир Зеленский интервью фото"
+  },
+  {
+   "id": 52,
+   "start_sec": 588.025,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "card:zal_pol",
+   "source_query": "карточка",
+   "card_args": {
+    "text": "Цена вчерашних слов",
+    "na_polu": "ШВЫ"
+   }
+  }
+ ]
+}
