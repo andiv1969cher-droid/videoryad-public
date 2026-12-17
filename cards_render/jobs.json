@@ -1,0 +1,102 @@
+[
+ {
+  "scene": 13,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.52,
+  "anim": 9.52,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_013.mp4",
+   "rows": [
+    "Ради мира — готов уйти",
+    "Семья не пускает — не может уйти"
+   ],
+   "kick": "Противоречие",
+   "title": "Готов уйти?",
+   "caption": "Владимир Зеленский",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.52,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.92,
+  "anim": 11.92,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_018.mp4",
+   "rows": [
+    "Параметры соглашения под вопросом",
+    "Желание закончить войну под вопросом"
+   ],
+   "kick": "Условия соглашения",
+   "title": "Под вопросом",
+   "caption": "Зеленский обсуждает войну с Трампом, Reuters/DW",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.92,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.97,
+  "anim": 11.97,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_026.mp4",
+   "rows": [
+    "Предлагает заморозить линию фронта",
+    "Давление на Конгресс растёт"
+   ],
+   "kick": "Предложение Киева",
+   "title": "Линия фронта",
+   "caption": "Зеленский о заморозке фронта, интервью Reuters/DRM",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.966,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_029.mp4",
+   "rows": [
+    "Любой формат, от личного до Zoom",
+    "Площадки: Аляска, Венгрия, Швейцария, ОАЭ"
+   ],
+   "kick": "Формат встречи",
+   "title": "Площадки",
+   "caption": "Трамп и Зеленский на G20",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
