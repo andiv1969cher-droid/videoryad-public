@@ -110,7 +110,7 @@
     "slovo": "Путина",
     "tekst": "ЧЕЛОВЕК ПУТИНА",
     "vid": "slam_red",
-    "mesto": "top"
+    "mesto": "center"
    }
   },
   {
@@ -121,9 +121,13 @@
    "sushchestvitelnye": [
     {
      "slovo": "микрофоны",
-     "tip": "object",
-     "chto": "микрофоны прессы",
-     "gde": "пресс-подход"
+     "tip": "doc",
+     "nazvanie": "МИКРОФОНЫ ОСТЫЛИ",
+     "pod": "скорость перемены",
+     "stroki": [
+      "Пресс-подход"
+     ],
+     "pustaya": "Прощание"
     },
     {
      "slovo": "кресло",
@@ -150,7 +154,7 @@
     "slovo": "второй",
     "tekst": "ВО ВТОРОЙ",
     "vid": "slam_red",
-    "mesto": "bottom"
+    "mesto": "center"
    }
   },
   {
