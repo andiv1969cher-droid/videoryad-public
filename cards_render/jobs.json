@@ -1,0 +1,720 @@
+[
+ {
+  "scene": 2,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 10.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.56,
+   "sheets": [],
+   "text": "Уходить уже нельзя",
+   "na_polu": "РАЗВОРОТ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 9.36,
+  "anim": 9.36,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "О перемирии",
+   "title": "Трамп и Зеленский, G20",
+   "video": "cards/photo/card_003.mp4",
+   "caption": "",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 9.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_005.jpg",
+   "author": "Владимир Зеленский",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 9.46,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_006.jpg",
+   "title": "Переговоры в верхах",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 12.82,
+  "anim": 12.82,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "Имя — Владимир Зеленский",
+    "Должность — президент Украины",
+    "Повод — обещание семье",
+    "Суть — не предавать, что бы ни случилось",
+    "Применяется — когда прежнее заявление мешает",
+    "Итог — домашний предохранитель на любой случай"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_007.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 9.44,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Готов был уйти, если Путин остановит войну. Для этого разорвал тельняшку на груди",
+   "struck": "Готов был уйти, если Путин остановит войну",
+   "fix": "теперь уходить нельзя",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 9.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.52,
+   "left": "Готов уйти",
+   "right": "Не может уйти",
+   "items": [
+    "Ради мира",
+    "Семья не пускает",
+    "Нужны гарантии США",
+    "Президента США уже обвиняет"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.75,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 10.75,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вашингтон должен помочь",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.75,
+    "pary": [
+     "Зеленский давит=на Трампа",
+     "Трамп=молчит и слушает"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Вашингтон должен помочь",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.75,
+   "pary": [
+    "Зеленский давит=на Трампа",
+    "Трамп=молчит и слушает"
+   ]
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.4,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 10.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Легче Киеву не становится",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.4,
+    "repliki_": [
+     "Трамп=может ошибаться",
+     "Зеленский=нужен мир"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Легче Киеву не становится",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.4,
+   "repliki_": [
+    "Трамп=может ошибаться",
+    "Зеленский=нужен мир"
+   ]
+  }
+ },
+ {
+  "scene": 18,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 11.92,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.92,
+   "items": [
+    "Торг=о территориях и сроках",
+    "Теперь=доказывать что мир вообще нужен"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 12.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Один против всех",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.0,
+    "sobytiya": [
+     "Путин хочет сделку",
+     "Зеленский — нет"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Один против всех",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.0,
+   "sobytiya": [
+    "Путин хочет сделку",
+    "Зеленский — нет"
+   ]
+  }
+ },
+ {
+  "scene": 22,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.14,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 12.14,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Переговорный стол ещё не накрыли",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.14,
+    "role": "Место ещё не занято"
+   }
+  },
+  "kwargs": {
+   "text": "Переговорный стол ещё не накрыли",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.14,
+   "role": "Место ещё не занято"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 12.58,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.58,
+   "items": [
+    "Опора есть",
+    "Британия, Франция, Германия помогают",
+    "Европейские деньги весят больше"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.97,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 11.97,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Надежда на новый Конгресс",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.97,
+    "tezisy": [
+     "Демократы контролируют обе палаты",
+     "Но Трамп остаётся президентом"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Надежда на новый Конгресс",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.97,
+   "tezisy": [
+    "Демократы контролируют обе палаты",
+    "Но Трамп остаётся президентом"
+   ]
+  }
+ },
+ {
+  "scene": 27,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 10.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.72,
+   "sobytiya": [
+    "Трамп-президент",
+    "Конгресс мешает",
+    "Не может убрать"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 11.28,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Хозяина Белого дома из переговоров не уберёшь",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.6,
+   "items": [
+    "Формат=любой, от личного до Зума",
+    "Площадки=Аляска, Венгрия, Швейцария, ОАЭ"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.0,
+   "value": "Начало года",
+   "accent": "Приглашение в Киев",
+   "kick": "Срок годности истёк",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 11.17,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.17,
+   "text": "Что изменилось кроме позиции приглашающего?",
+   "rows": [
+    "Вопрос=Что изменилось?",
+    "Ответ=Только позиция"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 12.24,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Москва исключена из списка площадок",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Зум идеальный хозяин — никого не проверяет",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "nine_cells",
+  "card_view": "nine_cells",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.2,
+   "sobytiya": [
+    "Аляска",
+    "Венгрия",
+    "Швейцария",
+    "ОАЭ",
+    "Zoom"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.48,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 12.48,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "География сужается",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.48,
+    "region": "Украина"
+   }
+  },
+  "kwargs": {
+   "text": "География сужается",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.48,
+   "region": "Украина"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 12.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Президент",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "летает свободно"
+    },
+    {
+     "label": "Украинец",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "ограничен в границе"
+    }
+   ],
+   "left_label": "Было",
+   "right_label": "Стало",
+   "source": "по заявлениям сторон",
+   "sobytiya": true,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.03,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.03,
+   "accent": "УСЛОВИЯ РАСТУТ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.32,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Прекращение огня требует юридических гарантий безопасности Украины. Сначала обязательства союзников, затем тишина на фронте",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 12.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "marks": [
+    "Март=безусловное перемирие 30 дней",
+    "Декабрь=новые условия"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 11.28,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.28,
+   "items": [
+    "+Снабжение оружием",
+    "+Иностранный контингент",
+    "-Автоматическое вступление США"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 13.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.56,
+   "items": [
+    "Не свои войска",
+    "Не свои базы",
+    "Нет единого мандата"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "poster.poster",
+  "dur": 13.12,
+  "anim": 13.12,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Бронежилет без класса защиты",
+   "subtitle": "Гарантии без автоматического участия США",
+   "hero_photo": "cards/photo/card_046.jpg",
+   "bottom": "Класс защиты сообщат после оплаты",
+   "facts": [
+    {
+     "label": "Снабжение",
+     "value": "оружием"
+    },
+    {
+     "label": "Контингент",
+     "value": "иностранный"
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 47,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 11.77,
+  "anim": 11.77,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Система безопасности без России",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 11.78,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.78,
+   "text": "Документ становится причиной следующего конфликта",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 13.29,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.29,
+   "items": [
+    "Меньше манёвра",
+    "Больше резкости",
+    "Каждое объяснение спасает день"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.2,
+   "sheets": [],
+   "text": "Цена вчерашних слов",
+   "na_polu": "ШВЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
