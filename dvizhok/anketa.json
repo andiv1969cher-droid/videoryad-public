@@ -120,14 +120,10 @@
    "material": null,
    "sushchestvitelnye": [
     {
-     "slovo": "микрофоны",
-     "tip": "doc",
-     "nazvanie": "МИКРОФОНЫ ОСТЫЛИ",
-     "pod": "скорость перемены",
-     "stroki": [
-      "Пресс-подход"
-     ],
-     "pustaya": "Прощание"
+     "slovo": "первой",
+     "tip": "media",
+     "file": "dossier/Media_Post_UA_35783_photo0.jpg",
+     "izdanie": "BFM"
     },
     {
      "slovo": "кресло",
