@@ -330,6 +330,20 @@ def main():
         print("отрезок:", ", ".join(sc["id"] for sc in scenes))
     tmp = os.path.join(HERE, "sborka_tmp")
     os.makedirs(tmp, exist_ok=True)
+    # ДИПЛОМАТИЯ СИЛЫ ЗАПИСЫВАЕТ ТИШЕ ВСЕХ — ГОЛОС 120% (17.12.2026, его слово
+    # по ролику «2-ЗЕ не уйду»: «куда-то исчезла громкость... если сейчас 100%,
+    # то надо сделать 120»; то же правило уже стояло в build_overlays.py у
+    # тела конвейера (08.12.2026) — здесь, во вступлении движка, его не было
+    # вовсе: voice_piece() просто вырезает кусок mp3 без единого -af volume).
+    # Остальные каналы — без изменений, 100%.
+    VOICE_VOL = 1.0
+    try:
+        _vol_chan = str(json.load(open(os.path.join(HERE, "proekt.json"), encoding="utf-8"))
+                         .get("channel", ""))
+    except (OSError, ValueError, AttributeError):
+        _vol_chan = ""
+    if _vol_chan.strip().upper().replace("Ё", "Е") == "ДИПЛОМАТИЯ СИЛЫ":
+        VOICE_VOL = 1.2
     # 1. список клипов по порядку; проверяем, что все есть
     lst = os.path.join(tmp, "list.txt")
     missing = []
@@ -447,11 +461,13 @@ def main():
              "-f", "concat", "-safe", "0", "-i", lst, "-i", audio] + vf + [
              "-c:v", "libx264", "-preset", "medium", "-crf", os.environ.get("KINO_CRF", "23"),
              "-maxrate", os.environ.get("KINO_MAXRATE", "6M"), "-bufsize", os.environ.get("KINO_BUFSIZE", "12M"),
-             "-pix_fmt", "yuv420p", "-af", "apad", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
+             "-pix_fmt", "yuv420p", "-af", "volume=%.2f,apad" % VOICE_VOL, "-c:a", "aac", "-b:a", "192k",
+             "-shortest", "-movflags", "+faststart", out])
     else:
         run([FF, "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
              "-f", "concat", "-safe", "0", "-i", lst, "-i", audio,
-             "-c:v", "copy", "-af", "apad", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
+             "-c:v", "copy", "-af", "volume=%.2f,apad" % VOICE_VOL, "-c:a", "aac", "-b:a", "192k",
+             "-shortest", "-movflags", "+faststart", out])
     print("готово:", out, os.path.getsize(out) // (1024 * 1024), "МБ")
 
 
