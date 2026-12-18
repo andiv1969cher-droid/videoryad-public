@@ -1,0 +1,898 @@
+[
+ {
+  "scene": 2,
+  "view": "video_card",
+  "card_view": "video_card",
+  "dur": 9.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.4,
+   "text": "Арифметика Зеленского не нравится никому",
+   "author": "обозреватели",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.3,
+   "sheets": [],
+   "text": "ЧТО ЗЕЛЕНСКИЙ СЕБЕ НАСЧИТАЛ?",
+   "na_polu": "АРИФМЕТИКА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Не берёт трубку дядя Сэм",
+   "kick": "Марко Рубио не отвечает на звонки",
+   "source": "Politico",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.0,
+  "anim": 10.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_005.jpg",
+   "rows": [
+    "Источник=Politico"
+   ],
+   "kick": "госсекретарь США",
+   "title": "МАРКО РУБИО",
+   "caption": "Марко Рубио перестал отвечать на звонки Зеленского",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.0,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 9.4,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Рубио — госсекретарь США, один из ключевых постов в администрации Трампа, с ним Киеву ещё предстоит договариваться о прекращении войны",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "vyrezka.figura_kollazh",
+  "card_view": "kollazh",
+  "dur": 12.3,
+  "anim": 12.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "lica": [
+    "card_007.jpg",
+    "card_007_2.jpg"
+   ],
+   "kto": [
+    "Уиткофф",
+    "Кушнер"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 8.7,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Рубио обвинил Зеленского в неблагодарности.",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Зеленский предъявил претензии администрации США.",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 10.9,
+  "anim": 10.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Зеленский",
+     "label": "Зеленский",
+     "weight": 2.0
+    },
+    {
+     "id": "Трамп",
+     "label": "Трамп",
+     "weight": 2.0
+    },
+    {
+     "id": "Рубио",
+     "label": "Рубио",
+     "weight": 2.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Зеленский",
+     "to": "Трамп",
+     "weight": 1.0
+    },
+    {
+     "from": "Зеленский",
+     "to": "Рубио",
+     "weight": 1.0
+    },
+    {
+     "from": "Рубио",
+     "to": "Трамп",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.3,
+  "anim": 10.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_011.jpg",
+   "rows": [
+    "Было=подлизывался",
+    "Стало=открыто обвиняет"
+   ],
+   "kick": "саммит G20",
+   "title": "ЗЕЛЕНСКИЙ И ТРАМП",
+   "caption": "Зеленский перешёл от лести к открытым обвинениям",
+   "channel": "5 МИНУТ",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 10.3,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 8.6,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский месяцами подбирал слова для Трампа, а теперь портит с ним отношения",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.7,
+   "sheets": [],
+   "text": "Европы мало Украине",
+   "say": "Придержи язык, слышит Зеленский",
+   "author": "чиновники",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "vyrezka.figura",
+  "card_view": "vyrezka_kontur",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_014.jpg",
+   "author": "Фридрих Мерц",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 8.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.2,
+   "accent": "ТРАМП СОМНЕВАЕТСЯ",
+   "kick": "пока Европа платит",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 10.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.0,
+   "sobytiya": [
+    "США",
+    "ЕВРОПА",
+    "ЗЕЛЕНСКИЙ"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 10.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.6,
+   "text": "Он терпел оскорбления и издевательства, льстил Трампу и был готов ехать куда угодно ради встречи",
+   "author": "Хиллари Клинтон о Зеленском",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.0,
+   "text": "Даже лесть Зеленского теперь ставят ему в заслугу",
+   "rows": [
+    "Кто защищает Зеленского?=Демократы и Хиллари Клинтон"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 7.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.4,
+   "text": "Намерен и дальше нагнетать конфликт с Трампом",
+   "title": "ЗЕЛЕНСКИЙ НЕ ОТСТУПИТ",
+   "author": "офис Зеленского",
+   "kick": "источник",
+   "photo": "card_026.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 15.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вето по делу Эпштейна преодолено",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 15.2,
+    "soobshcheniya": [
+     "Сенат преодолел вето по делу Эпштейна",
+     "Противники Трампа одержали победу внутри США"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Вето по делу Эпштейна преодолено",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 15.2,
+   "soobshcheniya": [
+    "Сенат преодолел вето по делу Эпштейна",
+    "Противники Трампа одержали победу внутри США"
+   ]
+  }
+ },
+ {
+  "scene": 29,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.6,
+   "left": "ДЕМОКРАТЫ",
+   "right": "РЕСПУБЛИКАНЦЫ",
+   "items": [
+    "Буданов=работать с обеими партиями",
+    "Зеленский=делает ставку на одних",
+    "Клинтон=хвалит Зеленского",
+    "Трамп=занят успехом Путина"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 14.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.2,
+   "kick": "Пока не решают во внешней политике",
+   "accent": "НЕ У ВЛАСТИ",
+   "items": [
+    "Хиллари Клинтон",
+    "Демократы"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.4,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 12.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Трамп остался непреклонен",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.4,
+    "tezisy": [
+     "Макрон",
+     "Мелони",
+     "Мерц",
+     "Стубб"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Трамп остался непреклонен",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.4,
+   "tezisy": [
+    "Макрон",
+    "Мелони",
+    "Мерц",
+    "Стубб"
+   ]
+  }
+ },
+ {
+  "scene": 32,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 16.3,
+  "anim": 16.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Франция",
+    "Италия",
+    "Германия",
+    "Финляндия",
+    "США"
+   ],
+   "mode": "bubble",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 9.6,
+  "anim": 9.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "США",
+    "Украина"
+   ],
+   "accent": [
+    "США"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 10.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.6,
+   "accent": "САММИТ G20",
+   "value": "2",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "charts.map_dist",
+  "card_view": "map_dist",
+  "dur": 15.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Киев",
+     "lat": 50.45,
+     "lon": 30.52,
+     "accent": false
+    },
+    {
+     "label": "Вашингтон",
+     "lat": 38.9,
+     "lon": -77.04,
+     "accent": false
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 9.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "У европейцев с Трампом тоже не вышло",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.8
+   }
+  },
+  "kwargs": {
+   "text": "У европейцев с Трампом тоже не вышло",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.8
+  }
+ },
+ {
+  "scene": 40,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.7,
+   "items": [
+    "+главы государств",
+    "+главы правительств",
+    "-Лавров",
+    "-принц Абу-Даби"
+   ],
+   "kick": "Кто попал на фото G20",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.9,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 9.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Принц Абу-Даби пропустил ужин Трампа",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.9,
+    "role": "наследный принц Абу-Даби"
+   }
+  },
+  "kwargs": {
+   "text": "Принц Абу-Даби пропустил ужин Трампа",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.9,
+   "role": "наследный принц Абу-Даби"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.8,
+   "text": "ОБИДЕЛИ ПРИНЦА",
+   "accent": "вместо Лаврова",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "split",
+  "card_view": "split",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Россия к весне не готова к перемирию, а Украина не может ждать до апреля",
+   "photo": "card_043.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 14.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.7,
+   "value": "АПРЕЛЬ",
+   "accent": "неудобный срок",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.4,
+   "title": "СРОК ЗЕЛЕНСКОГО",
+   "kadry": [
+    "СЕЙЧАС=декабрь",
+    "СРОК=апрель"
+   ],
+   "value": "0.7",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 11.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Арахамия оценил шанс закончить войну в 2027",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.7,
+    "role": "переговорщик Украины"
+   }
+  },
+  "kwargs": {
+   "text": "Арахамия оценил шанс закончить войну в 2027",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.7,
+   "role": "переговорщик Украины"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.5,
+   "value": "25%",
+   "accent": "ШАНС ЗАКОНЧИТЬ ВОЙНУ В 2027",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 13.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.7,
+   "items": [
+    "Расчёт Москвы=добить энергосистему Украины",
+    "Расчёт Киева=разрушение энергетики даст обратный эффект"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ДОСТОИНСТВО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 7.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.4,
+   "sheets": [],
+   "text": "Спор о границах перешёл к словам",
+   "na_polu": "ДОСТОИНСТВО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 14.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.5,
+   "lon_c": 31.17,
+   "lat_c": 48.38,
+   "span": 50.0,
+   "country": "Украина",
+   "accent": "Украина",
+   "kick": "где проходит граница?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "items": [
+    "Сначала линия на карте",
+    "Потом гарантии",
+    "Потом — достоинство"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 14.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.0,
+   "text": "Расчёт западных политиков: ещё два-три года боевых действий",
+   "accent": "два-три года",
+   "kick": "позиция ястребов",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.0,
+   "text": "Один шанс из четырёх закончить войну в 2027 году",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 12.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский в кабинете или украинцы в холодных домах?",
+   "words": [
+    "ОЖИДАНИЕ",
+    "ИТОГ"
+   ],
+   "sheets": [
+    "Зеленский ждёт",
+    "Украинцы мёрзнут",
+    "Помощь нужна сейчас"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 12.72,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
