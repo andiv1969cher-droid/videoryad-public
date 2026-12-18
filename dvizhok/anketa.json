@@ -85,10 +85,14 @@
     },
     {
      "slovo": "Киевом",
-     "tip": "object",
-     "chto": "Киев и Вашингтон",
-     "gde": "",
-     "file": "kartochki/scene_901.mp4"
+     "tip": "place",
+     "strany": [],
+     "goroda": [
+      "Киев",
+      "Вашингтон"
+     ],
+     "liniya": true,
+     "yarlyk": "Киев и Вашингтон не слышат друг друга"
     },
     {
      "slovo": "Вашингтоном",
