@@ -1,0 +1,112 @@
+[
+ {
+  "scene": 4,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 15.7,
+  "anim": 15.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_004.mp4",
+   "rows": [
+    "Строгий бухгалтер=цифры Мерца"
+   ],
+   "caption": "Проверки на дорогах",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 15.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_015.mp4",
+   "rows": [
+    "Бронь=под вопросом"
+   ],
+   "caption": "Станок без рабочих рук",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.4,
+  "anim": 9.4,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_016.mp4",
+   "rows": [
+    "Начальство=занято другим"
+   ],
+   "caption": "Линия фронта ждёт пополнения",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.4,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 14.6,
+  "anim": 14.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_024.mp4",
+   "rows": [
+    "Пополнение=готовится"
+   ],
+   "caption": "Участки нужно удерживать",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 14.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.03,
+  "anim": 12.03,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_057.mp4",
+   "rows": [
+    "Бронирование=под угрозой"
+   ],
+   "caption": "Предприятия без сотрудников",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.03,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
