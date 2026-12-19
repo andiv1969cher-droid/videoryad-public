@@ -1,0 +1,30 @@
+[
+ {
+  "scene": 901,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "",
+  "kwargs": {
+   "accent": "Германия",
+   "title": "Европейские столицы",
+   "lon_c": 10.45,
+   "lat_c": 51.17,
+   "country": "Германия",
+   "path_lon": [
+    13.4,
+    21.01,
+    2.35
+   ],
+   "path_lat": [
+    52.52,
+    52.23,
+    48.86
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
