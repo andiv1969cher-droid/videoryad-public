@@ -1,0 +1,597 @@
+[
+ {
+  "scene": 9,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 6.7,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 6.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Слова жены министра вызвали обсуждение",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 6.7,
+    "pary": [
+     "Жена Сикорского>слова о провокации",
+     "НАТО>обсуждение риска"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Слова жены министра вызвали обсуждение",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 6.7,
+   "pary": [
+    "Жена Сикорского>слова о провокации",
+    "НАТО>обсуждение риска"
+   ]
+  }
+ },
+ {
+  "scene": 19,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 15.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 15.6,
+   "text": "Паси Вялимяки объявил об укрепрайонах у границы",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 5.7,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 5.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Граница с Россией — 1300 км",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 5.7,
+    "region": "Финляндия"
+   }
+  },
+  "kwargs": {
+   "text": "Граница с Россией — 1300 км",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.7,
+   "region": "Финляндия"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "bars",
+  "dur": 7.6,
+  "anim": 7.6,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "КАРЕЛИЯ",
+   "caption": "",
+   "seconds": 7.6,
+   "bars": [
+    {
+     "label": "44-Й КОРПУС",
+     "value": 0.5,
+     "color": "48BB78"
+    },
+    {
+     "label": "БРИГАДЫ В ДИВИЗИИ",
+     "value": 1.0,
+     "color": "EABD23"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 24,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 11.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Опыт боевых действий не скрыть",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.0,
+    "role": "Военнослужащий"
+   }
+  },
+  "kwargs": {
+   "text": "Опыт боевых действий не скрыть",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.0,
+   "role": "Военнослужащий"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 5.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.2,
+   "text": "Линия Маннергейма не единственный пример",
+   "author": "Из истории",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.8,
+   "items": [
+    "План=Нет отдельных гарнизонов",
+    "Итог=Обычные подразделения"
+   ],
+   "kick": "Финляндия и Балтия",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 16.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 16.9,
+   "sheets": [],
+   "text": "Укрепление встроено в общие задачи",
+   "na_polu": "ЧАСТЬ АРМИИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 17.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 17.5,
+   "text": "Один шаг план не раскрывает",
+   "rows": [
+    "Вопрос=Сочетание шагов"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 9.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.1,
+   "items": [
+    "+Командование",
+    "+Учения",
+    "?Общая направленность"
+   ],
+   "kick": "Отдельные шаги",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 8.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.2,
+   "sheets": [],
+   "text": "Представьте обратное",
+   "na_polu": "ГРАНИЦЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "zal_schetchik",
+  "card_view": "zal_schetchik",
+  "dur": 11.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.1,
+   "sheets": [],
+   "text": "102 МЛРД ЗЛОТЫХ на защиту",
+   "accent": "МЛРД ЗЛОТЫХ",
+   "value": "102",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "zal_makety",
+  "card_view": "zal_makety",
+  "dur": 19.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 19.4,
+   "sheets": [],
+   "text": "Спокойствие в заявлениях",
+   "makety": [
+    "Банк=Укрытие дома",
+    "Больница=Толщина двери"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 12.7,
+  "anim": 12.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Германия",
+     "label": "Германия",
+     "weight": 1.0
+    },
+    {
+     "id": "Украина",
+     "label": "Украина",
+     "weight": 2.0
+    },
+    {
+     "id": "ЕС",
+     "label": "ЕС",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Германия",
+     "to": "Украина",
+     "weight": 1.0
+    },
+    {
+     "from": "ЕС",
+     "to": "Украина",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 15.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 15.5,
+   "items": [
+    "Кредит Украине — 1 млрд евро",
+    "Цель — противовоздушная оборона"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "zal_g44",
+  "card_view": "zal_g44",
+  "dur": 15.6,
+  "anim": 15.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 15.6,
+   "sheets": [],
+   "text": "Программа САФЕ — льготные кредиты",
+   "value": "3,2 МЛРД ЕВРО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.4,
+   "left": "Готово",
+   "right": "В работе",
+   "items": [
+    "Кредиты",
+    "Беспилотники",
+    "Финансирование",
+    "Производство"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 8.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Переговоры начнутся в 2027",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.0,
+    "sobytiya": [
+     "финансирование",
+     "совместный выпуск"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Переговоры начнутся в 2027",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.0,
+   "sobytiya": [
+    "финансирование",
+    "совместный выпуск"
+   ]
+  }
+ },
+ {
+  "scene": 52,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 9.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.8,
+   "items": [
+    "Рубежи ПВО",
+    "Перехват"
+   ],
+   "itog": "6 рубежей, до 90%",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.3,
+   "sheets": [],
+   "text": "Мобильные группы экономят ракеты",
+   "value": "90",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "zal_g01",
+  "card_view": "zal_g01",
+  "dur": 12.9,
+  "anim": 12.9,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.9,
+   "sheets": [],
+   "text": "Сколько сил понадобится сразу",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Армия",
+     "from": 100.0,
+     "to": 700.0
+    },
+    {
+     "label": "Резерв",
+     "from": 0.0,
+     "to": 600.0
+    }
+   ],
+   "source": "Заявление президента",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 11.8,
+  "anim": 11.8,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Минская область"
+   ],
+   "kick": "Беларусь",
+   "level": "region",
+   "admin": "Беларусь",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 18.8,
+  "anim": 18.8,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "axes": [
+    "Угрозы",
+    "Готовность",
+    "Заинтересованность в мире"
+   ],
+   "series": [
+    {
+     "label": "Беларусь",
+     "values": [
+      0.8,
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "title": "Беларусь",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.2,
+   "text": "условие ответа",
+   "kick": "Александр Лукашенко",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 17.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 17.2,
+   "kick": "Военные решения НАТО",
+   "accent": "ВМЕСТЕ",
+   "items": [
+    "Общие решения",
+    "Общие последствия"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
