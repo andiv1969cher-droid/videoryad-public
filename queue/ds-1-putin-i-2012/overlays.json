@@ -1,0 +1,18 @@
+{
+  "anchor": "top",
+  "2": {"text": {"words": "ПОДГОТОВКА", "sub": "военные планы", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "15": {"text": {"words": "СКАНДИНАВИЯ", "sub": "общие ВВС", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "21": {"text": {"words": "ГРАНИЦА", "sub": "Финляндия", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "39": {"text": {"words": "ГЕРМАНИЯ И ЕС", "sub": "атташе в Киеве", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "48": {"text": {"words": "ПРОИЗВОДСТВО", "sub": "Украина", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "56": {"text": {"words": "МИНСК", "sub": "Лукашенко", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "66": {"text": {"words": "МОСКВА", "sub": "ответ Путина", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "67": {"text": {"words": "РАКЕТЫ", "sub": "Сармат, Ярс", "style": "mask_plate", "pos": "ml", "at": 0.3, "sound": "whoosh"}},
+  "1": {"text": {"words": "ПРЕДУПРЕЖДЕНИЕ", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "4": {"text": {"words": "УДАР БЛИЗКО", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "6": {"text": {"words": "ПРОТИВОРЕЧИЕ", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "10": {"text": {"words": "РАЗНОГЛАСИЯ", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "26": {"text": {"words": "НАСТУПЛЕНИЕ", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "38": {"text": {"words": "АТТАШЕ В КИЕВЕ", "pos": "tc", "at": 1.0, "scale": 1.0}},
+  "43": {"text": {"words": "ПРОМЫШЛЕННЫЙ ПАКТ", "pos": "tc", "at": 1.0, "scale": 1.0}}
+}
