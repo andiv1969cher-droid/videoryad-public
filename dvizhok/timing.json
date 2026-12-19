@@ -6,11 +6,11 @@
    "para": 0,
    "insert": 0.0,
    "voice_start": 0.0,
-   "voice_end": 10.4,
+   "voice_end": 11.6,
    "film_start": 0.0,
-   "film_end": 10.4,
-   "dur": 10.4,
-   "first": "Зеленский настолько разошёлся ",
+   "film_end": 11.6,
+   "dur": 11.6,
+   "first": "Путин предлагает западным лиде",
    "repliki": [
     1
    ]
@@ -20,12 +20,12 @@
    "part": "01",
    "para": 1,
    "insert": 0.0,
-   "voice_start": 10.4,
-   "voice_end": 19.8,
-   "film_start": 10.4,
-   "film_end": 19.8,
-   "dur": 9.4,
-   "first": "американского президента, тепе",
+   "voice_start": 11.6,
+   "voice_end": 20.9,
+   "film_start": 11.6,
+   "film_end": 20.9,
+   "dur": 9.3,
+   "first": "Тогда зачем одновременно меняю",
    "repliki": [
     2
    ]
@@ -35,12 +35,12 @@
    "part": "01",
    "para": 2,
    "insert": 0.0,
-   "voice_start": 19.8,
-   "voice_end": 29.1,
-   "film_start": 19.8,
-   "film_end": 29.1,
-   "dur": 9.3,
-   "first": "Зеленский себе насчитал? Подпи",
+   "voice_start": 20.9,
+   "voice_end": 29.3,
+   "film_start": 20.9,
+   "film_end": 29.3,
+   "dur": 8.4,
+   "first": "Британская газета «Телеграф» с",
    "repliki": [
     3
    ]
@@ -50,16 +50,14 @@
    "part": "01",
    "para": 3,
    "insert": 0.0,
-   "voice_start": 29.1,
-   "voice_end": 59.8,
-   "film_start": 29.1,
-   "film_end": 59.8,
-   "dur": 30.7,
-   "first": "когда Зеленский ругает Трампа ",
+   "voice_start": 29.3,
+   "voice_end": 40.5,
+   "film_start": 29.3,
+   "film_end": 40.5,
+   "dur": 11.2,
+   "first": "При этом в Европе допускают ро",
    "repliki": [
-    4,
-    5,
-    6
+    4
    ]
   },
   {
@@ -67,16 +65,14 @@
    "part": "01",
    "para": 4,
    "insert": 0.0,
-   "voice_start": 59.8,
-   "voice_end": 91.3,
-   "film_start": 59.8,
-   "film_end": 91.3,
-   "dur": 31.5,
-   "first": "о прекращении войны. Хорошо по",
+   "voice_start": 40.5,
+   "voice_end": 49.4,
+   "film_start": 40.5,
+   "film_end": 49.4,
+   "dur": 8.9,
+   "first": "Её главный страх заключается в",
    "repliki": [
-    7,
-    8,
-    9
+    5
    ]
   },
   {
@@ -84,16 +80,16 @@
    "part": "01",
    "para": 5,
    "insert": 0.0,
-   "voice_start": 91.3,
-   "voice_end": 121.1,
-   "film_start": 91.3,
-   "film_end": 121.1,
-   "dur": 29.8,
-   "first": "с этими людьми. Как теперь с н",
+   "voice_start": 49.4,
+   "voice_end": 83.9,
+   "film_start": 49.4,
+   "film_end": 83.9,
+   "dur": 34.5,
+   "first": "С прежними речами вышла неловк",
    "repliki": [
-    10,
-    11,
-    12
+    6,
+    7,
+    8
    ]
   },
   {
@@ -101,16 +97,16 @@
    "part": "01",
    "para": 6,
    "insert": 0.0,
-   "voice_start": 121.1,
-   "voice_end": 154.0,
-   "film_start": 121.1,
-   "film_end": 154.0,
-   "dur": 32.9,
-   "first": "Они ведь прекрасно знают, что ",
+   "voice_start": 83.9,
+   "voice_end": 113.2,
+   "film_start": 83.9,
+   "film_end": 113.2,
+   "dur": 29.3,
+   "first": "В этих разговорах всплывают и ",
    "repliki": [
-    13,
-    14,
-    15
+    9,
+    10,
+    11
    ]
   },
   {
@@ -118,16 +114,16 @@
    "part": "01",
    "para": 7,
    "insert": 0.0,
-   "voice_start": 154.0,
-   "voice_end": 185.9,
-   "film_start": 154.0,
-   "film_end": 185.9,
-   "dur": 31.9,
-   "first": "последствия этой перепалки. Де",
+   "voice_start": 113.2,
+   "voice_end": 146.5,
+   "film_start": 113.2,
+   "film_end": 146.5,
+   "dur": 33.3,
+   "first": "Вместе у них около двухсот пят",
    "repliki": [
-    16,
-    17,
-    18
+    12,
+    13,
+    14
    ]
   },
   {
@@ -135,16 +131,16 @@
    "part": "01",
    "para": 8,
    "insert": 0.0,
-   "voice_start": 185.9,
-   "voice_end": 221.0,
-   "film_start": 185.9,
-   "film_end": 221.0,
-   "dur": 35.1,
-   "first": "между людьми, с которыми он сс",
+   "voice_start": 146.5,
+   "voice_end": 175.2,
+   "film_start": 146.5,
+   "film_end": 175.2,
+   "dur": 28.7,
+   "first": "Они уже действуют сообща. Таку",
    "repliki": [
-    19,
-    20,
-    21
+    15,
+    16,
+    17
    ]
   },
   {
@@ -152,16 +148,15 @@
    "part": "01",
    "para": 9,
    "insert": 0.0,
-   "voice_start": 221.0,
-   "voice_end": 251.2,
-   "film_start": 221.0,
-   "film_end": 251.2,
-   "dur": 30.2,
-   "first": "чтобы обеспечить успех Путину.",
+   "voice_start": 175.2,
+   "voice_end": 200.3,
+   "film_start": 175.2,
+   "film_end": 200.3,
+   "dur": 25.1,
+   "first": "От одних союзников потребуют н",
    "repliki": [
-    22,
-    23,
-    24
+    18,
+    19
    ]
   },
   {
@@ -169,16 +164,17 @@
    "part": "01",
    "para": 10,
    "insert": 0.0,
-   "voice_start": 251.2,
-   "voice_end": 284.2,
-   "film_start": 251.2,
-   "film_end": 284.2,
-   "dur": 33.0,
-   "first": "в чём его обвиняет Клинтон. И ",
+   "voice_start": 200.3,
+   "voice_end": 234.0,
+   "film_start": 200.3,
+   "film_end": 234.0,
+   "dur": 33.7,
+   "first": "Сплошной стены не планируется.",
    "repliki": [
-    25,
-    26,
-    27
+    20,
+    21,
+    22,
+    23
    ]
   },
   {
@@ -186,15 +182,16 @@
    "part": "01",
    "para": 11,
    "insert": 0.0,
-   "voice_start": 284.2,
-   "voice_end": 306.2,
-   "film_start": 284.2,
-   "film_end": 306.2,
-   "dur": 22.0,
-   "first": "то почему бы украинскому прези",
+   "voice_start": 234.0,
+   "voice_end": 266.6,
+   "film_start": 234.0,
+   "film_end": 266.6,
+   "dur": 32.6,
+   "first": "К этому добавляется опыт военн",
    "repliki": [
-    28,
-    29
+    24,
+    25,
+    26
    ]
   },
   {
@@ -202,15 +199,15 @@
    "part": "01",
    "para": 12,
    "insert": 0.0,
-   "voice_start": 306.2,
-   "voice_end": 332.8,
-   "film_start": 306.2,
-   "film_end": 332.8,
-   "dur": 26.6,
-   "first": "но распоряжаться американской ",
+   "voice_start": 266.6,
+   "voice_end": 292.3,
+   "film_start": 266.6,
+   "film_end": 292.3,
+   "dur": 25.7,
+   "first": "Об этом судят по устройству вс",
    "repliki": [
-    30,
-    31
+    27,
+    28
    ]
   },
   {
@@ -218,15 +215,16 @@
    "part": "01",
    "para": 13,
    "insert": 0.0,
-   "voice_start": 332.8,
-   "voice_end": 358.7,
-   "film_start": 332.8,
-   "film_end": 358.7,
-   "dur": 25.9,
-   "first": "изменить отношение к России. Э",
+   "voice_start": 292.3,
+   "voice_end": 327.1,
+   "film_start": 292.3,
+   "film_end": 327.1,
+   "dur": 34.8,
+   "first": "Отсюда и версия о согласованно",
    "repliki": [
-    32,
-    33
+    29,
+    30,
+    31
    ]
   },
   {
@@ -234,15 +232,16 @@
    "part": "01",
    "para": 14,
    "insert": 0.0,
-   "voice_start": 358.7,
-   "voice_end": 380.5,
-   "film_start": 358.7,
-   "film_end": 380.5,
-   "dur": 21.8,
-   "first": "так ещё украинский взялся за н",
+   "voice_start": 327.1,
+   "voice_end": 362.7,
+   "film_start": 327.1,
+   "film_end": 362.7,
+   "dur": 35.6,
+   "first": "Сколько срочных заседаний пров",
    "repliki": [
-    34,
-    35
+    32,
+    33,
+    34
    ]
   },
   {
@@ -250,15 +249,15 @@
    "part": "01",
    "para": 15,
    "insert": 0.0,
-   "voice_start": 380.5,
-   "voice_end": 405.7,
-   "film_start": 380.5,
-   "film_end": 405.7,
-   "dur": 25.2,
-   "first": "Два дипломата рассказали, что ",
+   "voice_start": 362.7,
+   "voice_end": 382.0,
+   "film_start": 362.7,
+   "film_end": 382.0,
+   "dur": 19.3,
+   "first": "Свыше четырёх миллиардов долла",
    "repliki": [
-    36,
-    37
+    35,
+    36
    ]
   },
   {
@@ -266,15 +265,15 @@
    "part": "01",
    "para": 16,
    "insert": 0.0,
-   "voice_start": 405.7,
-   "voice_end": 435.0,
-   "film_start": 405.7,
-   "film_end": 435.0,
-   "dur": 29.3,
-   "first": "участников Большой двадцатки. ",
+   "voice_start": 382.0,
+   "voice_end": 415.1,
+   "film_start": 382.0,
+   "film_end": 415.1,
+   "dur": 33.1,
+   "first": "Теперь состоятельные поляки за",
    "repliki": [
-    38,
-    39
+    37,
+    38
    ]
   },
   {
@@ -282,16 +281,15 @@
    "part": "01",
    "para": 17,
    "insert": 0.0,
-   "voice_start": 435.0,
-   "voice_end": 468.4,
-   "film_start": 435.0,
-   "film_end": 468.4,
-   "dur": 33.4,
-   "first": "Фотографируются только главы г",
+   "voice_start": 415.1,
+   "voice_end": 437.8,
+   "film_start": 415.1,
+   "film_end": 437.8,
+   "dur": 22.7,
+   "first": "Расширяется аппарат военных ат",
    "repliki": [
-    40,
-    41,
-    42
+    39,
+    40
    ]
   },
   {
@@ -299,15 +297,16 @@
    "part": "01",
    "para": 18,
    "insert": 0.0,
-   "voice_start": 468.4,
-   "voice_end": 495.9,
-   "film_start": 468.4,
-   "film_end": 495.9,
-   "dur": 27.5,
-   "first": "самого Зеленского. Он сказал, ",
+   "voice_start": 437.8,
+   "voice_end": 469.3,
+   "film_start": 437.8,
+   "film_end": 469.3,
+   "dur": 31.5,
+   "first": "Он признал, что без помощи США",
    "repliki": [
-    43,
-    44
+    41,
+    42,
+    43
    ]
   },
   {
@@ -315,16 +314,15 @@
    "part": "01",
    "para": 19,
    "insert": 0.0,
-   "voice_start": 495.9,
-   "voice_end": 529.5,
-   "film_start": 495.9,
-   "film_end": 529.5,
-   "dur": 33.6,
-   "first": "Если Киев не располагает даже ",
+   "voice_start": 469.3,
+   "voice_end": 500.4,
+   "film_start": 469.3,
+   "film_end": 500.4,
+   "dur": 31.1,
+   "first": "Из кредита Украине один миллиа",
    "repliki": [
-    45,
-    46,
-    47
+    44,
+    45
    ]
   },
   {
@@ -332,15 +330,16 @@
    "part": "01",
    "para": 20,
    "insert": 0.0,
-   "voice_start": 529.5,
-   "voice_end": 556.6,
-   "film_start": 529.5,
-   "film_end": 556.6,
-   "dur": 27.1,
-   "first": "украинскую энергосистему и так",
+   "voice_start": 500.4,
+   "voice_end": 534.5,
+   "film_start": 500.4,
+   "film_end": 534.5,
+   "dur": 34.1,
+   "first": "Предусматривающую льготные кре",
    "repliki": [
-    48,
-    49
+    46,
+    47,
+    48
    ]
   },
   {
@@ -348,16 +347,15 @@
    "part": "01",
    "para": 21,
    "insert": 0.0,
-   "voice_start": 556.6,
-   "voice_end": 589.8,
-   "film_start": 556.6,
-   "film_end": 589.8,
-   "dur": 33.2,
-   "first": "как окончательное решение и то",
+   "voice_start": 534.5,
+   "voice_end": 561.0,
+   "film_start": 534.5,
+   "film_end": 561.0,
+   "dur": 26.5,
+   "first": "Всё это происходит на фоне обс",
    "repliki": [
-    50,
-    51,
-    52
+    49,
+    50
    ]
   },
   {
@@ -365,15 +363,16 @@
    "part": "01",
    "para": 22,
    "insert": 0.0,
-   "voice_start": 589.8,
-   "voice_end": 615.1,
-   "film_start": 589.8,
-   "film_end": 615.1,
-   "dur": 25.3,
-   "first": "потом другую, потом требуют оп",
+   "voice_start": 561.0,
+   "voice_end": 596.1,
+   "film_start": 561.0,
+   "film_end": 596.1,
+   "dur": 35.1,
+   "first": "И рассчитывает добиться её стр",
    "repliki": [
-    53,
-    54
+    51,
+    52,
+    53
    ]
   },
   {
@@ -381,15 +380,15 @@
    "part": "01",
    "para": 23,
    "insert": 0.0,
-   "voice_start": 615.1,
-   "voice_end": 641.2,
-   "film_start": 615.1,
-   "film_end": 641.2,
-   "dur": 26.1,
-   "first": "от которого зависит окончатель",
+   "voice_start": 596.1,
+   "voice_end": 623.7,
+   "film_start": 596.1,
+   "film_end": 623.7,
+   "dur": 27.6,
+   "first": "За цифрами стоит практический ",
    "repliki": [
-    55,
-    56
+    54,
+    55
    ]
   },
   {
@@ -397,16 +396,113 @@
    "part": "01",
    "para": 24,
    "insert": 0.0,
-   "voice_start": 641.2,
-   "voice_end": 676.42,
-   "film_start": 641.2,
-   "film_end": 676.42,
-   "dur": 35.22,
-   "first": "А насколько вообще украинское ",
+   "voice_start": 623.7,
+   "voice_end": 656.3,
+   "film_start": 623.7,
+   "film_end": 656.3,
+   "dur": 32.6,
+   "first": "Учения НАТО возле границ Союзн",
    "repliki": [
+    56,
     57,
-    58,
-    59
+    58
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 656.3,
+   "voice_end": 678.9,
+   "film_start": 656.3,
+   "film_end": 678.9,
+   "dur": 22.6,
+   "first": "Президент назвал и возможности",
+   "repliki": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 678.9,
+   "voice_end": 709.5,
+   "film_start": 678.9,
+   "film_end": 709.5,
+   "dur": 30.6,
+   "first": "По его словам, страну хотят вт",
+   "repliki": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 709.5,
+   "voice_end": 733.4,
+   "film_start": 709.5,
+   "film_end": 733.4,
+   "dur": 23.9,
+   "first": "Европейским руководителям, сос",
+   "repliki": [
+    63,
+    64
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 733.4,
+   "voice_end": 765.2,
+   "film_start": 733.4,
+   "film_end": 765.2,
+   "dur": 31.8,
+   "first": "По оценке российского президен",
+   "repliki": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 765.2,
+   "voice_end": 800.0,
+   "film_start": 765.2,
+   "film_end": 800.0,
+   "dur": 34.8,
+   "first": "В Сибири на патрулирование в х",
+   "repliki": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "id": "31",
+   "part": "01",
+   "para": 30,
+   "insert": 0.0,
+   "voice_start": 800.0,
+   "voice_end": 815.01,
+   "film_start": 800.0,
+   "film_end": 815.01,
+   "dur": 15.01,
+   "first": "В конфликт рискуют попасть и с",
+   "repliki": [
+    71
    ]
   }
  ]
