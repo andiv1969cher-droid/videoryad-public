@@ -1,0 +1,132 @@
+{
+  "anchor": "top",
+  "2": {
+    "text": {
+      "words": "ПОДГОТОВКА",
+      "sub": "военные планы",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.3,
+      "sound": "whoosh"
+    }
+  },
+  "15": {
+    "text": {
+      "words": "СКАНДИНАВИЯ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "общие ВВС",
+      "approved": true
+    }
+  },
+  "21": {
+    "text": {
+      "words": "ГРАНИЦА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Финляндия",
+      "approved": true
+    }
+  },
+  "39": {
+    "text": {
+      "words": "ГЕРМАНИЯ И ЕС",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "атташе в Киеве",
+      "approved": true
+    }
+  },
+  "48": {
+    "text": {
+      "words": "ПРОИЗВОДСТВО",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Украина",
+      "approved": true
+    }
+  },
+  "56": {
+    "text": {
+      "words": "МИНСК",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Лукашенко",
+      "approved": true
+    }
+  },
+  "66": {
+    "text": {
+      "words": "МОСКВА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "ответ Путина",
+      "approved": true
+    }
+  },
+  "67": {
+    "text": {
+      "words": "РАКЕТЫ",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Сармат, Ярс",
+      "approved": true
+    }
+  },
+  "1": {
+    "text": {
+      "words": "ПРЕДУПРЕЖДЕНИЕ",
+      "pos": "tc",
+      "at": 1.0,
+      "scale": 1.0,
+      "color": "white"
+    }
+  },
+  "26": {
+    "text": {
+      "words": "НАСТУПЛЕНИЕ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
