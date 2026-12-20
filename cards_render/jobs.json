@@ -1,0 +1,296 @@
+[
+ {
+  "scene": 2,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.8,
+   "text": "ПОЧЕМУ?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.7,
+   "text": "НЕНАДЁЖНО",
+   "accent": "BBC про резервистов и лопаты",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 8.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.5,
+   "text": "Вы на чём застряли?",
+   "author": "вопрос Европе",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 12.3,
+  "anim": 12.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Румыния"
+   ],
+   "accent": [
+    "Румыния"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ФРЕЙЯ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 13.8,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Российский след удобен тем, кому нужен клин между Сербией и Россией",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ШТАБ КОРПУСА НАТО|Имджин Бэррекс|160 км от Лондона",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.8,
+  "anim": 9.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_054.jpg",
+   "rows": [
+    "Эстония"
+   ],
+   "title": "Разведка",
+   "caption": "Штаб-квартира европейской разведки",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.8,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Крикнуть через забор, а соседа отправить объяснять, что вы мирный",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 10.0,
+  "anim": 10.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Калининградская область"
+   ],
+   "level": "region",
+   "admin": "Россия",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 15.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 15.4,
+   "items": [
+    "НАТО=серая зона",
+    "Россия=прямое вторжение"
+   ],
+   "kick": "цепочка эскалации",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Россия готовится к конфликту с НАТО",
+   "kick": "ЭСТОНИЯ",
+   "title": "ТАЛЛИН УСИЛИВАЕТ ОБОРОНУ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 11.0,
+  "anim": 11.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "США",
+    "Великобритания"
+   ],
+   "mode": "bubble",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 10.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.3,
+   "text": "ГОТОВЬТЕСЬ К ВОЙНЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 14.2,
+  "anim": 14.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "Танки и самолёты",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "Киберзащита",
+     "value": 1.0
+    },
+    {
+     "label": "Коммерческая инфраструктура",
+     "value": 1.0
+    },
+    {
+     "label": "Бизнес",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 17.4,
+  "anim": 17.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_069.jpg",
+   "rows": [
+    "Москва"
+   ],
+   "title": "Москва",
+   "caption": "Первыми собственные слова всерьёз восприняли те, кто их произносит",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 17.4,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
