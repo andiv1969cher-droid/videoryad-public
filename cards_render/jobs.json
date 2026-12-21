@@ -1,0 +1,90 @@
+[
+ {
+  "scene": 27,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "scene_027.jpg",
+   "rows": [
+    "Еврокомиссия может вмешаться в работу соцсетей"
+   ],
+   "title": "ЦИФРОВЫЕ ПЛАТФОРМЫ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_054.mp4",
+   "rows": [
+    "Крис Кунс расследует решения по Ирану"
+   ],
+   "title": "СЕНАТ США",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.0,
+  "anim": 12.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_061.mp4",
+   "rows": [
+    "Коридор через Каспийское море и Южный Кавказ"
+   ],
+   "title": "МАРШРУТ ТРАМПА",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.0,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.3,
+  "anim": 13.3,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_070.mp4",
+   "rows": [
+    "Бадалян обвинил Пашиняна в цинизме"
+   ],
+   "title": "ОППОЗИЦИЯ АРМЕНИИ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.3,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
