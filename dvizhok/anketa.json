@@ -234,9 +234,10 @@
     },
     {
      "slovo": "энергетики",
-     "tip": "media",
-     "file": "kadry/r_025.mp4",
-     "izdanie": "пресса"
+     "tip": "object",
+     "file": "kadry/r_029.mp4",
+     "chto": "Германия",
+     "gde": "Берлин"
     },
     {
      "slovo": "одну",
