@@ -21,7 +21,7 @@
      "tip": "object",
      "chto": "военная помощь Украине",
      "gde": "Украина",
-     "file": "foto/persony/УКРАИНА/1 (10).jpg"
+     "file": "foto/ВЕДОМСТВА/АРМИЯ-США/20261203_6uPppF_02.mp4"
     },
     {
      "slovo": "Кушнера",
@@ -154,11 +154,18 @@
      "file": "kartochki/scene_004.mp4"
     },
     {
-     "slovo": "Тут",
+     "slovo": "дружелюбном",
      "tip": "object",
      "chto": "политическое руководство США",
      "gde": "США",
-     "file": "foto/persony/РОССИЯ/войска россии сво2.jpg"
+     "file": "foto/persony/РУБИО/19_4984x3323.jpg"
+    },
+    {
+     "slovo": "мысли",
+     "tip": "object",
+     "chto": "рассуждения о целях руководства",
+     "gde": "США",
+     "file": "foto/persony/ВЭНС/13_4800x2700.jpg"
     },
     {
      "slovo": "цель",
