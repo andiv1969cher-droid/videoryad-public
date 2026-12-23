@@ -1,0 +1,232 @@
+[
+ {
+  "scene": 7,
+  "view": "photo",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "kick": "ПОЛИТИКИ VS ЛЮДИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "photo": "card_007.jpg",
+   "lines": [
+    "политики рискуют властью"
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 9.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "photo": "card_008.jpg",
+   "title": "ВОЙНА НАРОДОВ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "cinematic.depth_of_field",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "photo": "card_009.jpg",
+   "kick": "РАСЧЁТ КРЕМЛЯ",
+   "title": "ТРАМП ПРОТИВ ДЕМОКРАТОВ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 10,
+  "view": "cinematic.evidence_wall",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "shots": [
+    [
+     "card_010.jpg",
+     240,
+     380,
+     -4,
+     "хор европейских политиков"
+    ],
+    [
+     "card_010_2.jpg",
+     800,
+     380,
+     3,
+     "неудобные вопросы Трампа"
+    ]
+   ],
+   "title": "ДВЕ КАРТИНЫ ПОДДЕРЖКИ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 11,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.7,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ИНТЕРЕСЫ НАРОДА ВЫШЕ ЧУЖИХ",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 9.7,
+    "role": "президент США"
+   }
+  },
+  "kwargs": {
+   "text": "ИНТЕРЕСЫ НАРОДА ВЫШЕ ЧУЖИХ",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.7,
+   "role": "президент США"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "devices.device_scene",
+  "card_view": "device",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "content_path": "card_015.jpg",
+   "items": [
+    "Трамп=готов ли зайти ради интересов",
+    "Решение=пока не объявлено"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 12.0,
+  "anim": 12.0,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "Джаред Кушнер",
+    "должность — зять президента США",
+    "предложение — гарантии безопасности Украине",
+    "условие — соответствие интересам США"
+   ],
+   "kick": "СНАЧАЛА ОЗНАКОМИТЬСЯ",
+   "title": "СНАЧАЛА ОЗНАКОМИТЬСЯ",
+   "photo": "card_019.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "bars",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "ЗАВИСИТ ОТ ПОБЕДЫ УКРАИНЫ",
+   "caption": "победа нужна для сохранения единства ЕС",
+   "seconds": 11.9,
+   "bars": [
+    {
+     "label": "ПОЛИТИЧЕСКОЕ ЕДИНСТВО",
+     "value": 0.5,
+     "color": "EABD23"
+    },
+    {
+     "label": "РИСК РАСКОЛА",
+     "value": 0.5,
+     "color": "B92526"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 39,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "photo": "card_039.jpg",
+   "rows": [
+    "Разногласия=затягивают согласование бюджета"
+   ],
+   "caption": "Из за внутренних разногласий европейцы затягивают согласование общего бюджета",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.9,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "axes": [
+    "Готовность систем",
+    "Бюджет",
+    "Политическая воля",
+    "Время"
+   ],
+   "series": [
+    {
+     "label": "",
+     "values": [
+      0.2,
+      0.3,
+      0.4,
+      0.3
+     ]
+    }
+   ],
+   "kick": "СОБСТВЕННЫЕ СИЛЫ ЕВРОПЫ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
