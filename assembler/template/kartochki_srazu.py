@@ -173,6 +173,8 @@ CARDS_CLOUD = os.path.join(SKILL, "fullcycle", "cards_cloud.py")
     "vyrezka":       ("photo", "author"),
     "vyrezka_kontur": ("photo", "author"),
     "kollazh":       ("lica",),
+    "kto_est_kto":   ("lica", "kto"),   # «кто есть кто» (23.12): портреты + имена, как у коллажа
+    "neon_foto":     ("photo",),        # неон поверх фото (23.12): настоящий кадр из досье
     "oskolki":       ("kadry",),
     "pritsel":       ("lica", "kadry"),
     "split":         ("photo",),
@@ -611,9 +613,11 @@ def _fraza_pod_vid(вид, текст):
             _ч = _bez_ogryzka(фраза)
             if not _ч:
                 return None
+            # 23.12, его кадр («У них иной раз и слов-то хватает всего на одну» — card:quote, ds-2412-1): лазейка «≥9 слов —
+            # сойдёт» пускала в кадр половину предложения. Теперь ОБРЫВОК НЕ ПРОХОДИТ НИКОГДА: фраза либо кончается знаком
+            # конца предложения, либо это весь текст сцены целиком; иначе — самоотвод, вид ставит вкладка/Codex своей формулировкой.
             if (not re.search(r"[.!?…]$", _ч)
-                    and len(_ч) < len(" ".join(str(текст or "").split())) - 2
-                    and len(_ч.split()) < 9):
+                    and len(_ч) < len(" ".join(str(текст or "").split())) - 2):
                 return None
             return _ч
         слова = фраза.split()
