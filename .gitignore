@@ -61,3 +61,5 @@ assembler/cloud/va.sh
 __pycache__/
 assembler/cloud/*.sh
 assembler/cloud/README-CLOUD.md
+dvizhok/media.tgz
+dvizhok/archiv/

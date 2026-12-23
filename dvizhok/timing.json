@@ -1,0 +1,385 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.7,
+   "film_start": 0.0,
+   "film_end": 9.7,
+   "dur": 9.7,
+   "first": "Трамп говорит о мире, Америка ",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.7,
+   "voice_end": 19.4,
+   "film_start": 9.7,
+   "film_end": 19.4,
+   "dur": 9.7,
+   "first": "занятная мысль. И вот на неё е",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.4,
+   "voice_end": 29.1,
+   "film_start": 19.4,
+   "film_end": 29.1,
+   "dur": 9.7,
+   "first": "А ведь разговор только начался",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 29.1,
+   "voice_end": 38.8,
+   "film_start": 29.1,
+   "film_end": 38.8,
+   "dur": 9.7,
+   "first": "президентом в весьма дружелюбн",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 38.8,
+   "voice_end": 48.5,
+   "film_start": 38.8,
+   "film_end": 48.5,
+   "dur": 9.7,
+   "first": "а остальное нюансы. Вспоминают",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 48.5,
+   "voice_end": 77.6,
+   "film_start": 48.5,
+   "film_end": 77.6,
+   "dur": 29.1,
+   "first": "сходятся. Взять хотя бы разгов",
+   "repliki": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 77.6,
+   "voice_end": 106.7,
+   "film_start": 77.6,
+   "film_end": 106.7,
+   "dur": 29.1,
+   "first": "как есть. У Кремля в отношении",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 106.7,
+   "voice_end": 140.4,
+   "film_start": 106.7,
+   "film_end": 140.4,
+   "dur": 33.7,
+   "first": "политического клана выше нацио",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 140.4,
+   "voice_end": 176.4,
+   "film_start": 140.4,
+   "film_end": 176.4,
+   "dur": 36.0,
+   "first": "Друзья, подписывайтесь на кана",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 176.4,
+   "voice_end": 212.4,
+   "film_start": 176.4,
+   "film_end": 212.4,
+   "dur": 36.0,
+   "first": "чтобы снизить риск столкновени",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 212.4,
+   "voice_end": 248.1,
+   "film_start": 212.4,
+   "film_end": 248.1,
+   "dur": 35.7,
+   "first": "Сначала договоритесь с Россией",
+   "repliki": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 248.1,
+   "voice_end": 283.8,
+   "film_start": 248.1,
+   "film_end": 283.8,
+   "dur": 35.7,
+   "first": "Европа и Россия выясняют отнош",
+   "repliki": [
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 283.8,
+   "voice_end": 319.5,
+   "film_start": 283.8,
+   "film_end": 319.5,
+   "dur": 35.7,
+   "first": "Пересматривать архитектуру евр",
+   "repliki": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 319.5,
+   "voice_end": 355.2,
+   "film_start": 319.5,
+   "film_end": 355.2,
+   "dur": 35.7,
+   "first": "что без их участия решать судь",
+   "repliki": [
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 355.2,
+   "voice_end": 390.9,
+   "film_start": 355.2,
+   "film_end": 390.9,
+   "dur": 35.7,
+   "first": "российского военного бюджета и",
+   "repliki": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 390.9,
+   "voice_end": 426.6,
+   "film_start": 390.9,
+   "film_end": 426.6,
+   "dur": 35.7,
+   "first": "то есть ЕС развалится, правиль",
+   "repliki": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 426.6,
+   "voice_end": 462.3,
+   "film_start": 426.6,
+   "film_end": 462.3,
+   "dur": 35.7,
+   "first": "Из за внутренних разногласий е",
+   "repliki": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 462.3,
+   "voice_end": 498.0,
+   "film_start": 462.3,
+   "film_end": 498.0,
+   "dur": 35.7,
+   "first": "продолжает рассчитывать на пос",
+   "repliki": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 498.0,
+   "voice_end": 533.7,
+   "film_start": 498.0,
+   "film_end": 533.7,
+   "dur": 35.7,
+   "first": "а вы уже ждёте, когда в Америк",
+   "repliki": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 533.7,
+   "voice_end": 569.4,
+   "film_start": 533.7,
+   "film_end": 569.4,
+   "dur": 35.7,
+   "first": "которые он прежде категорическ",
+   "repliki": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 569.4,
+   "voice_end": 605.1,
+   "film_start": 569.4,
+   "film_end": 605.1,
+   "dur": 35.7,
+   "first": "что Владимир Путин намерен сло",
+   "repliki": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 605.1,
+   "voice_end": 640.8,
+   "film_start": 605.1,
+   "film_end": 640.8,
+   "dur": 35.7,
+   "first": "Пока политики обсуждают Конгре",
+   "repliki": [
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 640.8,
+   "voice_end": 676.0,
+   "film_start": 640.8,
+   "film_end": 676.0,
+   "dur": 35.2,
+   "first": "Так чего будет стоить помощь, ",
+   "repliki": [
+    57,
+    58,
+    59
+   ]
+  }
+ ]
+}
