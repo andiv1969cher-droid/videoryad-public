@@ -1,0 +1,20 @@
+{
+ "scene": 28,
+ "view": "charts.cartogram",
+ "card_view": "map_regions",
+ "dur": 11.9,
+ "anim": 11.9,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "data": [
+   "Смоленская область",
+   "Брянская область"
+  ],
+  "kick": "Архитектура безопасности поближе к границам",
+  "level": "region",
+  "admin": "Россия",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "scene": 9,
+ "view": "cinematic.depth_of_field",
+ "dur": 9.7,
+ "anim": 9.7,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "photo": "cards/photo/card_009.jpg",
+  "title": "РАСЧЁТ КРЕМЛЯ",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ },
+ "mode": "frame"
+}

@@ -1,0 +1,18 @@
+{
+ "scene": 4,
+ "view": "zal_slova",
+ "card_view": "zal_slova",
+ "dur": 9.7,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 9.7,
+  "sheets": [],
+  "text": "КАК ЭТО СОВМЕСТИТЬ?",
+  "na_polu": "ОДНА ЦЕЛЬ",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

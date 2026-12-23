@@ -1,0 +1,32 @@
+{
+ "scene": 35,
+ "view": "charts.slope",
+ "card_view": "slope",
+ "dur": 11.9,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "items": [
+   {
+    "label": "Победа Украины",
+    "from": 1.0,
+    "to": 1.0,
+    "to_label": "Единство Европы"
+   },
+   {
+    "label": "Нет победы",
+    "from": 1.0,
+    "to": 1.0,
+    "to_label": "Единство под вопросом"
+   }
+  ],
+  "left_label": "Если победа",
+  "right_label": "Если нет",
+  "title": "СВЯЗКА",
+  "source": "редакционная колонка",
+  "sobytiya": true,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

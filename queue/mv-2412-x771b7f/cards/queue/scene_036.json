@@ -1,0 +1,27 @@
+{
+ "scene": 36,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 11.9,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 11.9,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Тоже, ну как бы вынесено за скобки",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9
+  }
+ },
+ "kwargs": {
+  "text": "Тоже, ну как бы вынесено за скобки",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 11.9
+ }
+}

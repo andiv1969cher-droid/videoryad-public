@@ -1,0 +1,19 @@
+{
+ "scene": 5,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 9.7,
+ "anim": 9.7,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_005.jpg",
+   "cards/photo/card_005_2.jpg",
+   "cards/photo/card_005_3.jpg"
+  ],
+  "title": "ИГРА ПОЛИТИКОВ",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

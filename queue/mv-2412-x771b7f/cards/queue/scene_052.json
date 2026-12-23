@@ -1,0 +1,25 @@
+{
+ "scene": 52,
+ "view": "charts.pie",
+ "card_view": "pie",
+ "dur": 11.9,
+ "anim": 11.9,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "segments": [
+   {
+    "label": "Долетают до целей",
+    "value": 90.0
+   },
+   {
+    "label": "Перехвачено",
+    "value": 10.0
+   }
+  ],
+  "kick": "2026 год",
+  "title": "ПВО Украины",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

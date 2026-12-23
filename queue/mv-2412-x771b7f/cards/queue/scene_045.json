@@ -1,0 +1,71 @@
+{
+ "scene": 45,
+ "view": "kto_est_kto",
+ "card_view": "kto_est_kto",
+ "mode": "cli",
+ "script": "kto_est_kto_cli.py",
+ "dur": 11.9,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "spec": {
+   "title": "ПРОТИВОРЕЧИЕ В ВАШИНГТОНЕ",
+   "subtitle": "Москва и Европа строят на этом расчёты",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9,
+   "org": "",
+   "regions": [],
+   "country": "UKR",
+   "hot": [],
+   "pins": [],
+   "route": false,
+   "persons": [
+    {
+     "name": "Дональд Трамп",
+     "role": [
+      "Президент США",
+      "республиканцы"
+     ],
+     "facts": [],
+     "photo": null
+    },
+    {
+     "name": "Чак Шумер",
+     "role": [
+      "Лидер демократов в Сенате",
+      "демократы"
+     ],
+     "facts": [],
+     "photo": null
+    }
+   ]
+  },
+  "seconds": 11.9,
+  "kwargs": {
+   "lica": [
+    "cards/photo/card_045.jpg",
+    "cards/photo/card_045_2.jpg"
+   ],
+   "kto": [
+    "Дональд Трамп",
+    "Чак Шумер"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ "kwargs": {
+  "lica": [
+   "cards/photo/card_045.jpg",
+   "cards/photo/card_045_2.jpg"
+  ],
+  "kto": [
+   "Дональд Трамп",
+   "Чак Шумер"
+  ],
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 11.9,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
