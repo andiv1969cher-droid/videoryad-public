@@ -1,0 +1,166 @@
+[
+ {
+  "scene": 2,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 9.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.7,
+   "accent": "Сердитая реакция",
+   "kick": "Европейцы",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "data": [
+    "Америка",
+    "Россия",
+    "Украина"
+   ],
+   "accent": [
+    "Америка"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 12.0,
+   "text": "Использование Трампа как политического пресса",
+   "kick": "Ослабление Зеленского и сторонников глобализации",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9,
+   "text": "Сначала договоритесь с Россией о новом порядке безопасности на континенте, иначе Америка даже не станет рассматривать вопрос об оказании помощи в защите Украины после завершения",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9,
+   "sheets": [
+    "боевых действий",
+    "И вот тут давайте вспомним, к какому"
+   ],
+   "text": "Если европейский расчёт заключается",
+   "na_polu": "РОССИЕЙ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "torn_split.torn_split",
+  "card_view": "torn",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "a_path": "card_031.jpg",
+   "b_path": "card_031_2.jpg",
+   "title": "что от победы Украины зависит будущее",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.9,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 11.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Европа же, по их мнению",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 11.9,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "Европа же, по их мнению",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.9,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 11.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Тоже, ну как бы вынесено за скобки",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 11.9
+   }
+  },
+  "kwargs": {
+   "text": "Тоже, ну как бы вынесено за скобки",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.9
+  }
+ }
+]
