@@ -1,0 +1,113 @@
+[
+ {
+  "scene": 13,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.8,
+   "text": "ДИАС-КАНЕЛЬ|РАУЛЬ КАСТРО|ВНУК КАСТРО",
+   "author": "кто может уйти",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.9,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 12.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "БЛИЗОСТЬ НЕ ЗНАЧИТ КОНТРОЛЬ",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 12.9,
+    "region": "Куба"
+   }
+  },
+  "kwargs": {
+   "text": "БЛИЗОСТЬ НЕ ЗНАЧИТ КОНТРОЛЬ",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 12.9,
+   "region": "Куба"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "КУБА ≠ ВЕНЕСУЭЛА",
+   "words": [
+    "РАЗНО"
+   ],
+   "sheets": [
+    "Долгий контроль",
+    "Короткая операция",
+    "Больше сил",
+    "Больше риска",
+    "Дольше ресурс",
+    "Два сценария"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 13.6,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 14.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 14.1,
+   "items": [
+    "Сейчас=власть меняют",
+    "Дальше=нужен преемник",
+    "Риск=вакуум власти"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "zal_g18",
+  "card_view": "zal_g18",
+  "dur": 14.1,
+  "anim": 14.1,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 14.1,
+   "sheets": [],
+   "text": "САНКЦИИ НА ТОПЛИВО",
+   "value": "ПОСЛЕДСТВИЯ ОСТАНУТСЯ",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
