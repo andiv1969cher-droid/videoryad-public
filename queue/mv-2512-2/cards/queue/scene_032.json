@@ -1,0 +1,29 @@
+{
+ "scene": 32,
+ "view": "sceny.globus_map",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 12.9,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "globus",
+  "seconds": 12.9,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "БЛИЗОСТЬ НЕ ЗНАЧИТ КОНТРОЛЬ",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 12.9,
+   "region": "Куба"
+  }
+ },
+ "kwargs": {
+  "text": "БЛИЗОСТЬ НЕ ЗНАЧИТ КОНТРОЛЬ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 12.9,
+  "region": "Куба"
+ }
+}

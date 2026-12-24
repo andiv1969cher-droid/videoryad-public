@@ -1,0 +1,33 @@
+{
+ "scene": 9,
+ "view": "sceny.mehanizm",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 6.7,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "mehanizm",
+  "seconds": 6.7,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "США давят на Гавану экономически",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 6.7,
+   "pary": [
+    "США=Куба"
+   ]
+  }
+ },
+ "kwargs": {
+  "text": "США давят на Гавану экономически",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 6.7,
+  "pary": [
+   "США=Куба"
+  ]
+ }
+}
