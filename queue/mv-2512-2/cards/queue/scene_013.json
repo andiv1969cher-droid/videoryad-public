@@ -1,0 +1,17 @@
+{
+ "scene": 13,
+ "view": "note_typed",
+ "card_view": "note_typed",
+ "dur": 8.8,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.8,
+  "text": "ДИАС-КАНЕЛЬ|РАУЛЬ КАСТРО|ВНУК КАСТРО",
+  "author": "кто может уйти",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
