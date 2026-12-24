@@ -1,32 +1,22 @@
 {
  "отпечатки": {
-  "foto/persony/ТРАМП/press_2026.jpg": "960d34cb9863fe1b9b573a1bf2111b71",
-  "foto/persony/КУШНЕР/05_3936x2632.jpg": "3c6b2ab2b85fb32842c52cfcf35f7db9",
-  "foto/ВЕДОМСТВА/АРМИЯ-США/20261203_6uPppF_02.mp4": "6db0017e0c60941f93eedeb6feb3de80",
-  "kartochki/scene_901.mp4": "eded22284df13b7cbfaf43408d747395",
-  "kartochki/scene_003.mp4": "c0cbe3faab43c35607f6c1ce04aa1819",
-  "foto/persony/РОССИЯ/войска россии сво.jpg": "ca37a17ac6434a4134046482e1493ce8",
-  "foto/persony/УКРАИНА/01_bankova_presidential_office.jpg": "d880da8463ebe94cc41d14a58cfe89f8",
-  "kartochki/scene_004.mp4": "ce426c1a33cd90c795a66efbcf198258",
-  "foto/persony/РУБИО/19_4984x3323.jpg": "33f9d051f7ba3c3cdecdaa2800c4899a",
-  "foto/persony/ВЭНС/13_4800x2700.jpg": "527a0976e3a37a074daa1d722fc3fed4",
-  "kartochki/scene_005.mp4": "cfb7363542485b8d2c6bb145d2f3786a",
-  "foto/persony/РОССИЯ/удары по РФ 3.jpg": "8a2e11f88992fade63bd6ea207823df2"
+  "foto/persony/ТРАМП/20261203_SvpFfP_02.mp4": "ad40546b48a3717703af30656a86754e",
+  "kadry/r_001.mp4": "fca8ddf49b68e35c41d4de55288c7946",
+  "kartochki/scene_019.mp4": "457f445971847a989c95c5b88cf9367d",
+  "kartochki/scene_017.mp4": "8bcafca52a2425d97d248aa82077905e",
+  "kadry/r_003.mp4": "30514cee0c6346b9301c9c944c16af56",
+  "kartochki/scene_048.mp4": "3fc7df699c8d0c5909a494323c2a52ff",
+  "kadry/r_005.mp4": "7d5e018d98a4eb74e78447f24e3cce5a"
  },
  "files": [
-  "foto/persony/ТРАМП/press_2026.jpg",
-  "foto/persony/КУШНЕР/05_3936x2632.jpg",
-  "foto/ВЕДОМСТВА/АРМИЯ-США/20261203_6uPppF_02.mp4",
-  "kartochki/scene_901.mp4",
-  "kartochki/scene_003.mp4",
-  "foto/persony/РОССИЯ/войска россии сво.jpg",
-  "foto/persony/УКРАИНА/01_bankova_presidential_office.jpg",
-  "kartochki/scene_004.mp4",
-  "foto/persony/РУБИО/19_4984x3323.jpg",
-  "foto/persony/ВЭНС/13_4800x2700.jpg",
-  "kartochki/scene_005.mp4",
-  "foto/persony/РОССИЯ/удары по РФ 3.jpg"
+  "foto/persony/ТРАМП/20261203_SvpFfP_02.mp4",
+  "kadry/r_001.mp4",
+  "kartochki/scene_019.mp4",
+  "kartochki/scene_017.mp4",
+  "kadry/r_003.mp4",
+  "kartochki/scene_048.mp4",
+  "kadry/r_005.mp4"
  ],
  "ban": [],
- "ts": "2026-12-23 18:15"
+ "ts": "2026-12-24 12:39"
 }
