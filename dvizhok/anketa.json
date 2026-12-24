@@ -12,14 +12,15 @@
      "tip": "person",
      "kto": "Дональд Трамп",
      "gde": "США",
-     "file": "foto/persony/ТРАМП/20261203_SvpFfP_02.mp4"
+     "file": "foto/persony/ТРАМП/20261224_oval_01_3000x2000.jpg"
     },
     {
      "slovo": "Куба",
-     "tip": "object",
-     "chto": "Куба",
-     "gde": "Куба",
-     "file": "kadry/r_001.mp4"
+     "tip": "place",
+     "strany": [
+      "Куба"
+     ],
+     "file": null
     },
     {
      "slovo": "пресса",
@@ -115,7 +116,7 @@
      "tip": "object",
      "chto": "решение американцев по Кубе",
      "gde": "США",
-     "file": "kadry/r_005.mp4"
+     "file": "kadry/r_005.jpg"
     },
     {
      "slovo": "Кубой",
