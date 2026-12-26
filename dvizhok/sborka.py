@@ -21,6 +21,13 @@ import core as C          # noqa: E402
 
 FF = C.ffmpeg()
 
+# ГРОМКОСТЬ ГОЛОСА ПО КАНАЛУ (его прямое слово 18.12.2026, проект ДИПЛОМАТИЯ
+# СИЛЫ: «на канал Дипломатия Силы нужно не 100%, а на 120% громкость голоса»).
+# Множитель на амплитуду (ffmpeg volume=1.2), не дБ — проще мерить на слух.
+# 26.12: сведено из двух разных реализаций по трубам (cptand-pub/andiv-pub) в одну, на всех шести.
+VOICE_GAIN = {"ДИПЛОМАТИЯ СИЛЫ": 1.2}
+
+
 # откуда брать звук оригинала для вставок: (файл в большом архиве, секунда)
 # «Эдгар Кейси 2027»: (файл врезки в archiv, секунда, целевая средняя громкость дБ — «без слов» значит тихо)
 # «Эдгар Кейси 2027»: голос Кейси (A.R.E. 2008, фонограф 1934, чтение 442-2) — в хуке 3 с после 1 с тишины
@@ -330,20 +337,6 @@ def main():
         print("отрезок:", ", ".join(sc["id"] for sc in scenes))
     tmp = os.path.join(HERE, "sborka_tmp")
     os.makedirs(tmp, exist_ok=True)
-    # ДИПЛОМАТИЯ СИЛЫ ЗАПИСЫВАЕТ ТИШЕ ВСЕХ — ГОЛОС 120% (17.12.2026, его слово
-    # по ролику «2-ЗЕ не уйду»: «куда-то исчезла громкость... если сейчас 100%,
-    # то надо сделать 120»; то же правило уже стояло в build_overlays.py у
-    # тела конвейера (08.12.2026) — здесь, во вступлении движка, его не было
-    # вовсе: voice_piece() просто вырезает кусок mp3 без единого -af volume).
-    # Остальные каналы — без изменений, 100%.
-    VOICE_VOL = 1.0
-    try:
-        _vol_chan = str(json.load(open(os.path.join(HERE, "proekt.json"), encoding="utf-8"))
-                         .get("channel", ""))
-    except (OSError, ValueError, AttributeError):
-        _vol_chan = ""
-    if _vol_chan.strip().upper().replace("Ё", "Е") == "ДИПЛОМАТИЯ СИЛЫ":
-        VOICE_VOL = 1.2
     # 1. список клипов по порядку; проверяем, что все есть
     lst = os.path.join(tmp, "list.txt")
     missing = []
@@ -428,7 +421,13 @@ def main():
     alist = os.path.join(tmp, "alist.txt")
     open(alist, "w", encoding="utf-8").write("".join("file '%s'\n" % p for p in parts))
     audio = os.path.join(tmp, "audio.wav")
-    run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist, "-c", "copy", audio])
+    _channel = str(json.load(open(os.path.join(HERE, "proekt.json"), encoding="utf-8")).get("channel", ""))
+    _gain = VOICE_GAIN.get(_channel.strip().upper().replace("Ё", "Е"), 1.0)
+    if _gain != 1.0:
+        run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist,
+             "-af", "volume=%.3f" % _gain, "-c:a", "pcm_s16le", audio])
+    else:
+        run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist, "-c", "copy", audio])
     # 3. субтитры — СНЯТЫ его решением 19.11 (журнал п.43); вернуть: KINO_SUBS=1
     vf = []
     # ДВИЖОК: субтитры канала (captions.ass из проекта news-video, стиль по палитре канала) — KINO_ASS=<файл>;
@@ -461,13 +460,11 @@ def main():
              "-f", "concat", "-safe", "0", "-i", lst, "-i", audio] + vf + [
              "-c:v", "libx264", "-preset", "medium", "-crf", os.environ.get("KINO_CRF", "23"),
              "-maxrate", os.environ.get("KINO_MAXRATE", "6M"), "-bufsize", os.environ.get("KINO_BUFSIZE", "12M"),
-             "-pix_fmt", "yuv420p", "-af", "volume=%.2f,apad" % VOICE_VOL, "-c:a", "aac", "-b:a", "192k",
-             "-shortest", "-movflags", "+faststart", out])
+             "-pix_fmt", "yuv420p", "-af", "apad", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
     else:
         run([FF, "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
              "-f", "concat", "-safe", "0", "-i", lst, "-i", audio,
-             "-c:v", "copy", "-af", "volume=%.2f,apad" % VOICE_VOL, "-c:a", "aac", "-b:a", "192k",
-             "-shortest", "-movflags", "+faststart", out])
+             "-c:v", "copy", "-af", "apad", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
     print("готово:", out, os.path.getsize(out) // (1024 * 1024), "МБ")
 
 

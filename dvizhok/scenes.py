@@ -288,7 +288,8 @@ def plan_karta(strany, goroda, yarlyk=None, liniya=False, zona=None):
         img = p.karta(ok, hot, tt, d, key, zoom=0.08, cx=0.5, cy=0.5)
         lays = []
         for i, e in enumerate(en):
-            lays.append(k.country_layer(ok, [e], C.seg(tt, 0.05 + i * 0.17, 0.3 + i * 0.17), key=("st", key, e)))
+            lays.append(k.country_layer(ok, [e], C.seg(tt, 0.05 + i * 0.17, 0.3 + i * 0.17), key=("st", key, e),
+                                        color=C.RED if i == 0 else C.SIDE2))   # вторая сторона НЕ красная (его слово 26.12 15:42)
         if goroda:
             lays.append(K.city_layer([g for g in goroda if g in K.CITIES], C.seg(tt, 0.5, 1.0), okno=ok, px=28, side=side))
             g0 = goroda[0]
