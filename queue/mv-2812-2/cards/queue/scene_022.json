@@ -1,0 +1,18 @@
+{
+ "scene": 22,
+ "view": "schet_na_oplatu",
+ "card_view": "schet_na_oplatu",
+ "dur": 10.86,
+ "anim": 10.86,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Намеченные проекты перестали двигаться",
+  "rows": [
+   "Месячное жалованье|102 тыс грн"
+  ],
+  "seconds": 10.86,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
