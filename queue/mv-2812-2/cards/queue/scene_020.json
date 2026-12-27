@@ -1,0 +1,16 @@
+{
+ "scene": 20,
+ "view": "pustaya_ramka",
+ "card_view": "pustaya_ramka",
+ "dur": 11.95,
+ "anim": 11.95,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Интерес проявляет подчинённая президенту служба",
+  "fix": "Кто за этим стоит?",
+  "seconds": 11.95,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

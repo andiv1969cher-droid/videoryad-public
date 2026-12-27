@@ -1,0 +1,23 @@
+{
+ "scene": 37,
+ "view": "dva_slova_razlom",
+ "card_view": "dva_slova_razlom",
+ "dur": 11.9,
+ "anim": 11.9,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Доверие против отчётности",
+  "seconds": 11.9,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

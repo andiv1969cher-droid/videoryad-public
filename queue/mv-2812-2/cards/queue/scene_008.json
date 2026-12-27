@@ -1,0 +1,21 @@
+{
+ "scene": 8,
+ "view": "dosye_shtamp",
+ "card_view": "dosye_shtamp",
+ "dur": 11.87,
+ "anim": 11.87,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "kick": "В отчёте",
+  "stamp": "РАСКРЫТОЕ ДЕЛО",
+  "rows": [
+   "ДЕНЬГИ|в отчёте",
+   "ПЕРЕПИСКА|в отчёте",
+   "ДЕЛО|раскрытое"
+  ],
+  "seconds": 11.87,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
