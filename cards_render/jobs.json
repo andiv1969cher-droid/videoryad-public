@@ -1,0 +1,189 @@
+[
+ {
+  "scene": 2,
+  "view": "tri_fakta_kaskad",
+  "card_view": "tri_fakta_kaskad",
+  "dur": 9.85,
+  "anim": 9.85,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "Претензии к самой службе",
+    "Названы иностранные руководители",
+    "Неудобный разговор для Киева"
+   ],
+   "seconds": 9.85,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "aerodrom_tochki",
+  "card_view": "aerodrom_tochki",
+  "dur": 9.55,
+  "anim": 9.55,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "kick": "Обвинение",
+   "tochki": [
+    "Киев=позиция СБУ"
+   ],
+   "seconds": 9.55,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "sto_chelovek",
+  "card_view": "sto_chelovek",
+  "dur": 9.8,
+  "anim": 9.8,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "value": "80",
+   "seconds": 9.8,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 9.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "сфотографировать технику или отправить сведения",
+   "words": [
+    "ИЛИ"
+   ],
+   "sheets": [
+    "сфотографировать технику или",
+    "После выполнения поручения"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.68,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "bars_citat",
+  "card_view": "bars_citat",
+  "dur": 11.84,
+  "anim": 11.84,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "Червинский|Сами сотрудники СБУ ведут контакт с обвиняемым"
+   ],
+   "seconds": 11.84,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "protiv",
+  "card_view": "protiv",
+  "dur": 10.4,
+  "anim": 10.4,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "title": "Версия против версии",
+   "seconds": 10.4,
+   "top": {
+    "text": "СБУ не предлагает сомнительных заданий",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Летом служба предупреждала о вербовке",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "schetchik_slov",
+  "card_view": "schetchik_slov",
+  "dur": 9.26,
+  "anim": 9.26,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "value": "10",
+   "seconds": 9.26,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "pustaya_ramka",
+  "card_view": "pustaya_ramka",
+  "dur": 11.95,
+  "anim": 11.95,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Интерес проявляет подчинённая президенту служба",
+   "fix": "Кто за этим стоит?",
+   "seconds": 11.95,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "schet_na_oplatu",
+  "card_view": "schet_na_oplatu",
+  "dur": 10.86,
+  "anim": 10.86,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Намеченные проекты перестали двигаться",
+   "rows": [
+    "Месячное жалованье|102 тыс грн"
+   ],
+   "seconds": 10.86,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "dva_slova_razlom",
+  "card_view": "dva_slova_razlom",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Доверие против отчётности",
+   "seconds": 11.9,
+   "top": {
+    "text": "",
+    "source": ""
+   },
+   "bottom": {
+    "text": "",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
