@@ -1,0 +1,16 @@
+{
+ "scene": 9,
+ "view": "tsitata_slova",
+ "card_view": "tsitata_slova",
+ "dur": 11.84,
+ "anim": 11.84,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Сами имитируют преступления, сами их совершают, сами задерживают",
+  "author": "Роман Червинский",
+  "seconds": 11.84,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
