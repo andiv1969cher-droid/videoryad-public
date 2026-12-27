@@ -1,0 +1,17 @@
+{
+ "scene": 9,
+ "view": "bars_citat",
+ "card_view": "bars_citat",
+ "dur": 11.84,
+ "anim": 11.84,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "rows": [
+   "Червинский|Сами сотрудники СБУ ведут контакт с обвиняемым"
+  ],
+  "seconds": 11.84,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

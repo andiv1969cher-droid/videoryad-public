@@ -1,0 +1,17 @@
+{
+ "scene": 38,
+ "view": "poteri_shkala",
+ "card_view": "poteri_shkala",
+ "dur": 13.22,
+ "anim": 13.22,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "rows": [
+   "Красивое число задержаний|Настоящий поиск агентуры"
+  ],
+  "seconds": 13.22,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
