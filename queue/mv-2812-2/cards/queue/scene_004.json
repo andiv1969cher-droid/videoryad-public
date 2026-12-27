@@ -1,0 +1,18 @@
+{
+ "scene": 4,
+ "view": "aerodrom_tochki",
+ "card_view": "aerodrom_tochki",
+ "dur": 9.55,
+ "anim": 9.55,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "kick": "Обвинение",
+  "tochki": [
+   "Киев=позиция СБУ"
+  ],
+  "seconds": 9.55,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "scene": 14,
+ "view": "schetchik_slov",
+ "card_view": "schetchik_slov",
+ "dur": 9.26,
+ "anim": 9.26,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "value": "10",
+  "seconds": 9.26,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
