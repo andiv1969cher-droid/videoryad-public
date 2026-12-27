@@ -1,0 +1,326 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.879,
+   "film_start": 0.0,
+   "film_end": 9.879,
+   "dur": 9.879,
+   "first": "Когда в Киеве говорят о поддер",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.88,
+   "voice_end": 19.729,
+   "film_start": 9.88,
+   "film_end": 19.729,
+   "dur": 9.849,
+   "first": "Одновременно один из них предъ",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.73,
+   "voice_end": 31.882,
+   "film_start": 19.73,
+   "film_end": 31.882,
+   "dur": 12.152,
+   "first": "Роман Червинский прежде возгла",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 31.88,
+   "voice_end": 41.434,
+   "film_start": 31.88,
+   "film_end": 41.434,
+   "dur": 9.554,
+   "first": "по его оценке, созданы искусст",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 41.43,
+   "voice_end": 71.0,
+   "film_start": 41.43,
+   "film_end": 71.0,
+   "dur": 29.57,
+   "first": "сотрудниками СБУ, включая нача",
+   "repliki": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 71.0,
+   "voice_end": 104.629,
+   "film_start": 71.0,
+   "film_end": 104.629,
+   "dur": 33.629,
+   "first": "В отчёте появляются деньги, пе",
+   "repliki": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 104.63,
+   "voice_end": 135.75,
+   "film_start": 104.63,
+   "film_end": 135.75,
+   "dur": 31.12,
+   "first": "Червинский называет молодых не",
+   "repliki": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 135.75,
+   "voice_end": 169.394,
+   "film_start": 135.75,
+   "film_end": 169.394,
+   "dur": 33.644,
+   "first": "полицией, сообщала СБУ, за пер",
+   "repliki": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 169.39,
+   "voice_end": 193.165,
+   "film_start": 169.39,
+   "film_end": 193.165,
+   "dur": 23.775,
+   "first": "а не только на её удобный для ",
+   "repliki": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 193.16,
+   "voice_end": 217.421,
+   "film_start": 193.16,
+   "film_end": 217.421,
+   "dur": 24.261,
+   "first": "а у президентской партии там б",
+   "repliki": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 217.42,
+   "voice_end": 252.0,
+   "film_start": 217.42,
+   "film_end": 252.0,
+   "dur": 34.58,
+   "first": "Следующим о СБУ заговорил бриг",
+   "repliki": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 252.0,
+   "voice_end": 287.611,
+   "film_start": 252.0,
+   "film_end": 287.611,
+   "dur": 35.611,
+   "first": "В две тысячи двадцать пятом го",
+   "repliki": [
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 287.62,
+   "voice_end": 321.459,
+   "film_start": 287.62,
+   "film_end": 321.459,
+   "dur": 33.839,
+   "first": "Франции с передачей оборудован",
+   "repliki": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 321.46,
+   "voice_end": 345.015,
+   "film_start": 321.46,
+   "film_end": 345.015,
+   "dur": 23.555,
+   "first": "среди которых он назвал премье",
+   "repliki": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 345.01,
+   "voice_end": 369.09,
+   "film_start": 345.01,
+   "film_end": 369.09,
+   "dur": 24.08,
+   "first": "удобнее не обсуждать публично;",
+   "repliki": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 369.09,
+   "voice_end": 393.49,
+   "film_start": 369.09,
+   "film_end": 393.49,
+   "dur": 24.4,
+   "first": "они сами сообщают важные сведе",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 393.49,
+   "voice_end": 418.381,
+   "film_start": 393.49,
+   "film_end": 418.381,
+   "dur": 24.891,
+   "first": "а при таком устройстве противо",
+   "repliki": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 418.38,
+   "voice_end": 444.0,
+   "film_start": 418.38,
+   "film_end": 444.0,
+   "dur": 25.62,
+   "first": "Если за красивым числом задерж",
+   "repliki": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 444.0,
+   "voice_end": 469.68,
+   "film_start": 444.0,
+   "film_end": 469.68,
+   "dur": 25.68,
+   "first": "другому служба поручает направ",
+   "repliki": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 469.68,
+   "voice_end": 481.198,
+   "film_start": 469.68,
+   "film_end": 481.198,
+   "dur": 11.518,
+   "first": "интервью, а о прежних договорё",
+   "repliki": [
+    42
+   ]
+  }
+ ]
+}
