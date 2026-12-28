@@ -9,9 +9,12 @@
    "sushchestvitelnye": [
     {
      "slovo": "Посол",
-     "tip": "person",
-     "file": "kadry/r_082.jpg",
-     "kto": "Валерий Залужный"
+     "tip": "persony",
+     "kto": [
+      "ЗЕЛЕНСКИЙ",
+      "ВЕРЕЩУК"
+     ],
+     "siluet": "УКРАИНСКИЕ ПОЛИТИКИ"
     },
     {
      "slovo": "Британии",
@@ -186,12 +189,12 @@
     {
      "slovo": "Текст",
      "tip": "object",
-     "chto": "видеоклип из материала ролика",
+     "chto": "публикация в украинском издании",
      "gde": "Украина",
-     "file": "dossier/Media_Post_UA_36027.jpg"
+     "file": "kadry/r_001.jpg"
     },
     {
-     "slovo": "лицензии",
+     "slovo": "которое",
      "tip": "time",
      "vid": "shkala",
      "marks": [
