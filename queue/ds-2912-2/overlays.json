@@ -1,0 +1,30 @@
+{
+ "anchor": "top",
+ "18": {
+  "text": {
+   "words": "УКРАИНСКИЙ ГЕНЕРАЛ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "70": {
+  "text": {
+   "words": "ДОЛГАЯ ВОЙНА",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "71": {
+  "text": {
+   "words": "ЕВРОПЕЙСКИЙ БЮДЖЕТ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ }
+}
