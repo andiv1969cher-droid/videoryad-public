@@ -1,0 +1,16 @@
+{
+ "scene": 57,
+ "view": "slovo_vzryv",
+ "card_view": "slovo_vzryv",
+ "dur": 3.0,
+ "anim": 3.0,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "А дальше о том, почему в Братиславе на ту же европейскую военную",
+  "seconds": 3.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_057.jpg"
+ }
+}

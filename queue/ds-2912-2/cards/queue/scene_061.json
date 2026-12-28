@@ -1,0 +1,16 @@
+{
+ "scene": 61,
+ "view": "otschet_do_sobytiya",
+ "card_view": "otschet_do_sobytiya",
+ "dur": 9.25,
+ "anim": 9.25,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Словакия не участвует, но называет вещи своими именами — подарки, которые никто не вернёт",
+  "seconds": 9.25,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_061.jpg"
+ }
+}

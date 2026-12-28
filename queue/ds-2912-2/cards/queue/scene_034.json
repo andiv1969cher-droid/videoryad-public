@@ -1,0 +1,19 @@
+{
+ "scene": 34,
+ "view": "zal_shkala",
+ "card_view": "zal_shkala",
+ "dur": 9.04,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.04,
+  "sheets": [],
+  "text": "Новости из Лондона?",
+  "value": "2027",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_034.jpg"
+ }
+}

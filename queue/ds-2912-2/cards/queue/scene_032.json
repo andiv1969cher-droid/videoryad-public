@@ -1,0 +1,31 @@
+{
+ "scene": 32,
+ "view": "sceny.tribuna",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 7.67,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "tribuna",
+  "seconds": 7.67,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "безопасность им слишком дорого обходится",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.67,
+   "role": "Дипломат",
+   "fon": "cards/photo/fon_032.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "безопасность им слишком дорого обходится",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.67,
+  "role": "Дипломат",
+  "fon": "cards/photo/fon_032.jpg"
+ }
+}

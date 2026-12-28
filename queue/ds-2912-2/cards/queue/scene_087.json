@@ -1,0 +1,17 @@
+{
+ "scene": 87,
+ "view": "timer_efira",
+ "card_view": "timer_efira",
+ "dur": 7.11,
+ "anim": 7.11,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Замыслы сойдутся с реальными возможностями",
+  "value": "60",
+  "seconds": 7.11,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_087.jpg"
+ }
+}

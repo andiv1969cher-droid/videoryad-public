@@ -1,0 +1,16 @@
+{
+ "scene": 52,
+ "view": "shtamp_sekretno",
+ "card_view": "shtamp_sekretno",
+ "dur": 9.55,
+ "anim": 9.55,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Когда назначать выборы, что делать с военным положением, как считать голоса тех, кто воюет",
+  "seconds": 9.55,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_052.jpg"
+ }
+}

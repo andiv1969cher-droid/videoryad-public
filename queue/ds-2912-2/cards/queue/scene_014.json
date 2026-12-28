@@ -1,0 +1,16 @@
+{
+ "scene": 14,
+ "view": "tape",
+ "card_view": "tape",
+ "dur": 6.96,
+ "anim": 2.4,
+ "tail_zoom": 0.04,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Судя по этой программе, на мир Залужный не настроен вообще никак",
+  "accent": "Залужный",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_014.jpg"
+ }
+}

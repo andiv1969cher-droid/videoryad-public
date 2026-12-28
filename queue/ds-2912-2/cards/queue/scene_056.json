@@ -1,0 +1,16 @@
+{
+ "scene": 56,
+ "view": "gazeta_shapka",
+ "card_view": "gazeta_shapka",
+ "dur": 9.56,
+ "anim": 9.56,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Один жёсткий человек — Россия рискует получить ещё жёстче, да ещё и военного",
+  "seconds": 9.56,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_056.jpg"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "scene": 27,
+ "view": "srochno_plashka",
+ "card_view": "srochno_plashka",
+ "dur": 7.84,
+ "anim": 7.84,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "В две тысячи двадцать седьмом году это объединение, по его плану, должно начать превращаться в основу будущей",
+  "seconds": 7.84,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_027.jpg"
+ }
+}

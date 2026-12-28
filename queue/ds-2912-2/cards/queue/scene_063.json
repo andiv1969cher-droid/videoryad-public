@@ -1,0 +1,16 @@
+{
+ "scene": 63,
+ "view": "kontrast_shrift",
+ "card_view": "kontrast_shrift",
+ "dur": 9.39,
+ "anim": 9.39,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Когда вся эта катавасия завершится, сколько людей захочет узнать, сколько заработали на войне так называемые друзья Зеленского?",
+  "seconds": 9.39,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_063.jpg"
+ }
+}

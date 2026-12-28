@@ -1,0 +1,20 @@
+{
+ "scene": 74,
+ "view": "dve_strany_cifry",
+ "card_view": "dve_strany_cifry",
+ "dur": 8.96,
+ "anim": 8.96,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Украинцы помогли снять осаду Омдурмана и работали с туарегами в Мали",
+  "rows": [
+   "Судан|Омдурман",
+   "Мали|2024"
+  ],
+  "seconds": 8.96,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_074.jpg"
+ }
+}

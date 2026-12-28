@@ -1,0 +1,17 @@
+{
+ "scene": 86,
+ "view": "schetchik_prosmotrov",
+ "card_view": "schetchik_prosmotrov",
+ "dur": 6.8,
+ "anim": 6.8,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Ещё более глубокое втягивание европейцев",
+  "value": "1000000",
+  "seconds": 6.8,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_086.jpg"
+ }
+}
